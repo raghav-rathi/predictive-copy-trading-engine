@@ -566,7 +566,7 @@ verdict: gross-positive — loses ONLY after fees (3rd straight); winners thin a
 <!-- experiment:start id=57 -->
 batch: 57
 date: 2026-12-06
-commits: 36
+commits: 37
 strategies: 6
 trades: 321
 net_usd: 9743.04
