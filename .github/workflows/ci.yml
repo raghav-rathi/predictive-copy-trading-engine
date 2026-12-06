@@ -33,6 +33,10 @@ jobs:
       - name: Run shared infra tests
         run: python -m unittest discover -s strategies/tests -t . -v
 
+      - name: Run orchestrator tests
+        if: hashFiles('orchestrator/tests/test_*.py') != ''
+        run: python -m unittest discover -s orchestrator/tests -t . -v
+
       - name: Run tests for strategies changed in this PR
         if: github.event_name == 'pull_request'
         shell: bash
