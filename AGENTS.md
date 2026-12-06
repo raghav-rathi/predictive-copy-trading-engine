@@ -563,6 +563,20 @@ losers: alma_trend -19687, hma_trend -18337
 verdict: gross-positive — loses ONLY after fees (3rd straight); winners thin and HYPE-driven; slope-flip exits on fast averages churn to death
 <!-- experiment:end -->
 
+<!-- experiment:start id=57 -->
+batch: 57
+date: 2026-12-06
+commits: 36
+strategies: 6
+trades: 321
+net_usd: 9743.04
+gross_usd: 12576.36
+fees_usd: 2833.33
+pf: 1.63
+winners: cascade_standaside +9892.30, carry_v2 +33.65
+losers: slow_copy_book -182.91 realized, fade_loser_book 0 trades, markout_scorer no book
+verdict: Net-positive print is re-run registry winners with an overlay, not new alpha — carry v2 FAIL (2.05% APR), markout/slow-copy INCONCLUSIVE (1m retention kills 60s), fade FAIL; dow + hammer graduate under the maker-haircut model
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
