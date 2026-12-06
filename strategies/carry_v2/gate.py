@@ -119,7 +119,10 @@ def add_indicators(
             continue
         best = max(cand, key=lambda c: df[f"fund_7d_{c}"].iloc[i])
         gate_top[i] = best
-    df["gate_top"] = gate_top
+    # Explicit object dtype: pandas 3 infers a str dtype for string
+    # columns and would store the flat bars as NaN instead of None,
+    # which add_signals must then treat as "no coin gated".
+    df["gate_top"] = pd.Series(gate_top, index=df.index, dtype=object)
     return df
 
 

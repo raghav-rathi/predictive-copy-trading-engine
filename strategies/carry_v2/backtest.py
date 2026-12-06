@@ -63,6 +63,13 @@ def add_signals(df: pd.DataFrame) -> pd.DataFrame:
     held_hours = 0
     for i in range(n):
         top = gate_top[i]
+        # pandas 3 infers a str dtype for string columns and stores
+        # missing as NaN, so a flat bar reads back as float('nan'),
+        # not None. Normalise every missing form to None here, or a
+        # flat bar opens a carry on a coin literally called 'nan'
+        # (KeyError in rates_24h) — this is what failed CI.
+        if pd.isna(top):
+            top = None
         if held is None:
             if top is not None:
                 le[i] = True
@@ -99,7 +106,11 @@ def add_signals(df: pd.DataFrame) -> pd.DataFrame:
     df["short_entry"] = se
     df["long_exit"] = lx
     df["short_exit"] = sx
-    df["farm_coin"] = farm_coin
+    # Explicit object dtype: pandas 3 would otherwise infer a str
+    # dtype for farm_coin and store flat bars as NaN instead of
+    # None, breaking the flat/held contract (and assertIsNone-style
+    # checks) downstream.
+    df["farm_coin"] = pd.Series(farm_coin, index=df.index, dtype=object)
     df["farm_action"] = farm_action
     return df
 
