@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the PR head
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install numpy pandas
+
+      - name: Byte-compile the strategies package
+        run: python -m compileall -q strategies
+
+      - name: Run shared infra tests
+        run: python -m unittest discover -s strategies/tests -t . -v
+
+      - name: Run tests for strategies changed in this PR
+        if: github.event_name == 'pull_request'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin "${{ github.base_ref }}" --depth=1
+          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" -- strategies/ || true)
+          dirs=$(printf '%s\n' "$changed" | awk -F/ 'NF>=2 && $2!="tests" {print $2}' | sort -u)
+          if [ -z "$dirs" ]; then
+            echo "No strategy directories changed in this PR."
+            exit 0
+          fi
+          for d in $dirs; do
+            if ls "strategies/$d"/test_*.py >/dev/null 2>&1; then
+              echo "== testing strategies/$d =="
+              python -m unittest discover -s "strategies/$d" -t . -v
+            else
+              echo "== strategies/$d has no tests (skipped) =="
+            fi
+          done
