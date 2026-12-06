@@ -1,0 +1,653 @@
+# AGENTS.md — Predictive Copy Trading Engine: Experiment Ledger & Operating Manual
+
+This file is the single record of every experiment this engine has run, what it
+learned, and how it works. The orchestrator (`orchestrator/`) reads the
+structured ledger in this file to plan each day's batch and appends a new
+record after every run. If it is not written here, it did not happen.
+
+## Mission
+
+Build an ultimately profitable copy-trading engine on Hyperliquid that runs
+from a single local machine: score wallets by real skill, copy only persistent
+skill slowly, collect structural payments (funding) where they exist, and
+execute as a maker. Paper-first, always. The live executor stays unimplemented
+by design until a strategy survives the honest cost model (see Fee math) in a
+forward paper window.
+
+## The daily loop (how work happens here)
+
+1. **Research** — read what real builders publish (posts, repos, competition
+   writeups); mechanism-level ideas only, no guru marketing.
+2. **Plan** — `python -m orchestrator.run plan` reads this ledger, ranks
+   candidate strategies against everything already learned, and picks the
+   day's commit volume (varied rule: 25–90, never the same ballpark two days
+   running).
+3. **Build** — strategies on a dated feature branch, granular commits, every
+   commit a real unit of work, authored Raghav Rathi
+   <raghav-rathi@users.noreply.github.com>.
+4. **Pull request** — NEVER commit or merge directly to `main`. Open a PR;
+   the CI pipeline (`.github/workflows/ci.yml`) byte-compiles the package,
+   runs the shared infra tests and the changed strategies' unit tests.
+5. **Merge** — only when CI is green, merge the PR into `main` (GitHub counts
+   contributions on the default branch). On conflict, fix the branch, never
+   force anything.
+6. **Record** — `python -m orchestrator.run record ...` appends the batch's
+   structured record to the ledger below, winners and losers both.
+
+## Fee math (the constraint that decides everything)
+
+Hyperliquid perps, base tier:
+
+- Taker 0.045%/side → round trip 0.090%; with ~1bp/side slippage ≈ **11bp per
+  round trip**. A taker strategy needs >11bp expectancy per trade to break
+  even.
+- Maker (post-only/ALO) 0.015%/side → round trip ≈ **3bp** + adverse
+  selection. Maker execution is the single largest lever this engine has.
+- Batches 11–56 ran taker-style on 1h bars: gross edge was ~1–3bp/trade
+  against the ~11bp hurdle. That gap — not signal quality — is why almost
+  every batch lost. Three straight batches (54, 55, 56) were gross-positive
+  and lost only after fees.
+- Graduation rule: a strategy goes to forward paper only if it survives the
+  maker-with-adverse-selection-haircut cost model, not the naive one.
+
+## What has actually worked (winners registry)
+
+- `day_of_week_effect` (batch 49): +$5,064, 219 trades, PF 1.48, Sharpe 1.80,
+  all 3 coins green, ~75% of profit from Thursday shorts. UNPROVEN — treat as
+  a hypothesis until it survives a true out-of-sample forward window.
+- `hammer` (batch 52): +$3,665, 116 trades, PF 1.60, Sharpe 1.95, ETH-driven
+  (longs +$4,398 vs shorts −$732). Also unproven at this sample size.
+- Funding carry (batch 55, separate book): +$396 at 5.46% APY — an UPPER
+  BOUND (spot costs not modelled), but consistent with independent published
+  measurements of ~4–6% net APR for the same trade in 2026.
+- Batch 43 (+$2,719) is the only net-positive batch of 56 — entirely
+  HYPE-dependent, no robust winner inside it.
+
+## Failure taxonomy (paid for in full — do not re-buy)
+
+- **Fee drag on churn**: oscillator crossovers, smoothed-line crosses, and
+  always-in flip systems generate thousands of trades at 1–3bp gross edge.
+  Worst offenders: batch 34 (−$126,826, worst by dollars), batch 42
+  (−$110,216, first all-loser batch), obv_system + relative_vigor
+  (−$46,321 combined in batch 54).
+- **Unfireable gates**: linear_regression_slope, entropy_regime, pi_cycle,
+  keltner_mean_reversion, squeeze_momentum — the entry condition structurally
+  never occurs on 1h crypto bars. 0 trades is a design failure, not a result.
+- **Session/gap patterns on a 24/7 market**: london_breakout, new_york_open,
+  judas_swing, gap_and_go, two_crows — no sessions, no gaps, no edge.
+- **Per-batch parameter tuning**: ~650 strategies shipped; with that many
+  trials, several PF > 1.0 results are expected by chance. Winners above are
+  hypotheses, not edges, until forward-validated.
+- **Leaderboard-PnL wallet ranking** (copy book): selects for leverage and
+  luck. Rank by markout + net-of-fee PnL + drawdown instead.
+- **Copying fast traders**: median hold under ~1h is uncopyable from this
+  machine — delay + missed runaways + double taker fees exceed the edge.
+  (Evidence: only ~44% of followers profit from profitable leaders.)
+
+## Experiment ledger
+
+Structured records, one per batch. Written by the orchestrator; batches
+22–56 backfilled 2026-12-06 from the verified batch reports. All backtests:
+Hyperliquid 1h BTC/ETH/HYPE, $10k/coin, 0.045% fee + 0.01% slippage per side,
+funding off, unless a record says otherwise.
+
+<!-- experiment:start id=batch-22 -->
+batch: 22
+date: 2026-10-31
+commits: 73
+strategies: 12
+trades: 13457
+net_usd: -79697
+winners: none robust
+losers: field-wide losses
+verdict: combined-negative; only noise greens
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-23 -->
+batch: 23
+date: 2026-11-01
+commits: 73
+strategies: 12
+trades: 16704
+net_usd: -115913
+winners: none
+losers: field-wide losses
+verdict: second-worst batch by dollars
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-24 -->
+batch: 24
+date: 2026-11-02
+commits: 73
+strategies: 12
+trades: 12425
+net_usd: -94202
+winners: none
+losers: field-wide losses
+verdict: combined-negative
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-25 -->
+batch: 25
+date: 2026-11-03
+commits: 61
+strategies: 12
+trades: 11767
+net_usd: -73599
+winners: none robust
+losers: field-wide losses
+verdict: combined-negative
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-26 -->
+batch: 26
+date: 2026-11-04
+commits: 73
+strategies: 12
+trades: 5081
+net_usd: -38242
+winners: none robust
+losers: episodic_pivot 0 trades, gap_and_go 0 trades
+verdict: gap setups untestable on 1h crypto (no session gaps)
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-27 -->
+batch: 27
+date: 2026-11-05
+commits: 73
+strategies: 12
+trades: 13692
+net_usd: -88128
+winners: none robust
+losers: field-wide losses
+verdict: exit-on-first-weakness systems fail on 1h crypto
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-28 -->
+batch: 28
+date: 2026-11-06
+commits: 73
+strategies: 12
+trades: 5585
+net_usd: -46205
+winners: five_zero_pattern +62
+losers: field-wide losses
+verdict: only winner is a scratch
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-29 -->
+batch: 29
+date: 2026-11-07
+commits: 73
+strategies: 12
+trades: 8221
+net_usd: -52794
+winners: floor_pivots +1134
+losers: field-wide losses
+verdict: combined-negative
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-30 -->
+batch: 30
+date: 2026-11-08
+commits: 73
+strategies: 12
+trades: 4722
+net_usd: -45095
+winners: none robust
+losers: field-wide losses
+verdict: STALE backtest window (ended Oct 18) — non-comparable
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-31 -->
+batch: 31
+date: 2026-11-09
+commits: 73
+strategies: 12
+trades: 13524
+net_usd: -65682
+winners: none robust
+losers: linear_regression_slope 0 trades
+verdict: R-squared gate can never fire at a reversal — unfireable by construction
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-32 -->
+batch: 32
+date: 2026-11-10
+commits: 73
+strategies: 12
+trades: 9979
+net_usd: -81225
+fees_usd: 60738
+winners: none
+losers: field-wide losses
+verdict: no genuine winner
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-33 -->
+batch: 33
+date: 2026-11-11
+commits: 74
+strategies: 12
+trades: 9166
+net_usd: -28551
+winners: wilder_volatility_system +3758
+losers: field-wide losses
+verdict: smallest dollar loss of any batch at the time; one genuine winner
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-34 -->
+batch: 34
+date: 2026-11-12
+commits: 71
+strategies: 14
+trades: 24266
+net_usd: -126826
+winners: stochastic_momentum_index +1687
+losers: field-wide losses
+verdict: WORST batch by dollars; filters trim frequency without fixing losing entries
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-35 -->
+batch: 35
+date: 2026-11-13
+commits: 66
+strategies: 13
+trades: 6598
+net_usd: -49000
+winners: climax_reversal +2583, atr_trailing_stop +2383
+losers: field-wide losses
+verdict: two genuine winners; discretionary-pattern ports fire and still lose on 1h
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-36 -->
+batch: 36
+date: 2026-11-14
+commits: 73
+strategies: 12
+trades: 16733
+net_usd: -111363
+winners: none
+losers: field-wide losses
+verdict: STALE backtest window (ended Oct 18) — non-comparable; zero genuine winners
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-37 -->
+batch: 37
+date: 2026-11-16
+commits: 61
+strategies: 12
+trades: 11929
+net_usd: -101897
+gross_usd: -8869
+fees_usd: 93028
+winners: none
+losers: volatility_quality_index -20285, wavelet_trend -18401, demark_pivots -12665
+verdict: all 12 losers; loses even before fees
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-38 -->
+batch: 38
+date: 2026-11-17
+commits: 61
+strategies: 12
+trades: 8649
+net_usd: -56719
+gross_usd: 5598
+fees_usd: 62318
+winners: none
+losers: triple_rsi -11465, swing_high_low_breakout -10731
+verdict: gross-positive — entries break even, fees do the killing
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-39 -->
+batch: 39
+date: 2026-11-18
+commits: 61
+strategies: 12
+trades: 6302
+net_usd: -55116
+gross_usd: -14071
+fees_usd: 41045
+winners: none robust (quasimodo +573 on 22 trades is noise)
+losers: stochastic_rsi -17715, three_bar_triangle -10225, sfp -8569
+verdict: session-structure ideas keep failing in 24/7 crypto
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-40 -->
+batch: 40
+date: 2026-11-19
+commits: 61
+strategies: 12
+trades: 5794
+net_usd: -35666
+gross_usd: 6068
+fees_usd: 41733
+winners: none robust (fibonacci_time_zones +1349 HYPE-carried)
+losers: schiff_pitchfork -13889
+verdict: gross-positive before fees; sweep-fades lose
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-41 -->
+batch: 41
+date: 2026-11-20
+commits: 73
+strategies: 12
+trades: 10794
+net_usd: -95275
+winners: none robust (bollinger_keltner_squeeze +366 is noise)
+losers: heikin_ashi_ema -24287, bollinger_reversion -17012, weekly_pivot_breakout -16032
+verdict: combined-negative
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-42 -->
+batch: 42
+date: 2026-11-21
+commits: 61
+strategies: 12
+trades: 17894
+net_usd: -110216
+fees_usd: 93457
+winners: none
+losers: relative_vigor_index -25796, center_of_gravity -20893, accumulation_distribution -16977
+verdict: first ALL-LOSER batch; fees were 85% of the loss
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-43 -->
+batch: 43
+date: 2026-11-22
+commits: 62
+strategies: 12
+trades: 2311
+net_usd: 2719
+gross_usd: 19180
+fees_usd: 16461
+pf: 1.03
+winners: btc_breakout_trend_climber +2322
+losers: statoasis_rule4_momentum -2663, squeeze_momentum 0 trades, ict_inducement_sweep 0 trades
+verdict: ONLY net-positive batch — entirely HYPE-dependent, no robust winner
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-44 -->
+batch: 44
+date: 2026-11-23
+commits: 61
+strategies: 12
+trades: 14100
+net_usd: -92309
+gross_usd: -4884
+fees_usd: 87425
+pf: 0.78
+winners: none robust (macd_rsi_divergence +50 is exact breakeven)
+losers: hull_ma_trend -17329, ehlers_instantaneous_trend -16412, fisher_transform_trend -15322
+verdict: entries nearly break even, fees do the killing
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-45 -->
+batch: 45
+date: 2026-11-24
+commits: 62
+strategies: 12
+trades: 8613
+net_usd: -50462
+gross_usd: 6370
+fees_usd: 56832
+pf: 0.84
+winners: none robust
+losers: ut_bot -12325, pi_cycle 0 trades
+verdict: gross-positive before fees; pi_cycle trigger untestable on 1h
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-46 -->
+batch: 46
+date: 2026-11-25
+commits: 74
+strategies: 12
+trades: 9451
+net_usd: -60032
+gross_usd: 3720
+fees_usd: 63752
+pf: 0.80
+winners: none robust (adx_bollinger_squeeze +670, donchian_rsi_combo +642 — marginal)
+losers: mesa_sine_wave -15174, chaikin_vwap_combo -12368
+verdict: gross-positive before fees
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-47 -->
+batch: 47
+date: 2026-11-26
+commits: 62
+strategies: 12
+trades: 12242
+net_usd: -106027
+gross_usd: -41578
+fees_usd: 64449
+pf: 0.66
+winners: none robust (ict_killzone +10 on 2 trades is a non-result)
+losers: supertrend_vwap -23112, ehlers_universal_osc -19996, heikin_ashi_adx -17962
+verdict: loses even at zero fees — NOT a fee story; Ehlers cycle oscillators chop on phase noise
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-48 -->
+batch: 48
+date: 2026-11-27
+commits: 36
+strategies: 6
+trades: 3077
+net_usd: -31335
+gross_usd: -12652
+fees_usd: 18732
+pf: 0.70
+winners: none
+losers: atr_expansion_breakout -17359, keltner_mean_reversion 0 trades
+verdict: WORST per-trade (-$10.18); first batch under the varied-volume rule; keltner gate structurally unfireable
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-49 -->
+batch: 49
+date: 2026-11-28
+commits: 53
+strategies: 10
+trades: 5225
+net_usd: -33361
+gross_usd: 3120
+fees_usd: 36482
+pf: 0.83
+winners: day_of_week_effect +5064
+losers: balance_line_pullback -11431, streak_fade -7399
+verdict: day_of_week_effect is a REAL-LOOKING winner (PF 1.48, Sharpe 1.80, all coins green, ~75% from Thursday shorts) — forward-validate it
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-50 -->
+batch: 50
+date: 2026-11-29
+commits: 70
+strategies: 11
+trades: 14404
+net_usd: -89648
+gross_usd: -12810
+fees_usd: 76838
+pf: 0.76
+winners: none
+losers: bop -22049, eom -18437, vpt -15862
+verdict: zero green strategies; loses even at zero fees
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-51 -->
+batch: 51
+date: 2026-11-30
+commits: 44
+strategies: 8
+trades: 6428
+net_usd: -29230
+gross_usd: -4408
+fees_usd: 24822
+pf: 0.65
+winners: none robust (stick_sandwich +620 on 27 trades is thin)
+losers: intraday_seasonality -25815, two_crows 0 trades
+verdict: intraday_seasonality alone is ~88% of the loss (always-in churn); best per-trade of any batch (-$4.55)
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-52 -->
+batch: 52
+date: 2026-12-01
+commits: 65
+strategies: 11
+trades: 1859
+net_usd: -8812
+gross_usd: 5475
+fees_usd: 14287
+pf: 0.91
+winners: hammer +3665, vwap_reclaim +804
+losers: outside_bar -3905, engulfing -3802
+verdict: SMALLEST dollar loss of any losing batch; hammer is a REAL-LOOKING winner (PF 1.60, Sharpe 1.95, ETH-driven) — forward-validate it
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-53 -->
+batch: 53
+date: 2026-12-02
+commits: 38
+strategies: 6
+trades: 8195
+net_usd: -63858
+gross_usd: -12806
+fees_usd: 51052
+pf: 0.75
+winners: none (ema_crossover -185 is a scratch)
+losers: zscore_mean_reversion -16989, williams_r -16852, cci_system -12396
+verdict: textbook indicators, textbook result — loses even at zero fees
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-54 -->
+batch: 54
+date: 2026-12-03
+commits: 76
+strategies: 12
+trades: 16897
+net_usd: -86860
+gross_usd: 6740
+fees_usd: 93600
+pf: 0.80
+winners: none robust (ma_ribbon +197 is a scratch)
+losers: obv_system -24607, relative_vigor -21714, kst_oscillator -12970
+verdict: gross-positive — loses ONLY after fees; raw flip triggers churn at 1h
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-55 -->
+batch: 55
+date: 2026-12-04
+commits: 50
+strategies: 8
+trades: 7809
+net_usd: -38150
+gross_usd: 8766
+fees_usd: 46916
+pf: 0.82
+winners: fourier_cycle +3384, swing_index +3509
+losers: williams_accumulation_distribution -16145, arima_forecast -14508, entropy_regime 0 trades
+verdict: gross-positive — loses ONLY after fees (2nd straight); both winners HYPE-driven; funding farm +$396 on a separate book (5.46% APY, upper bound)
+<!-- experiment:end -->
+
+<!-- experiment:start id=batch-56 -->
+batch: 56
+date: 2026-12-05
+commits: 72
+strategies: 10
+trades: 12516
+net_usd: -62192
+gross_usd: 13571
+fees_usd: 75763
+pf: 0.84
+winners: ehlers_mama +1551, ehlers_fisher_transform +456
+losers: alma_trend -19687, hma_trend -18337
+verdict: gross-positive — loses ONLY after fees (3rd straight); winners thin and HYPE-driven; slope-flip exits on fast averages churn to death
+<!-- experiment:end -->
+
+<!-- experiment:append -->
+
+## Copy paper book (forward test, separate from the batches)
+
+The Hyperliquid vault copy paper test ($10k, live mainnet fills) has been
+flat since 2026-11-03: equity $10,021.37, +$21.37 realized, 247 closed trades
+(114W/131L), 0 open. Attribution: Aaroh +$64.46 (57 trades) carries the book;
+the four original targets net −$27.66 combined (winning-fortunes −$27.26 is
+the drag). Both copy-classified vaults (AIQuantPulse, Queen [Bee]) are
+walk-forward paused, so no copy signals are being taken. Diagnosis, per the
+2026-12-06 research review: the book ranked targets by leaderboard-style PnL
+and copied without markout or hold-time gates — exactly the failure mode the
+evidence warns about. The markout scorer experiment below is the fix.
+
+## Research review — 2026-12-06 (HFT & copy trading, evidence-graded)
+
+Full source list is in the research notes; the load-bearing findings:
+
+1. **Fees decide everything** (see Fee math). Maker execution moves the
+   break-even from ~11bp to ~3–5bp per round trip.
+2. **Latency reality**: Hyperliquid finality ~70–200ms; a US VM sees
+   150–900ms order-to-fill. This machine cannot win millisecond races
+   (queue games, tick scalping, cross-venue arb). It competes at
+   seconds-to-days horizons against retail flow. Use the WebSocket for
+   orders/fills, not REST.
+3. **Wallet skill persists on Hyperliquid**: markout-ranked wallets keep
+   their ranking across adjacent 10-day windows (Spearman ρ ≈ 0.52, academic
+   reconstruction of the full HL book); top wallets show ~+3.1bp markouts —
+   below the taker round trip, which is why copy must be slow + maker.
+4. **The follower gap is the killer**: ~97% of lead traders are profitable on
+   their own accounts but only ~44% of their followers profit. Delay,
+   slippage caps cancelling runaway winners, and double taker fees. Copy
+   only wallets with median hold ≥ ~4h; mirror exits exactly; log the gap
+   itself as the primary metric.
+5. **Funding carry is a structural payment, not a prediction**: realistic
+   2026 net ≈ 4–8% APR after costs (2024's 20%+ regime is gone). Enter on
+   funding persistence, both legs maker-first, minimum ~7-day hold,
+   ≤2× perp leverage with a wide margin buffer (one-leg liquidation/ADL is
+   the real risk).
+6. **Liquidation cascades are a filter, not a signal**: continuation after a
+   visible cascade ≈ 44%, signal value ≈ 1.2bp vs ~10bp cost. Use cascades
+   to stand aside and pull maker quotes, never to enter.
+7. **Order-flow imbalance** predicts at seconds horizons — the wrong fight
+   for this machine as a taker. The daily/weekly cross-sectional version
+   (aggregate top-wallet flow per coin) is latency-insensitive and worth
+   testing as a gate on directional entries.
+
+### Stop doing (evidence-based)
+
+- 1h single-indicator TA churn as the main program (batches 11–56 are the
+  evidence).
+- Taker-in/taker-out execution in backtests and paper; any candidate under
+  ~15bp/trade expectancy at taker costs is discarded before it is built.
+- Ranking copy targets by leaderboard PnL.
+- Copying wallets with median hold < 1h.
+- Liquidation-cascade entries in either direction.
+- Grid bots as an income idea; cross-exchange arb on majors.
+- Per-batch parameter optimization presented as discovery.
+
+## Next experiments (ranked, with success gates)
+
+1. **Carry v2** — maker-executed, persistence-gated funding carry (funding
+   >0.0025%/hr for 24h + predicted funding agrees; ALO both legs, IOC-cap
+   fallback; ≥7-day hold; rotate only when the replacement beats the
+   incumbent by >2× rotation cost). Gate: net APR > 4.5% after all modelled
+   costs over a 60-day paper window.
+2. **Markout scorer** — replicate the persistence result on live HL data:
+   userFills history for ~500 leaderboard wallets + all vault leaders;
+   signed markouts at 10s/60s/10min + net-of-fee PnL + drawdown; rank
+   correlation across two adjacent 10-day windows. Gate: Spearman ρ > 0.3
+   out-of-sample. If it fails, the copy thesis dies cheaply — run this
+   before committing more copy effort.
+3. **Slow-copy paper book with a follower-gap ledger** — copy only
+   markout-positive wallets with max DD < 30%, median hold ≥ 4h, ≥50
+   trades, no coin > 80% of volume. ALO entries at the leader's price or
+   better, 0.1% slippage cap, exits mirrored exactly. Gate: median gap
+   < 25% of the leader's per-trade gross edge over ≥100 trades, book
+   net-positive after fees.
+4. **Fade-the-loser paper book** — bottom-decile markout wallets that are
+   ALSO net-PnL-negative over 90 days (dual gate; a PnL-negative
+   overtrader can be markout-positive, and fading that wallet loses).
+   Half size. Gate: net-positive after fees over ≥100 trades.
+5. **Execution-layer A/B + cost-model calibration** — measure this VM's
+   real latency (RTT, WS vs REST ack, fill confirmation) for 7 days;
+   re-run day_of_week_effect, hammer, and batch 56's gross-positive
+   pmo_price_momentum under three cost models: taker (11bp), maker-naive
+   (3bp), maker with adverse-selection haircut. Gate: a strategy graduates
+   to forward paper only if it survives the haircut model.
