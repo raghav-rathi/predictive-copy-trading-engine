@@ -577,6 +577,41 @@ winners: cascade_standaside +9892.30, carry_v2 +33.65
 losers: slow_copy_book -182.91 realized, fade_loser_book 0 trades, markout_scorer no book
 verdict: Net-positive print is re-run registry winners with an overlay, not new alpha — carry v2 FAIL (2.05% APR), markout/slow-copy INCONCLUSIVE (1m retention kills 60s), fade FAIL; dow + hammer graduate under the maker-haircut model
 <!-- experiment:end -->
+<!-- experiment:start id=58 -->
+batch: 58
+date: 2026-12-07
+commits: 27
+strategies: 6
+trades: 2060
+net_usd: 1019.66
+gross_usd: 1783.36
+fees_usd: 763.7
+pf: 1.13
+winners: fade_v2 +2727.13, piercing_line +288.55
+losers: weekend_effect -1996.01, slow_copy_v2 0 trades, markout_universe mixed rho, forward_paper replay only
+verdict: Net-positive print is fade-driven and single-wallet-dependent (ex-aac091f5 the book is -$1,363.68); markout persistence still not robust (10min 0.321 / 15min 0.086 / 60min -0.136, n=15); batch-57 fade FAIL overturned - fade_loser_book signed side A as buy, backwards; copy thesis stays on probation; CI fix added 2 commits (vault targets shipped in-repo after the outside-repo default failed CI), final count 27
+<!-- experiment:end -->
+
+## Correction — batch 57 fade record (found by batch 58, 2026-12-07)
+
+Batch 57's `fade_loser_book` verdict (FAIL, 0 eligible) does not stand as
+computed. Its `parse_fill` signed Hyperliquid `side` "A" as a buy; live
+fills prove "A" is the ask side (the taker sold) — side "A" pairs only
+with sell-side `dir` values ("Close Long", "Open Short"), 2000/2000
+fills checked, and a full 383,998-fill replay reproduces positions
+from `dir`-based signs (81,355/81,407) vs side-based (95/81,407). All
+batch-57 fade markouts were therefore negated: its gate-A decile was
+inverted and its "most markout-positive loser" headline (Black Ops
++0.00164, Ultron +0.00138) is wrong — corrected values are Black Ops
+−0.00239, Ultron −0.00108 (markout-negative). The same unit's book
+reset position to 0.0 after any close, losing remainders on partial
+closes (952 spurious mismatches on one wallet). Scope checked
+2026-12-07: `markout_scorer` and `slow_copy_book` both sign from
+`dir` first with the correct A/B fallback, so batch 57's markout
+persistence rhos (10min 0.309, 15min 0.261) and slow-copy results
+stand; only `fade_loser_book` is affected. fade_v2 re-screens with
+corrected signs: 4 eligible of 55, technical PASS (+$2,727.13) but
+single-wallet-driven — see the batch-58 record.
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
