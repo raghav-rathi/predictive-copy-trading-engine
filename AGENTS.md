@@ -580,7 +580,7 @@ verdict: Net-positive print is re-run registry winners with an overlay, not new 
 <!-- experiment:start id=58 -->
 batch: 58
 date: 2026-12-07
-commits: 25
+commits: 27
 strategies: 6
 trades: 2060
 net_usd: 1019.66
@@ -589,7 +589,7 @@ fees_usd: 763.7
 pf: 1.13
 winners: fade_v2 +2727.13, piercing_line +288.55
 losers: weekend_effect -1996.01, slow_copy_v2 0 trades, markout_universe mixed rho, forward_paper replay only
-verdict: Net-positive print is fade-driven and single-wallet-dependent (ex-aac091f5 the book is -$1,363.68); markout persistence still not robust (10min 0.321 / 15min 0.086 / 60min -0.136, n=15); batch-57 fade FAIL overturned - fade_loser_book signed side A as buy, backwards; copy thesis stays on probation
+verdict: Net-positive print is fade-driven and single-wallet-dependent (ex-aac091f5 the book is -$1,363.68); markout persistence still not robust (10min 0.321 / 15min 0.086 / 60min -0.136, n=15); batch-57 fade FAIL overturned - fade_loser_book signed side A as buy, backwards; copy thesis stays on probation; CI fix added 2 commits (vault targets shipped in-repo after the outside-repo default failed CI), final count 27
 <!-- experiment:end -->
 
 ## Correction — batch 57 fade record (found by batch 58, 2026-12-07)
