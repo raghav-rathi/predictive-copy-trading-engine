@@ -16,8 +16,9 @@ end_ms`.
 
 ## Universe construction
 
-- **Vaults (15):** `~/workspace/copy-trading/paper_targets.json`
-  (same source batch 57 used; verified path, 15 entries load).
+- **Vaults (15):** `strategies/markout_universe/vault_targets.json`
+  (in-repo copy of the live paper tracker's list; same source batch
+  57 used, 15 entries load).
 - **Leaderboard (top 80 by 30-day volume):** the Hyperliquid
   leaderboard is NOT an `/info` request type — posting
   `{"type": "leaderboard"}` returns HTTP 422. The app loads a

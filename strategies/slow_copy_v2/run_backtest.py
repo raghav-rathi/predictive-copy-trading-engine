@@ -7,7 +7,8 @@ network). From the repo root::
 
 Steps:
 1. Read the public vault list from
-   /home/hatch/workspace/copy-trading/paper_targets.json (read-only).
+   `strategies/markout_universe/vault_targets.json` (in-repo copy of
+   the live paper tracker's list).
 2. Fetch each wallet's fills via Hyperliquid ``userFillsByTime``
    (time-paged, 10-day chunks, subdivided when a chunk hits the
    ~2,000-fill cap, deduplicated by ``tid``). This replaces batch
@@ -65,7 +66,9 @@ W_START_MS = 1794060000000  # 2026-11-07 14:00 UTC (Saturday)
 W_MID_MS = 1795356000000    # 2026-11-22 14:00 UTC (Sunday)
 W_END_MS = 1796652000000    # 2026-12-07 14:00 UTC (Monday)
 
-DEFAULT_TARGETS = "/home/hatch/workspace/copy-trading/paper_targets.json"
+DEFAULT_TARGETS = os.path.join(
+    os.path.dirname(__file__), "..", "markout_universe",
+    "vault_targets.json")
 DEFAULT_RANKING = os.path.join(
     os.path.dirname(__file__), "..", "markout_scorer", "results.json")
 

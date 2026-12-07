@@ -2,8 +2,9 @@
 
 Universe
 --------
-* Vault leaders: ``~/workspace/copy-trading/paper_targets.json``
-  (15 public vaults, same source batch 57 used).
+* Vault leaders: ``vault_targets.json`` in this package (15 public
+  vaults — the live paper tracker's list, copied in-repo so a fresh
+  checkout runs; byte-identical to the tracker's file).
 * Leaderboard wallets: the Hyperliquid leaderboard is NOT an
   ``/info`` request type — posting ``{"type": "leaderboard"}`` to
   ``/info`` returns 422. The app loads a public static JSON file::
@@ -53,8 +54,8 @@ W2_END_MS = 1796652000000    # 2026-12-07 14:00 UTC
 WINDOW_LABELS = {"W1": (W1_START_MS, W1_END_MS), "W2": (W2_START_MS, W2_END_MS)}
 
 LEADERBOARD_URL = "https://stats-data.hyperliquid.xyz/Mainnet/leaderboard"
-DEFAULT_TARGETS_PATH = os.path.expanduser(
-    "~/workspace/copy-trading/paper_targets.json")
+DEFAULT_TARGETS_PATH = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "vault_targets.json")
 
 FILLS_CAP = 2000            # userFillsByTime returns at most ~2,000 rows
 CHUNK_MS = 10 * 24 * 3600 * 1000  # 10-day chunks (one per window)
@@ -86,8 +87,10 @@ def is_valid_address(address) -> bool:
 
 
 def load_vault_wallets(path: str = DEFAULT_TARGETS_PATH) -> list:
-    """Vault leaders from paper_targets.json: [(label, address)].
+    """Vault leaders from ``vault_targets.json``: [(label, address)].
 
+    The default is the in-repo copy (same 15 public vaults as the
+    live paper tracker's list); pass ``path`` to use another file.
     Entries with malformed addresses are skipped (recorded in the
     returned list's caller-visible count only — the file is read-only
     here, never modified).

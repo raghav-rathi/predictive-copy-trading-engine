@@ -159,7 +159,7 @@ predicts round-trip fade outcomes — not just a bottom-decile rank.
   52-second burst on 2026-11-02 04:33 UTC (>2,000 fills/hour).
   Four wallets are truncated (see BACKTEST.md); none is eligible.
 * Wallet list: 15 vaults verbatim from
-  `/home/hatch/workspace/copy-trading/paper_targets.json` + 40
+  `strategies/markout_universe/vault_targets.json` + 40
   leaderboard wallets (addresses in `results.json` `fetch_log`).
 * Markouts scored on BTC/ETH/HYPE fills only (the coins with candle
   coverage); PnL, trade count and hold time use all fills.

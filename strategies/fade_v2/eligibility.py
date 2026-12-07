@@ -84,7 +84,7 @@ DECILE = 0.10              # bottom-decile cutoff for gate (a)
 CANDLE_COINS = ("BTC", "ETH", "HYPE")
 
 # The 15 public vault leaders, verbatim from
-# /home/hatch/workspace/copy-trading/paper_targets.json (read-only).
+# strategies/markout_universe/vault_targets.json (in-repo copy).
 VAULT_WALLETS = list(flb.WALLETS)
 
 # Leaderboard discovery (public static dump, NOT the info API).

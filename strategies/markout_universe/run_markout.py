@@ -10,7 +10,7 @@ or::
 
 This script MAY hit the network (it is a run script, not a test):
 it builds the wallet universe (15 public vault leaders from
-``paper_targets.json`` + top leaderboard wallets by 30-day volume
+``vault_targets.json`` (in this package) + top leaderboard wallets by 30-day volume
 from the public leaderboard JSON file), fetches live Hyperliquid
 fills via ``userFillsByTime`` over two adjacent 10-day windows
 (W1 2026-11-17 -> 2026-11-27, W2 2026-11-27 -> 2026-12-07, both

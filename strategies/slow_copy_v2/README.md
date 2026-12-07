@@ -18,7 +18,7 @@ early-window coverage.
 ## Mechanism
 
 1. **Screen** 15 public Hyperliquid vaults (see
-   `~/workspace/copy-trading/paper_targets.json`) over 2026-11-07
+   `strategies/markout_universe/vault_targets.json`) over 2026-11-07
    14:00 → 2026-12-07 14:00 UTC, two 15-day halves. A wallet is
    copy-eligible iff ALL of:
    - batch-57 W2 markout ranking positive at 60s AND 10min

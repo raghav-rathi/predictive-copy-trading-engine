@@ -4,7 +4,8 @@ Ledger experiment #2, batch 58. Batch 57's ``markout_scorer`` was
 INCONCLUSIVE on a 15-vault sample: only n=10 wallets qualified,
 10min rho=0.309 (marginal pass), 15min rho=0.261 (fail), 60s
 unevaluable (1m candle retention ~3.5 days). This unit expands the
-universe to all public vault leaders (``paper_targets.json``) PLUS
+universe to all public vault leaders (``vault_targets.json`` in
+this package) PLUS
 the top leaderboard wallets by 30-day volume (the leaderboard is a
 public static JSON file, NOT an ``/info`` request type — see
 ``fetch.LEADERBOARD_URL``), and re-tests persistence over two
