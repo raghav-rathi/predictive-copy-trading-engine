@@ -1,0 +1,782 @@
+{
+ "window": {
+  "start_ms": 1773525600000,
+  "end_ms": 1796738400000,
+  "start": "2026-03-14T22:00:00Z",
+  "end": "2026-12-08T14:00:00Z",
+  "bars": {
+   "BTC": 6448,
+   "ETH": 6448,
+   "HYPE": 6446
+  }
+ },
+ "cost_models": {
+  "taker_11bp": "0.045% fee + 0.01% slippage per side",
+  "maker_haircut_9bp": "0.015% maker fee + 0.03% adverse-selection haircut per side"
+ },
+ "flow_stats": {
+  "total_fills": 186927,
+  "tracked_fills": 64419,
+  "unsigned_fills": 0,
+  "untracked_coin_fills": 122508,
+  "wallets": {
+   "Aaroh": {
+    "fills": 5055,
+    "tracked": 276,
+    "unsigned": 0,
+    "untracked": 4779
+   },
+   "GeorgV Copytrading": {
+    "fills": 1820,
+    "tracked": 1308,
+    "unsigned": 0,
+    "untracked": 512
+   },
+   "Queen [Bee]": {
+    "fills": 8483,
+    "tracked": 1331,
+    "unsigned": 0,
+    "untracked": 7152
+   },
+   "Kairos Fi": {
+    "fills": 10601,
+    "tracked": 2770,
+    "unsigned": 0,
+    "untracked": 7831
+   },
+   "AIQuantPulse": {
+    "fills": 77960,
+    "tracked": 18931,
+    "unsigned": 0,
+    "untracked": 59029
+   },
+   "V3 momentum": {
+    "fills": 11819,
+    "tracked": 948,
+    "unsigned": 0,
+    "untracked": 10871
+   },
+   "songer1993.hl": {
+    "fills": 13513,
+    "tracked": 8148,
+    "unsigned": 0,
+    "untracked": 5365
+   },
+   "winning-fortunes": {
+    "fills": 9353,
+    "tracked": 827,
+    "unsigned": 0,
+    "untracked": 8526
+   },
+   "Apex Strategy": {
+    "fills": 6452,
+    "tracked": 1332,
+    "unsigned": 0,
+    "untracked": 5120
+   },
+   "pakhom": {
+    "fills": 11283,
+    "tracked": 3335,
+    "unsigned": 0,
+    "untracked": 7948
+   },
+   "Aquila Chrysaetos": {
+    "fills": 1431,
+    "tracked": 418,
+    "unsigned": 0,
+    "untracked": 1013
+   },
+   "Vapor Vault": {
+    "fills": 2156,
+    "tracked": 816,
+    "unsigned": 0,
+    "untracked": 1340
+   },
+   "Black Ops": {
+    "fills": 13601,
+    "tracked": 13601,
+    "unsigned": 0,
+    "untracked": 0
+   },
+   "Ultron": {
+    "fills": 9541,
+    "tracked": 9541,
+    "unsigned": 0,
+    "untracked": 0
+   },
+   "69 Jump Street": {
+    "fills": 3859,
+    "tracked": 837,
+    "unsigned": 0,
+    "untracked": 3022
+   }
+  }
+ },
+ "fetch_log": {
+  "Aaroh": {
+   "address": "0x094833499583333b4294e61eb8efc20fcda97eb9",
+   "fills": 5055,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "GeorgV Copytrading": {
+   "address": "0xa1222c3590709cd9bce80ae04c2fd07e89e8ab2a",
+   "fills": 1820,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Queen [Bee]": {
+   "address": "0x84054445bbc09d8cffc6e9c756b1c7d308e5039d",
+   "fills": 8483,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Kairos Fi": {
+   "address": "0xa2ec76b6464bcbd771f11b769d40055176a6e4a3",
+   "fills": 10601,
+   "error": null,
+   "chunks": 35,
+   "subdivisions": 4,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "AIQuantPulse": {
+   "address": "0x8231fdf9997c003a267374b45fb25c0455aa1dcb",
+   "fills": 77960,
+   "error": null,
+   "chunks": 91,
+   "subdivisions": 32,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "V3 momentum": {
+   "address": "0xd21fdb5f5e167c5a05aa6a544fa9afc313bb2454",
+   "fills": 11819,
+   "error": null,
+   "chunks": 33,
+   "subdivisions": 3,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "songer1993.hl": {
+   "address": "0x3aa21f7f7d541454624bcea605ff5e704551cd00",
+   "fills": 13513,
+   "error": null,
+   "chunks": 31,
+   "subdivisions": 2,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "winning-fortunes": {
+   "address": "0x00ae7dc3e9796260506afe8fdb0598c281f10776",
+   "fills": 9353,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Apex Strategy": {
+   "address": "0x817db4e64c444520c87e82484469a42cd47be38a",
+   "fills": 6452,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "pakhom": {
+   "address": "0x2837c128734ade71c55085cbe556699f064ea4a4",
+   "fills": 11283,
+   "error": null,
+   "chunks": 33,
+   "subdivisions": 3,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Aquila Chrysaetos": {
+   "address": "0x50e2fe552727a4b8692c192b4f96d1a6b0d44394",
+   "fills": 1431,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Vapor Vault": {
+   "address": "0xa8a05f0c347eeece9b2581f33aa849ec8569a0ac",
+   "fills": 2156,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Black Ops": {
+   "address": "0x49a648936441b22f28f069d3c088928682b277ae",
+   "fills": 13601,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "Ultron": {
+   "address": "0x45e7014f092c5f9c39482caec131346f13ac5e73",
+   "fills": 9541,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  },
+  "69 Jump Street": {
+   "address": "0xa844d7ac9fa3424c4fd38a25baa23e460ec3e802",
+   "fills": 3859,
+   "error": null,
+   "chunks": 27,
+   "subdivisions": 0,
+   "truncated_chunks": [],
+   "errors": [],
+   "timed_out": false
+  }
+ },
+ "strategies": {
+  "day_of_week_effect": {
+   "BTC": {
+    "gate": {
+     "coin": "BTC",
+     "bars": 6448,
+     "long_signals": 39,
+     "short_signals": 38,
+     "long_vetoed": 19,
+     "short_vetoed": 20,
+     "long_kept": 20,
+     "short_kept": 18,
+     "nan_z_bars": 722
+    },
+    "taker_11bp": {
+     "ungated": {
+      "trades": 76,
+      "win_rate": 0.39473684210526316,
+      "net_pnl_usd": 1290.4173824065288,
+      "gross_pnl_usd": 2164.8782806170293,
+      "total_fees_usd": 874.4608982105009,
+      "profit_factor": 1.3403170250813123,
+      "expectancy_usd": 16.97917608429643,
+      "sharpe": 1.1371125051448352,
+      "max_dd_pct": -13.415924828637468,
+      "end_equity": 11290.417382406526
+     },
+     "gated": {
+      "trades": 38,
+      "win_rate": 0.2894736842105263,
+      "net_pnl_usd": -878.1427849041584,
+      "gross_pnl_usd": -454.4574124968791,
+      "total_fees_usd": 423.6853724072793,
+      "profit_factor": 0.580899301430352,
+      "expectancy_usd": -23.10902065537259,
+      "sharpe": -1.2469240167658147,
+      "max_dd_pct": -12.289973339650055,
+      "end_equity": 9121.857215095835
+     },
+     "vetoed_trades": 38,
+     "net_delta_usd": -2168.560167310687
+    },
+    "maker_haircut_9bp": {
+     "ungated": {
+      "trades": 76,
+      "win_rate": 0.39473684210526316,
+      "net_pnl_usd": 1462.734786652829,
+      "gross_pnl_usd": 2183.5015171796217,
+      "total_fees_usd": 720.7667305267928,
+      "profit_factor": 1.3928705219150583,
+      "expectancy_usd": 19.246510350695118,
+      "sharpe": 1.274556875414422,
+      "max_dd_pct": -12.580708128895942,
+      "end_equity": 11462.734786652829
+     },
+     "gated": {
+      "trades": 38,
+      "win_rate": 0.2894736842105263,
+      "net_pnl_usd": -805.1167217068006,
+      "gross_pnl_usd": -457.14795471063894,
+      "total_fees_usd": 347.9687669961617,
+      "profit_factor": 0.606971580464382,
+      "expectancy_usd": -21.187282150178962,
+      "sharpe": -1.1433204017925147,
+      "max_dd_pct": -11.649261302282628,
+      "end_equity": 9194.883278293197
+     },
+     "vetoed_trades": 38,
+     "net_delta_usd": -2267.8515083596294
+    }
+   },
+   "ETH": {
+    "gate": {
+     "coin": "ETH",
+     "bars": 6448,
+     "long_signals": 39,
+     "short_signals": 38,
+     "long_vetoed": 21,
+     "short_vetoed": 20,
+     "long_kept": 18,
+     "short_kept": 18,
+     "nan_z_bars": 722
+    },
+    "taker_11bp": {
+     "ungated": {
+      "trades": 76,
+      "win_rate": 0.5263157894736842,
+      "net_pnl_usd": 3388.006670276111,
+      "gross_pnl_usd": 4111.878662983434,
+      "total_fees_usd": 723.8719927073225,
+      "profit_factor": 2.0098039983282625,
+      "expectancy_usd": 44.57903513521199,
+      "sharpe": 2.585623959414619,
+      "max_dd_pct": -7.9859093011849485,
+      "end_equity": 13388.006670276109
+     },
+     "gated": {
+      "trades": 36,
+      "win_rate": 0.4166666666666667,
+      "net_pnl_usd": 871.4885248895495,
+      "gross_pnl_usd": 1186.7641224753318,
+      "total_fees_usd": 315.27559758578235,
+      "profit_factor": 1.5450215963827074,
+      "expectancy_usd": 24.208014580265264,
+      "sharpe": 1.1200591402034035,
+      "max_dd_pct": -7.278472635090254,
+      "end_equity": 10871.48852488955
+     },
+     "vetoed_trades": 40,
+     "net_delta_usd": -2516.5181453865616
+    },
+    "maker_haircut_9bp": {
+     "ungated": {
+      "trades": 76,
+      "win_rate": 0.5263157894736842,
+      "net_pnl_usd": 3535.589690320622,
+      "gross_pnl_usd": 4131.107108641437,
+      "total_fees_usd": 595.5174183208161,
+      "profit_factor": 2.067654918654725,
+      "expectancy_usd": 46.52091697790292,
+      "sharpe": 2.686175064300982,
+      "max_dd_pct": -7.537767483602432,
+      "end_equity": 13535.589690320618
+     },
+     "gated": {
+      "trades": 36,
+      "win_rate": 0.4166666666666667,
+      "net_pnl_usd": 931.6926756860859,
+      "gross_pnl_usd": 1190.3368886373707,
+      "total_fees_usd": 258.6442129512849,
+      "profit_factor": 1.5927595310529916,
+      "expectancy_usd": 25.880352102391274,
+      "sharpe": 1.1938534477440164,
+      "max_dd_pct": -7.0077882757823575,
+      "end_equity": 10931.692675686081
+     },
+     "vetoed_trades": 40,
+     "net_delta_usd": -2603.8970146345364
+    }
+   },
+   "HYPE": {
+    "gate": {
+     "coin": "HYPE",
+     "bars": 6446,
+     "long_signals": 39,
+     "short_signals": 38,
+     "long_vetoed": 20,
+     "short_vetoed": 22,
+     "long_kept": 19,
+     "short_kept": 16,
+     "nan_z_bars": 720
+    },
+    "taker_11bp": {
+     "ungated": {
+      "trades": 76,
+      "win_rate": 0.39473684210526316,
+      "net_pnl_usd": 1487.986721551819,
+      "gross_pnl_usd": 1901.4274937093778,
+      "total_fees_usd": 413.44077215755897,
+      "profit_factor": 1.389242575915975,
+      "expectancy_usd": 19.57877265199762,
+      "sharpe": 1.4435881239157244,
+      "max_dd_pct": -8.371694884017645,
+      "end_equity": 11487.98672155182
+     },
+     "gated": {
+      "trades": 35,
+      "win_rate": 0.3142857142857143,
+      "net_pnl_usd": -280.91569941944636,
+      "gross_pnl_usd": -106.65051963179391,
+      "total_fees_usd": 174.26517978765241,
+      "profit_factor": 0.8501161578538309,
+      "expectancy_usd": -8.02616284055561,
+      "sharpe": -0.42149698594209,
+      "max_dd_pct": -6.592836514185367,
+      "end_equity": 9719.084300580553
+     },
+     "vetoed_trades": 41,
+     "net_delta_usd": -1768.9024209712654
+    },
+    "maker_haircut_9bp": {
+     "ungated": {
+      "trades": 76,
+      "win_rate": 0.39473684210526316,
+      "net_pnl_usd": 1567.524744926794,
+      "gross_pnl_usd": 1906.9811886271193,
+      "total_fees_usd": 339.45644370032505,
+      "profit_factor": 1.413425178780894,
+      "expectancy_usd": 20.625325591142026,
+      "sharpe": 1.5148738480127497,
+      "max_dd_pct": -8.29338114252856,
+      "end_equity": 11567.5247449268
+     },
+     "gated": {
+      "trades": 35,
+      "win_rate": 0.3142857142857143,
+      "net_pnl_usd": -250.17436809066237,
+      "gross_pnl_usd": -107.37582979346129,
+      "total_fees_usd": 142.798538297201,
+      "profit_factor": 0.8651708811896874,
+      "expectancy_usd": -7.147839088304639,
+      "sharpe": -0.3713570677138495,
+      "max_dd_pct": -6.433017284119323,
+      "end_equity": 9749.825631909334
+     },
+     "vetoed_trades": 41,
+     "net_delta_usd": -1817.6991130174565
+    }
+   }
+  },
+  "hammer": {
+   "BTC": {
+    "gate": {
+     "coin": "BTC",
+     "bars": 6448,
+     "long_signals": 34,
+     "short_signals": 7,
+     "long_vetoed": 14,
+     "short_vetoed": 3,
+     "long_kept": 20,
+     "short_kept": 4,
+     "nan_z_bars": 722
+    },
+    "taker_11bp": {
+     "ungated": {
+      "trades": 37,
+      "win_rate": 0.3783783783783784,
+      "net_pnl_usd": 181.1455231264531,
+      "gross_pnl_usd": 594.6595065021289,
+      "total_fees_usd": 413.51398337567554,
+      "profit_factor": 1.0848698425274799,
+      "expectancy_usd": 4.895824949363598,
+      "sharpe": 0.2810293373833245,
+      "max_dd_pct": -6.633231380445692,
+      "end_equity": 10181.145523126455
+     },
+     "gated": {
+      "trades": 24,
+      "win_rate": 0.3333333333333333,
+      "net_pnl_usd": -159.6184549529628,
+      "gross_pnl_usd": 91.13914445169318,
+      "total_fees_usd": 250.757599404656,
+      "profit_factor": 0.8972769569047429,
+      "expectancy_usd": -6.65076895637345,
+      "sharpe": -0.20884769574624923,
+      "max_dd_pct": -6.460070328282949,
+      "end_equity": 9840.381545047037
+     },
+     "vetoed_trades": 13,
+     "net_delta_usd": -340.7639780794159
+    },
+    "maker_haircut_9bp": {
+     "ungated": {
+      "trades": 37,
+      "win_rate": 0.3783783783783784,
+      "net_pnl_usd": 254.66271363276337,
+      "gross_pnl_usd": 594.1773577017426,
+      "total_fees_usd": 339.5146440689793,
+      "profit_factor": 1.1215535796562974,
+      "expectancy_usd": 6.88277604412874,
+      "sharpe": 0.3734752627332942,
+      "max_dd_pct": -6.410703902635874,
+      "end_equity": 10254.662713632762
+     },
+     "gated": {
+      "trades": 24,
+      "win_rate": 0.3333333333333333,
+      "net_pnl_usd": -114.99376521504661,
+      "gross_pnl_usd": 90.61650615522213,
+      "total_fees_usd": 205.6102713702687,
+      "profit_factor": 0.92468229561557,
+      "expectancy_usd": -4.791406883960275,
+      "sharpe": -0.1390361945007262,
+      "max_dd_pct": -6.255452314207005,
+      "end_equity": 9885.00623478495
+     },
+     "vetoed_trades": 13,
+     "net_delta_usd": -369.65647884781
+    }
+   },
+   "ETH": {
+    "gate": {
+     "coin": "ETH",
+     "bars": 6448,
+     "long_signals": 40,
+     "short_signals": 7,
+     "long_vetoed": 24,
+     "short_vetoed": 6,
+     "long_kept": 16,
+     "short_kept": 1,
+     "nan_z_bars": 722
+    },
+    "taker_11bp": {
+     "ungated": {
+      "trades": 41,
+      "win_rate": 0.43902439024390244,
+      "net_pnl_usd": 2602.888572031729,
+      "gross_pnl_usd": 3056.6099073733976,
+      "total_fees_usd": 453.72133534166863,
+      "profit_factor": 2.140539697929834,
+      "expectancy_usd": 63.4850871227251,
+      "sharpe": 2.055895706136512,
+      "max_dd_pct": -6.016205189555221,
+      "end_equity": 12602.88857203173
+     },
+     "gated": {
+      "trades": 16,
+      "win_rate": 0.4375,
+      "net_pnl_usd": 1513.6761840645727,
+      "gross_pnl_usd": 1692.9555706302262,
+      "total_fees_usd": 179.27938656565362,
+      "profit_factor": 2.719513903118412,
+      "expectancy_usd": 94.60476150403579,
+      "sharpe": 1.6954278395617932,
+      "max_dd_pct": -5.559272887063933,
+      "end_equity": 11513.67618406457
+     },
+     "vetoed_trades": 25,
+     "net_delta_usd": -1089.2123879671562
+    },
+    "maker_haircut_9bp": {
+     "ungated": {
+      "trades": 41,
+      "win_rate": 0.43902439024390244,
+      "net_pnl_usd": 2695.3186436936917,
+      "gross_pnl_usd": 3067.9238573411153,
+      "total_fees_usd": 372.6052136474238,
+      "profit_factor": 2.2016228392065353,
+      "expectancy_usd": 65.73947911448029,
+      "sharpe": 2.1237447745682108,
+      "max_dd_pct": -5.850807789338173,
+      "end_equity": 12695.318643693694
+     },
+     "gated": {
+      "trades": 16,
+      "win_rate": 0.4375,
+      "net_pnl_usd": 1548.1201541494672,
+      "gross_pnl_usd": 1695.0153099444192,
+      "total_fees_usd": 146.89515579495202,
+      "profit_factor": 2.7884041885210693,
+      "expectancy_usd": 96.7575096343417,
+      "sharpe": 1.7332244730267259,
+      "max_dd_pct": -5.4765408451987785,
+      "end_equity": 11548.120154149465
+     },
+     "vetoed_trades": 25,
+     "net_delta_usd": -1147.1984895442245
+    }
+   },
+   "HYPE": {
+    "gate": {
+     "coin": "HYPE",
+     "bars": 6446,
+     "long_signals": 39,
+     "short_signals": 8,
+     "long_vetoed": 22,
+     "short_vetoed": 5,
+     "long_kept": 17,
+     "short_kept": 3,
+     "nan_z_bars": 720
+    },
+    "taker_11bp": {
+     "ungated": {
+      "trades": 41,
+      "win_rate": 0.43902439024390244,
+      "net_pnl_usd": 721.1414395788553,
+      "gross_pnl_usd": 944.9879021646507,
+      "total_fees_usd": 223.84646258579548,
+      "profit_factor": 1.365533286115487,
+      "expectancy_usd": 17.588815599484274,
+      "sharpe": 0.846992867329859,
+      "max_dd_pct": -7.481522921080111,
+      "end_equity": 10668.458940906574
+     },
+     "gated": {
+      "trades": 19,
+      "win_rate": 0.3684210526315789,
+      "net_pnl_usd": 503.65153423535617,
+      "gross_pnl_usd": 606.9823792054261,
+      "total_fees_usd": 103.3308449700698,
+      "profit_factor": 1.4847208028591508,
+      "expectancy_usd": 26.507975486071377,
+      "sharpe": 0.8822208253744345,
+      "max_dd_pct": -7.13731979276524,
+      "end_equity": 10503.651534235356
+     },
+     "vetoed_trades": 22,
+     "net_delta_usd": -217.48990534349912
+    },
+    "maker_haircut_9bp": {
+     "ungated": {
+      "trades": 41,
+      "win_rate": 0.43902439024390244,
+      "net_pnl_usd": 762.1638344333521,
+      "gross_pnl_usd": 945.6570944452012,
+      "total_fees_usd": 183.493260011849,
+      "profit_factor": 1.3900945059012668,
+      "expectancy_usd": 18.589361815447614,
+      "sharpe": 0.8954445054050865,
+      "max_dd_pct": -7.283580843278795,
+      "end_equity": 10709.279756267448
+     },
+     "gated": {
+      "trades": 19,
+      "win_rate": 0.3684210526315789,
+      "net_pnl_usd": 522.1599181825063,
+      "gross_pnl_usd": 606.7743319158606,
+      "total_fees_usd": 84.61441373335414,
+      "profit_factor": 1.5079201461853926,
+      "expectancy_usd": 27.482100956974016,
+      "sharpe": 0.9141300490712438,
+      "max_dd_pct": -7.028051840009643,
+      "end_equity": 10522.15991818251
+     },
+     "vetoed_trades": 22,
+     "net_delta_usd": -240.0039162508458
+    }
+   }
+  }
+ },
+ "verdict": "see BACKTEST.md",
+ "combined": {
+  "day_of_week_effect": {
+   "taker_11bp": {
+    "ungated": {
+     "trades": 228,
+     "win_rate": 0.43859649122807015,
+     "net_pnl_usd": 6166.410774234459,
+     "gross_pnl_usd": 8178.18443730984,
+     "total_fees_usd": 2011.7736630753823,
+     "profit_factor": 1.5621313349175172,
+     "expectancy_usd": 27.04566129050201
+    },
+    "gated": {
+     "trades": 109,
+     "win_rate": 0.3394495412844037,
+     "net_pnl_usd": -287.5699594340553,
+     "gross_pnl_usd": 625.6561903466588,
+     "total_fees_usd": 913.2261497807141,
+     "profit_factor": 0.9483579513065123,
+     "expectancy_usd": -2.638256508569315
+    },
+    "vetoed_trades": 119,
+    "net_delta_usd": -6453.9807336685135
+   },
+   "maker_haircut_9bp": {
+    "ungated": {
+     "trades": 228,
+     "win_rate": 0.43859649122807015,
+     "net_pnl_usd": 6565.849221900244,
+     "gross_pnl_usd": 8221.589814448178,
+     "total_fees_usd": 1655.7405925479338,
+     "profit_factor": 1.6064720508739316,
+     "expectancy_usd": 28.797584306580017
+    },
+    "gated": {
+     "trades": 109,
+     "win_rate": 0.3394495412844037,
+     "net_pnl_usd": -123.59841411137701,
+     "gross_pnl_usd": 625.8131041332709,
+     "total_fees_usd": 749.4115182446477,
+     "profit_factor": 0.977428144978361,
+     "expectancy_usd": -1.1339304046915322
+    },
+    "vetoed_trades": 119,
+    "net_delta_usd": -6689.4476360116205
+   }
+  },
+  "hammer": {
+   "taker_11bp": {
+    "ungated": {
+     "trades": 119,
+     "win_rate": 0.42016806722689076,
+     "net_pnl_usd": 3505.175534737037,
+     "gross_pnl_usd": 4596.257316040178,
+     "total_fees_usd": 1091.0817813031397,
+     "profit_factor": 1.5485927279791258,
+     "expectancy_usd": 29.455256594428885
+    },
+    "gated": {
+     "trades": 59,
+     "win_rate": 0.3728813559322034,
+     "net_pnl_usd": 1857.709263346966,
+     "gross_pnl_usd": 2391.0770942873455,
+     "total_fees_usd": 533.3678309403793,
+     "profit_factor": 1.5348665775589176,
+     "expectancy_usd": 31.48659768384688
+    },
+    "vetoed_trades": 60,
+    "net_delta_usd": -1647.4662713900711
+   },
+   "maker_haircut_9bp": {
+    "ungated": {
+     "trades": 119,
+     "win_rate": 0.42016806722689076,
+     "net_pnl_usd": 3712.1451917598074,
+     "gross_pnl_usd": 4607.75830948806,
+     "total_fees_usd": 895.6131177282521,
+     "profit_factor": 1.5899857255288337,
+     "expectancy_usd": 31.19449740974628
+    },
+    "gated": {
+     "trades": 59,
+     "win_rate": 0.3728813559322034,
+     "net_pnl_usd": 1955.286307116927,
+     "gross_pnl_usd": 2392.406148015501,
+     "total_fees_usd": 437.1198408985748,
+     "profit_factor": 1.5716440131481055,
+     "expectancy_usd": 33.14044588333775
+    },
+    "vetoed_trades": 60,
+    "net_delta_usd": -1756.8588846428804
+   }
+  }
+ }
+}

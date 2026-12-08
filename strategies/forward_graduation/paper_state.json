@@ -1,0 +1,171 @@
+{
+  "book": "forward_graduation",
+  "books": {
+    "day_of_week_effect|BTC": {
+      "coin": "BTC",
+      "equity": 10000.0,
+      "fills": [],
+      "last_processed_t": 1796734800000,
+      "pending_entry": null,
+      "pending_exit": null,
+      "position": null,
+      "stats": {
+        "entries_cancelled": 0,
+        "entries_filled": 0,
+        "entries_posted": 0,
+        "exits_cancelled": 0,
+        "exits_filled": 0,
+        "exits_posted": 0
+      },
+      "strategy": "day_of_week_effect"
+    },
+    "day_of_week_effect|ETH": {
+      "coin": "ETH",
+      "equity": 10000.0,
+      "fills": [],
+      "last_processed_t": 1796734800000,
+      "pending_entry": null,
+      "pending_exit": null,
+      "position": null,
+      "stats": {
+        "entries_cancelled": 0,
+        "entries_filled": 0,
+        "entries_posted": 0,
+        "exits_cancelled": 0,
+        "exits_filled": 0,
+        "exits_posted": 0
+      },
+      "strategy": "day_of_week_effect"
+    },
+    "day_of_week_effect|HYPE": {
+      "coin": "HYPE",
+      "equity": 10000.0,
+      "fills": [],
+      "last_processed_t": 1796734800000,
+      "pending_entry": null,
+      "pending_exit": null,
+      "position": null,
+      "stats": {
+        "entries_cancelled": 0,
+        "entries_filled": 0,
+        "entries_posted": 0,
+        "exits_cancelled": 0,
+        "exits_filled": 0,
+        "exits_posted": 0
+      },
+      "strategy": "day_of_week_effect"
+    },
+    "hammer|BTC": {
+      "coin": "BTC",
+      "equity": 10000.0,
+      "fills": [],
+      "last_processed_t": 1796734800000,
+      "pending_entry": null,
+      "pending_exit": null,
+      "position": null,
+      "stats": {
+        "entries_cancelled": 0,
+        "entries_filled": 0,
+        "entries_posted": 0,
+        "exits_cancelled": 0,
+        "exits_filled": 0,
+        "exits_posted": 0
+      },
+      "strategy": "hammer"
+    },
+    "hammer|ETH": {
+      "coin": "ETH",
+      "equity": 10000.0,
+      "fills": [],
+      "last_processed_t": 1796734800000,
+      "pending_entry": null,
+      "pending_exit": null,
+      "position": null,
+      "stats": {
+        "entries_cancelled": 0,
+        "entries_filled": 0,
+        "entries_posted": 0,
+        "exits_cancelled": 0,
+        "exits_filled": 0,
+        "exits_posted": 0
+      },
+      "strategy": "hammer"
+    },
+    "hammer|HYPE": {
+      "coin": "HYPE",
+      "equity": 10000.0,
+      "fills": [],
+      "last_processed_t": 1796734800000,
+      "pending_entry": null,
+      "pending_exit": null,
+      "position": {
+        "atr_v": 0.8710005508060473,
+        "entry": 59.993,
+        "entry_idx": 6444,
+        "entry_post_idx": 6443,
+        "entry_t": 1796731200000,
+        "exit_first_request_idx": null,
+        "exit_first_request_t": null,
+        "exit_reason": null,
+        "exit_reposts": 0,
+        "exit_requested": false,
+        "peak": 60.474,
+        "qty": 57.40524498374732,
+        "side": "long",
+        "stop": 58.250998898387905,
+        "target": null
+      },
+      "stats": {
+        "entries_cancelled": 0,
+        "entries_filled": 1,
+        "entries_posted": 1,
+        "exits_cancelled": 0,
+        "exits_filled": 0,
+        "exits_posted": 0
+      },
+      "strategy": "hammer"
+    }
+  },
+  "cost_model": "maker_haircut",
+  "execution": "maker_alo",
+  "fill_window_bars": 6,
+  "last_updated": "2026-12-08T14:22:52Z",
+  "oos_start": "2026-12-07T14:00:00Z",
+  "oos_start_ms": 1796652000000,
+  "round_trip_bp": 9.0,
+  "runs": [
+    {
+      "as_of": "2026-12-08",
+      "bars_processed": 144,
+      "books": {
+        "day_of_week_effect|BTC": {
+          "bars": 24,
+          "fills_added": 0
+        },
+        "day_of_week_effect|ETH": {
+          "bars": 24,
+          "fills_added": 0
+        },
+        "day_of_week_effect|HYPE": {
+          "bars": 24,
+          "fills_added": 0
+        },
+        "hammer|BTC": {
+          "bars": 24,
+          "fills_added": 0
+        },
+        "hammer|ETH": {
+          "bars": 24,
+          "fills_added": 0
+        },
+        "hammer|HYPE": {
+          "bars": 24,
+          "fills_added": 0
+        }
+      },
+      "fills_added": 0
+    }
+  ],
+  "schema_version": 1,
+  "start_equity_per_book": 10000.0
+}

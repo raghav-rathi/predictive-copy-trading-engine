@@ -612,6 +612,20 @@ persistence rhos (10min 0.309, 15min 0.261) and slow-copy results
 stand; only `fade_loser_book` is affected. fade_v2 re-screens with
 corrected signs: 4 eligible of 55, technical PASS (+$2,727.13) but
 single-wallet-driven — see the batch-58 record.
+<!-- experiment:start id=59 -->
+batch: 59
+date: 2026-12-08
+commits: 49
+strategies: 7
+trades: 638
+net_usd: 1183.0
+gross_usd: 2865.39
+fees_usd: 1682.39
+pf: 1.07
+winners: wallet_flow_gate:hammer +1857.71, fade_v3 +37.07, carry_v3 +37.73
+losers: slow_copy_v3 -461.95, wallet_flow_gate:dow -287.57
+verdict: Net-positive print is NOT new alpha - gated-hammer re-run (+$1,857.71) dominates; all new mechanisms failed gates except markout 60s technical pass (rho +0.500, n=17; 300s/600s fail); carry v3 FAIL 2.30% APR; slow-copy FAIL realized -$461.95 (20.6% filled); fade FAIL 37 trades; flow gate FAIL (destroys dow); dow+hammer graduation HOLDS under ALO
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
