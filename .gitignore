@@ -5,6 +5,7 @@ __pycache__/
 *.pem
 data/*.csv
 data/*.ndjson
+data/candles_1m/
 data/targets.json
 data/engine_state.json
 raw/
