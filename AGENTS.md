@@ -626,6 +626,20 @@ winners: wallet_flow_gate:hammer +1857.71, fade_v3 +37.07, carry_v3 +37.73
 losers: slow_copy_v3 -461.95, wallet_flow_gate:dow -287.57
 verdict: Net-positive print is NOT new alpha - gated-hammer re-run (+$1,857.71) dominates; all new mechanisms failed gates except markout 60s technical pass (rho +0.500, n=17; 300s/600s fail); carry v3 FAIL 2.30% APR; slow-copy FAIL realized -$461.95 (20.6% filled); fade FAIL 37 trades; flow gate FAIL (destroys dow); dow+hammer graduation HOLDS under ALO
 <!-- experiment:end -->
+<!-- experiment:start id=60 -->
+batch: 60
+date: 2026-12-09
+commits: 61
+strategies: 8
+trades: 48583
+net_usd: -50636.96
+gross_usd: -33267.17
+fees_usd: 17369.78
+pf: 0.78
+winners: cascade_filter_v2:dir3 +10275.46
+losers: fade_v4 -41605.57, maker_pullback -12426.03, slow_copy_v4 -6880.81, flow_gate_v2 gated +3735.90 vs ungated +10167.09 FAIL, markout_v2 60s rho +0.191 FAIL, carry_v4 0 deployments, forward_paper_v2 -125.72 OOS
+verdict: Worst batch by dollars since the fee-story era (-$50,637 across 48,583 trades, PF 0.78) — fade_v4's 46k-trade book is a real negative, not a scratch; markout 60s pass does NOT replicate (rho +0.191, n=16); slow-copy selection gap $27.57/trip fills losers and misses winners; carry trigger never fired in 90 days; cascade dir3 passes gate by $47 (noise); copy thesis CLOSED — persistence, selection and fade all fail
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
