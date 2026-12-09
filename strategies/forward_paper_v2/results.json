@@ -1,0 +1,382 @@
+{
+  "summary": {
+    "as_of": "2026-12-09",
+    "oos_start": "2026-12-07T14:00:00Z",
+    "fill_model": "strict_trade_through",
+    "changed": true,
+    "bars_processed": 144,
+    "fills_added": 1,
+    "per_book": {
+      "day_of_week_effect|BTC": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796821200000
+      },
+      "day_of_week_effect|ETH": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796821200000
+      },
+      "day_of_week_effect|HYPE": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796821200000
+      },
+      "hammer|BTC": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796821200000
+      },
+      "hammer|ETH": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796821200000
+      },
+      "hammer|HYPE": {
+        "bars": 24,
+        "fills_added": 1,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 1,
+          "entries_posted": 1,
+          "exits_cancelled": 0,
+          "exits_filled": 1,
+          "exits_posted": 1
+        },
+        "equity": 9874.280673647492,
+        "last_processed_t": 1796821200000
+      }
+    },
+    "open_positions": []
+  },
+  "totals": {
+    "fills": 1,
+    "combined": {
+      "trades": 1,
+      "win_rate": 0.0,
+      "net_pnl_usd": -125.71932635250839,
+      "gross_pnl_usd": -122.67500853026806,
+      "total_fees_usd": 3.044317822240337,
+      "profit_factor": 0.0,
+      "expectancy_usd": -125.71932635250839,
+      "sharpe": 0.0,
+      "max_dd_pct": 0.0,
+      "end_equity": 0.0
+    },
+    "by_strategy": {
+      "day_of_week_effect": {
+        "trades": 0,
+        "win_rate": 0.0,
+        "net_pnl_usd": 0.0,
+        "gross_pnl_usd": 0.0,
+        "total_fees_usd": 0.0,
+        "profit_factor": 0.0,
+        "expectancy_usd": 0.0,
+        "sharpe": 0.0,
+        "max_dd_pct": 0.0,
+        "end_equity": 0.0
+      },
+      "hammer": {
+        "trades": 1,
+        "win_rate": 0.0,
+        "net_pnl_usd": -125.71932635250839,
+        "gross_pnl_usd": -122.67500853026806,
+        "total_fees_usd": 3.044317822240337,
+        "profit_factor": 0.0,
+        "expectancy_usd": -125.71932635250839,
+        "sharpe": 0.0,
+        "max_dd_pct": 0.0,
+        "end_equity": 0.0
+      }
+    },
+    "books": {
+      "day_of_week_effect|BTC": {
+        "equity": 10000.0,
+        "fills": 0,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "last_processed_t": 1796821200000,
+        "has_position": false,
+        "has_pending_entry": false,
+        "has_pending_exit": false
+      },
+      "day_of_week_effect|ETH": {
+        "equity": 10000.0,
+        "fills": 0,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "last_processed_t": 1796821200000,
+        "has_position": false,
+        "has_pending_entry": false,
+        "has_pending_exit": false
+      },
+      "day_of_week_effect|HYPE": {
+        "equity": 10000.0,
+        "fills": 0,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "last_processed_t": 1796821200000,
+        "has_position": false,
+        "has_pending_entry": false,
+        "has_pending_exit": false
+      },
+      "hammer|BTC": {
+        "equity": 10000.0,
+        "fills": 0,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "last_processed_t": 1796821200000,
+        "has_position": false,
+        "has_pending_entry": false,
+        "has_pending_exit": false
+      },
+      "hammer|ETH": {
+        "equity": 10000.0,
+        "fills": 0,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "last_processed_t": 1796821200000,
+        "has_position": false,
+        "has_pending_entry": false,
+        "has_pending_exit": false
+      },
+      "hammer|HYPE": {
+        "equity": 9874.280673647492,
+        "fills": 1,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 1,
+          "entries_posted": 1,
+          "exits_cancelled": 0,
+          "exits_filled": 1,
+          "exits_posted": 1
+        },
+        "last_processed_t": 1796821200000,
+        "has_position": false,
+        "has_pending_entry": false,
+        "has_pending_exit": false
+      }
+    }
+  },
+  "latency": {
+    "measured_at_utc": "2026-12-09T14:34:28Z",
+    "rest": {
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "trials": 5,
+      "rtt_ms": {
+        "values": [
+          null,
+          743.4323229999791,
+          null,
+          null,
+          null
+        ],
+        "median": 743.4323229999791,
+        "min": null,
+        "max": null
+      },
+      "clock_offset_s": {
+        "values": [
+          1.2270195484161377
+        ],
+        "median": 1.2270195484161377
+      },
+      "errors": [
+        "IncompleteRead: IncompleteRead(1128 bytes read, 16563 more expected)",
+        "HTTPError: HTTP Error 429: Too Many Requests",
+        "IncompleteRead: IncompleteRead(1128 bytes read, 16563 more expected)",
+        "IncompleteRead: IncompleteRead(12552 bytes read, 5139 more expected)"
+      ]
+    },
+    "ws": {
+      "endpoint": "wss://api.hyperliquid.xyz/ws",
+      "all_mids": {
+        "subscription": {
+          "type": "allMids"
+        },
+        "trials": 3,
+        "first_message_ms": {
+          "values": [
+            250.1639129995965,
+            263.52326100004575,
+            303.52793600013683
+          ],
+          "median": 263.52326100004575
+        },
+        "first_data_ms": null,
+        "errors": []
+      },
+      "btc_trades": {
+        "subscription": {
+          "type": "trades",
+          "coin": "BTC"
+        },
+        "trials": 3,
+        "first_message_ms": {
+          "values": [
+            290.08589300019594,
+            279.8386560002655,
+            343.8397019999684
+          ],
+          "median": 290.08589300019594
+        },
+        "first_data_ms": {
+          "values": [
+            302.11115900010554,
+            294.9456870001086,
+            350.0534270001481
+          ],
+          "median": 302.11115900010554
+        },
+        "errors": []
+      }
+    },
+    "latest_btc_1h_candle": {
+      "coin": "BTC",
+      "last_bar_t": null,
+      "age_s": null,
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    "clock_offset_s_median": 1.2270195484161377,
+    "clock_verdict": "VM clock lags the Hyperliquid server by ~1.23s (same as batch 59)",
+    "rest_supplement": {
+      "endpoint": "https://api.hyperliquid.xyz/info",
+      "trials": 3,
+      "rtt_ms": {
+        "values": [
+          931.7735179997726,
+          null,
+          1012.7317120000043
+        ],
+        "median": 972.2526149998885,
+        "min": 931.7735179997726,
+        "max": 1012.7317120000043
+      },
+      "clock_offset_s": {
+        "values": [
+          0.7883205413818359,
+          0.4384729862213135
+        ],
+        "median": 0.6133967638015747
+      },
+      "errors": [
+        "IncompleteRead: IncompleteRead(16836 bytes read, 855 more expected)"
+      ]
+    },
+    "latest_btc_1h_candle_retry": {
+      "coin": "BTC",
+      "last_bar_t": 1796824800000,
+      "last_bar_iso": "2026-12-09T14:00:00Z",
+      "age_s": 2226.5825350284576,
+      "error": null
+    },
+    "clock_offset_s_all_samples": [
+      1.2270195484161377,
+      0.7883205413818359,
+      0.4384729862213135
+    ],
+    "clock_offset_s_median_all": 0.7883205413818359
+  },
+  "verdict": {
+    "oos_day2_fills": 1,
+    "oos_fills_total": 1,
+    "oos_net_usd_total": -125.72,
+    "open_positions": 0,
+    "graduation": "HOLDS",
+    "graduation_note": "OOS day 2 closed the one open position (hammer HYPE long) as a stop loss, net -$125.72. One trade is noise, not a verdict on the edge; the book stays live with 0 open positions and no new day-2 signals. Graduation HOLDS as a process.",
+    "clock_offset_s_median_all_samples": 0.7883205413818359,
+    "clock_samples_s": [
+      1.2270195484161377,
+      0.7883205413818359,
+      0.4384729862213135
+    ],
+    "ws_allmids_first_message_ms_median": 263.52326100004575,
+    "ws_btc_trades_first_trade_ms_median": 302.11115900010554,
+    "rest_rtt_ms_successful": [
+      743.4323229999791,
+      931.7735179997726,
+      1012.7317120000043
+    ]
+  }
+}

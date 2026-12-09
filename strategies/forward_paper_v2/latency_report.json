@@ -1,0 +1,119 @@
+{
+  "measured_at_utc": "2026-12-09T14:34:28Z",
+  "rest": {
+    "endpoint": "https://api.hyperliquid.xyz/info",
+    "trials": 5,
+    "rtt_ms": {
+      "values": [
+        null,
+        743.4323229999791,
+        null,
+        null,
+        null
+      ],
+      "median": 743.4323229999791,
+      "min": null,
+      "max": null
+    },
+    "clock_offset_s": {
+      "values": [
+        1.2270195484161377
+      ],
+      "median": 1.2270195484161377
+    },
+    "errors": [
+      "IncompleteRead: IncompleteRead(1128 bytes read, 16563 more expected)",
+      "HTTPError: HTTP Error 429: Too Many Requests",
+      "IncompleteRead: IncompleteRead(1128 bytes read, 16563 more expected)",
+      "IncompleteRead: IncompleteRead(12552 bytes read, 5139 more expected)"
+    ]
+  },
+  "ws": {
+    "endpoint": "wss://api.hyperliquid.xyz/ws",
+    "all_mids": {
+      "subscription": {
+        "type": "allMids"
+      },
+      "trials": 3,
+      "first_message_ms": {
+        "values": [
+          250.1639129995965,
+          263.52326100004575,
+          303.52793600013683
+        ],
+        "median": 263.52326100004575
+      },
+      "first_data_ms": null,
+      "errors": []
+    },
+    "btc_trades": {
+      "subscription": {
+        "type": "trades",
+        "coin": "BTC"
+      },
+      "trials": 3,
+      "first_message_ms": {
+        "values": [
+          290.08589300019594,
+          279.8386560002655,
+          343.8397019999684
+        ],
+        "median": 290.08589300019594
+      },
+      "first_data_ms": {
+        "values": [
+          302.11115900010554,
+          294.9456870001086,
+          350.0534270001481
+        ],
+        "median": 302.11115900010554
+      },
+      "errors": []
+    }
+  },
+  "latest_btc_1h_candle": {
+    "coin": "BTC",
+    "last_bar_t": null,
+    "age_s": null,
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  "clock_offset_s_median": 1.2270195484161377,
+  "clock_verdict": "VM clock lags the Hyperliquid server by ~1.23s (same as batch 59)",
+  "rest_supplement": {
+    "endpoint": "https://api.hyperliquid.xyz/info",
+    "trials": 3,
+    "rtt_ms": {
+      "values": [
+        931.7735179997726,
+        null,
+        1012.7317120000043
+      ],
+      "median": 972.2526149998885,
+      "min": 931.7735179997726,
+      "max": 1012.7317120000043
+    },
+    "clock_offset_s": {
+      "values": [
+        0.7883205413818359,
+        0.4384729862213135
+      ],
+      "median": 0.6133967638015747
+    },
+    "errors": [
+      "IncompleteRead: IncompleteRead(16836 bytes read, 855 more expected)"
+    ]
+  },
+  "latest_btc_1h_candle_retry": {
+    "coin": "BTC",
+    "last_bar_t": 1796824800000,
+    "last_bar_iso": "2026-12-09T14:00:00Z",
+    "age_s": 2226.5825350284576,
+    "error": null
+  },
+  "clock_offset_s_all_samples": [
+    1.2270195484161377,
+    0.7883205413818359,
+    0.4384729862213135
+  ],
+  "clock_offset_s_median_all": 0.7883205413818359
+}
