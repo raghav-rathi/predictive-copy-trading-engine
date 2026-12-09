@@ -1,0 +1,1231 @@
+{
+  "windows": {
+    "W1": [
+      "2026-11-19T14:00:00Z",
+      "2026-11-29T14:00:00Z"
+    ],
+    "W2": [
+      "2026-11-29T14:00:00Z",
+      "2026-12-09T14:00:00Z"
+    ],
+    "R1": [
+      "2026-12-05T03:28:00Z",
+      "2026-12-07T08:44:00Z"
+    ],
+    "R2": [
+      "2026-12-07T08:44:00Z",
+      "2026-12-09T14:00:00Z"
+    ]
+  },
+  "retention_probe": {
+    "coin": "BTC",
+    "requested_start_ms": 1795963536374,
+    "requested_start_iso": "2026-11-29T14:45:36Z",
+    "now_ms": 1796827536374,
+    "now_iso": "2026-12-09T14:45:36Z",
+    "bars": 5000,
+    "earliest_ms": 1796527619999,
+    "earliest_iso": "2026-12-06T03:26:59Z",
+    "latest_ms": 1796827559999,
+    "latest_iso": "2026-12-09T14:45:59Z",
+    "span_hours": 83.32,
+    "retention_days": 3.472,
+    "cap_hit": true
+  },
+  "archive_state": {
+    "BTC": {
+      "n_bars": 6420,
+      "first_iso": "2026-12-05T03:27:59Z",
+      "last_iso": "2026-12-09T14:26:59Z",
+      "n_gaps": 0
+    },
+    "ETH": {
+      "n_bars": 6420,
+      "first_iso": "2026-12-05T03:27:59Z",
+      "last_iso": "2026-12-09T14:26:59Z",
+      "n_gaps": 0
+    },
+    "HYPE": {
+      "n_bars": 6421,
+      "first_iso": "2026-12-05T03:27:59Z",
+      "last_iso": "2026-12-09T14:27:59Z",
+      "n_gaps": 0
+    }
+  },
+  "universe": {
+    "vaults": 15,
+    "leaderboard_requested": 80,
+    "leaderboard_fetched": 0,
+    "leaderboard_error": "IncompleteRead: IncompleteRead(34012661 bytes read, 5386868 more expected)",
+    "wallets_fetched": 15,
+    "labels": [
+      "Aaroh",
+      "GeorgV Copytrading",
+      "Queen [Bee]",
+      "Kairos Fi",
+      "AIQuantPulse",
+      "V3 momentum",
+      "songer1993.hl",
+      "winning-fortunes",
+      "Apex Strategy",
+      "pakhom",
+      "Aquila Chrysaetos",
+      "Vapor Vault",
+      "Black Ops",
+      "Ultron",
+      "69 Jump Street"
+    ]
+  },
+  "wallets_failed": [],
+  "wallets_timed_out": [],
+  "total_fills_w1": 953,
+  "total_fills_w2": 1866,
+  "total_fills_r1": 38,
+  "total_fills_r2": 17,
+  "coins": [
+    "AAVE",
+    "AERO",
+    "ARB",
+    "AVAX",
+    "BNB",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ENA",
+    "ETH",
+    "FARTCOIN",
+    "HYPE",
+    "INJ",
+    "LDO",
+    "LINK",
+    "LIT",
+    "MEME",
+    "MON",
+    "MORPHO",
+    "NEAR",
+    "PAXG",
+    "PUMP",
+    "SOL",
+    "SUI",
+    "TIA",
+    "TRUMP",
+    "TRX",
+    "UNI",
+    "VVV",
+    "WLD",
+    "XMR",
+    "XPL",
+    "XRP",
+    "ZEC",
+    "ZRO",
+    "kBONK",
+    "kPEPE",
+    "kSHIB"
+  ],
+  "scores_w1": {
+    "Aaroh": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "GeorgV Copytrading": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Queen [Bee]": {
+      "fills": 713,
+      "coins": [
+        "AAVE",
+        "AVAX",
+        "BTC",
+        "DOT",
+        "ENA",
+        "ETH",
+        "HYPE",
+        "LINK",
+        "MORPHO",
+        "NEAR",
+        "SOL",
+        "UNI",
+        "WLD",
+        "XMR",
+        "XRP",
+        "ZEC"
+      ],
+      "net_pnl_usd": 0.1839660000000079,
+      "max_dd_usd": 100.33071799999999,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": 14.604176731923292,
+      "markout_300s_n": 5,
+      "markout_600s_bp": 22.196391929991456,
+      "markout_600s_n": 5
+    },
+    "Kairos Fi": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "AIQuantPulse": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "V3 momentum": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "songer1993.hl": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "winning-fortunes": {
+      "fills": 89,
+      "coins": [
+        "ARB",
+        "ENA",
+        "HYPE",
+        "LIT",
+        "NEAR",
+        "PUMP",
+        "VVV",
+        "ZRO"
+      ],
+      "net_pnl_usd": 7.263135999999986,
+      "max_dd_usd": 210.66328200000004,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": 8.7524481156355,
+      "markout_300s_n": 41,
+      "markout_600s_bp": 0.8321897384605393,
+      "markout_600s_n": 41
+    },
+    "Apex Strategy": {
+      "fills": 151,
+      "coins": [
+        "BTC",
+        "ETH",
+        "FARTCOIN",
+        "HYPE",
+        "SOL",
+        "TRUMP",
+        "UNI",
+        "VVV",
+        "XMR",
+        "kBONK",
+        "kPEPE",
+        "kSHIB"
+      ],
+      "net_pnl_usd": -195.36673999999994,
+      "max_dd_usd": 1352.169931,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "pakhom": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Aquila Chrysaetos": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Vapor Vault": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Black Ops": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Ultron": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "69 Jump Street": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    }
+  },
+  "scores_w2": {
+    "Aaroh": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "GeorgV Copytrading": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Queen [Bee]": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Kairos Fi": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "AIQuantPulse": {
+      "fills": 1597,
+      "coins": [
+        "AERO",
+        "AVAX",
+        "BNB",
+        "BTC",
+        "DOGE",
+        "ENA",
+        "ETH",
+        "HYPE",
+        "INJ",
+        "LDO",
+        "LINK",
+        "LIT",
+        "MON",
+        "NEAR",
+        "SOL",
+        "SUI",
+        "TIA",
+        "TRX",
+        "UNI",
+        "VVV",
+        "WLD",
+        "XMR",
+        "XPL",
+        "XRP",
+        "ZEC",
+        "ZRO"
+      ],
+      "net_pnl_usd": 12817.50131700001,
+      "max_dd_usd": 7965.423841000011,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": 2.29304161193501,
+      "markout_300s_n": 33,
+      "markout_600s_bp": 4.460330858176016,
+      "markout_600s_n": 33
+    },
+    "V3 momentum": {
+      "fills": 57,
+      "coins": [
+        "BTC",
+        "ETH",
+        "ZEC"
+      ],
+      "net_pnl_usd": 1282.5797160000004,
+      "max_dd_usd": 6.18821099999991,
+      "markout_60s_bp": 4.735836950475199,
+      "markout_60s_n": 24,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "songer1993.hl": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "winning-fortunes": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Apex Strategy": {
+      "fills": 212,
+      "coins": [
+        "BTC",
+        "ETH",
+        "FARTCOIN",
+        "HYPE",
+        "LIT",
+        "MEME",
+        "NEAR",
+        "PAXG",
+        "SOL",
+        "TRUMP",
+        "UNI",
+        "VVV",
+        "XMR",
+        "ZEC",
+        "kPEPE"
+      ],
+      "net_pnl_usd": -5475.393989,
+      "max_dd_usd": 5483.052877,
+      "markout_60s_bp": 4.243722859535139,
+      "markout_60s_n": 20,
+      "markout_300s_bp": 245.82177842800323,
+      "markout_300s_n": 3,
+      "markout_600s_bp": 360.78489436674926,
+      "markout_600s_n": 3
+    },
+    "pakhom": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Aquila Chrysaetos": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Vapor Vault": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Black Ops": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Ultron": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "69 Jump Street": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    }
+  },
+  "scores_r1": {
+    "Aaroh": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "GeorgV Copytrading": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Queen [Bee]": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Kairos Fi": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "AIQuantPulse": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "V3 momentum": {
+      "fills": 24,
+      "coins": [
+        "ETH",
+        "ZEC"
+      ],
+      "net_pnl_usd": 239.75834400000002,
+      "max_dd_usd": 3.479861999999983,
+      "markout_60s_bp": 4.871923114688991,
+      "markout_60s_n": 23,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "songer1993.hl": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "winning-fortunes": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Apex Strategy": {
+      "fills": 14,
+      "coins": [
+        "BTC",
+        "HYPE",
+        "PAXG"
+      ],
+      "net_pnl_usd": -30.338430999999996,
+      "max_dd_usd": 50.728379999999994,
+      "markout_60s_bp": 12.287821417831985,
+      "markout_60s_n": 10,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "pakhom": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Aquila Chrysaetos": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Vapor Vault": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Black Ops": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Ultron": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "69 Jump Street": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    }
+  },
+  "scores_r2": {
+    "Aaroh": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "GeorgV Copytrading": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Queen [Bee]": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Kairos Fi": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "AIQuantPulse": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "V3 momentum": {
+      "fills": 1,
+      "coins": [
+        "ETH"
+      ],
+      "net_pnl_usd": 36.899111,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": -0.6865774116025338,
+      "markout_60s_n": 1,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "songer1993.hl": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "winning-fortunes": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Apex Strategy": {
+      "fills": 16,
+      "coins": [
+        "BTC",
+        "ETH",
+        "HYPE",
+        "NEAR",
+        "SOL"
+      ],
+      "net_pnl_usd": -165.10575000000003,
+      "max_dd_usd": 173.308579,
+      "markout_60s_bp": -2.353020664402313,
+      "markout_60s_n": 10,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "pakhom": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Aquila Chrysaetos": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Vapor Vault": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Black Ops": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "Ultron": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    },
+    "69 Jump Street": {
+      "fills": 0,
+      "coins": [],
+      "net_pnl_usd": 0.0,
+      "max_dd_usd": 0.0,
+      "markout_60s_bp": null,
+      "markout_60s_n": 0,
+      "markout_300s_bp": null,
+      "markout_300s_n": 0,
+      "markout_600s_bp": null,
+      "markout_600s_n": 0
+    }
+  },
+  "coverage_w1": {
+    "60": {
+      "fills_total": 953,
+      "fills_measured": 0,
+      "coverage": 0.0
+    },
+    "300": {
+      "fills_total": 953,
+      "fills_measured": 46,
+      "coverage": 0.048268625393494226
+    },
+    "600": {
+      "fills_total": 953,
+      "fills_measured": 46,
+      "coverage": 0.048268625393494226
+    }
+  },
+  "coverage_w2": {
+    "60": {
+      "fills_total": 1866,
+      "fills_measured": 44,
+      "coverage": 0.023579849946409433
+    },
+    "300": {
+      "fills_total": 1866,
+      "fills_measured": 36,
+      "coverage": 0.01929260450160772
+    },
+    "600": {
+      "fills_total": 1866,
+      "fills_measured": 36,
+      "coverage": 0.01929260450160772
+    }
+  },
+  "coverage_r1": {
+    "60": {
+      "fills_total": 38,
+      "fills_measured": 33,
+      "coverage": 0.868421052631579
+    },
+    "300": {
+      "fills_total": 38,
+      "fills_measured": 0,
+      "coverage": 0.0
+    },
+    "600": {
+      "fills_total": 38,
+      "fills_measured": 0,
+      "coverage": 0.0
+    }
+  },
+  "coverage_r2": {
+    "60": {
+      "fills_total": 17,
+      "fills_measured": 11,
+      "coverage": 0.6470588235294118
+    },
+    "300": {
+      "fills_total": 17,
+      "fills_measured": 0,
+      "coverage": 0.0
+    },
+    "600": {
+      "fills_total": 17,
+      "fills_measured": 0,
+      "coverage": 0.0
+    }
+  },
+  "spearman_10d_60s": {
+    "rho": null,
+    "n": 0,
+    "labels": [],
+    "w1": [],
+    "w2": [],
+    "verdict": "INCONCLUSIVE"
+  },
+  "spearman_10d_300s": {
+    "rho": null,
+    "n": 0,
+    "labels": [],
+    "w1": [],
+    "w2": [],
+    "verdict": "INCONCLUSIVE"
+  },
+  "spearman_10d_600s": {
+    "rho": null,
+    "n": 0,
+    "labels": [],
+    "w1": [],
+    "w2": [],
+    "verdict": "INCONCLUSIVE"
+  },
+  "spearman_repl_60s": {
+    "rho": null,
+    "n": 1,
+    "labels": [
+      "Apex Strategy"
+    ],
+    "w1": [
+      12.287821417831985
+    ],
+    "w2": [
+      -2.353020664402313
+    ],
+    "verdict": "INCONCLUSIVE"
+  },
+  "spearman_repl_300s": {
+    "rho": null,
+    "n": 0,
+    "labels": [],
+    "w1": [],
+    "w2": [],
+    "verdict": "INCONCLUSIVE"
+  },
+  "spearman_repl_600s": {
+    "rho": null,
+    "n": 0,
+    "labels": [],
+    "w1": [],
+    "w2": [],
+    "verdict": "INCONCLUSIVE"
+  },
+  "gate_verdict_60s_replication": "INCONCLUSIVE",
+  "gate_verdict_60s_10d": "INCONCLUSIVE",
+  "requeries": [],
+  "zero_fill_suspects": [
+    {
+      "label": "Aaroh",
+      "batch59_fills": 1,
+      "error": null
+    },
+    {
+      "label": "GeorgV Copytrading",
+      "batch59_fills": 177,
+      "error": null
+    },
+    {
+      "label": "songer1993.hl",
+      "batch59_fills": 94,
+      "error": null
+    },
+    {
+      "label": "pakhom",
+      "batch59_fills": 268,
+      "error": null
+    },
+    {
+      "label": "Aquila Chrysaetos",
+      "batch59_fills": 6,
+      "error": null
+    },
+    {
+      "label": "Black Ops",
+      "batch59_fills": 99,
+      "error": null
+    },
+    {
+      "label": "Ultron",
+      "batch59_fills": 143,
+      "error": null
+    }
+  ],
+  "candle_fetch_errors": {
+    "1m_live": {
+      "ENA": "IncompleteRead: IncompleteRead(626579 bytes read, 33510 more expected)",
+      "HYPE": "IncompleteRead: IncompleteRead(630863 bytes read, 6393 more expected)",
+      "SOL": "IncompleteRead: IncompleteRead(443795 bytes read, 183769 more expected)",
+      "UNI": "IncompleteRead: IncompleteRead(492347 bytes read, 122530 more expected)",
+      "ZEC": "IncompleteRead: IncompleteRead(386675 bytes read, 237685 more expected)",
+      "NEAR": "IncompleteRead: IncompleteRead(558711 bytes read, 72248 more expected)",
+      "XMR": "IncompleteRead: IncompleteRead(430657 bytes read, 193880 more expected)",
+      "XRP": "IncompleteRead: IncompleteRead(550895 bytes read, 94609 more expected)",
+      "ETH": "IncompleteRead: IncompleteRead(490919 bytes read, 146836 more expected)",
+      "AVAX": "IncompleteRead: IncompleteRead(392387 bytes read, 227751 more expected)",
+      "AAVE": "IncompleteRead: IncompleteRead(399539 bytes read, 220143 more expected)",
+      "BTC": "IncompleteRead: IncompleteRead(646583 bytes read, 14579 more expected)",
+      "WLD": "IncompleteRead: IncompleteRead(522335 bytes read, 118248 more expected)",
+      "LINK": "IncompleteRead: IncompleteRead(493035 bytes read, 124621 more expected)",
+      "LIT": "IncompleteRead: IncompleteRead(435227 bytes read, 187076 more expected)",
+      "VVV": "IncompleteRead: IncompleteRead(449507 bytes read, 169529 more expected)",
+      "PUMP": "IncompleteRead: IncompleteRead(630863 bytes read, 46154 more expected)",
+      "ARB": "IncompleteRead: IncompleteRead(463799 bytes read, 177179 more expected)",
+      "ZRO": "IncompleteRead: IncompleteRead(493775 bytes read, 144383 more expected)",
+      "kPEPE": "IncompleteRead: IncompleteRead(672275 bytes read, 8966 more expected)",
+      "TRUMP": "IncompleteRead: IncompleteRead(470927 bytes read, 179204 more expected)",
+      "kSHIB": "IncompleteRead: IncompleteRead(435227 bytes read, 236499 more expected)",
+      "kBONK": "IncompleteRead: IncompleteRead(439511 bytes read, 234173 more expected)",
+      "FARTCOIN": "IncompleteRead: IncompleteRead(646583 bytes read, 24381 more expected)",
+      "XPL": "IncompleteRead: IncompleteRead(460931 bytes read, 208227 more expected)",
+      "DOGE": "IncompleteRead: IncompleteRead(649439 bytes read, 19852 more expected)",
+      "BNB": "IncompleteRead: IncompleteRead(472367 bytes read, 145020 more expected)",
+      "TRX": "IncompleteRead: IncompleteRead(564423 bytes read, 71293 more expected)",
+      "INJ": "IncompleteRead: IncompleteRead(476639 bytes read, 134603 more expected)",
+      "MON": "IncompleteRead: IncompleteRead(499499 bytes read, 167806 more expected)",
+      "TIA": "IncompleteRead: IncompleteRead(488075 bytes read, 144680 more expected)",
+      "LDO": "IncompleteRead: IncompleteRead(523763 bytes read, 110348 more expected)",
+      "AERO": "IncompleteRead: IncompleteRead(550155 bytes read, 89768 more expected)",
+      "MEME": "IncompleteRead: IncompleteRead(569459 bytes read, 94060 more expected)",
+      "PAXG": "IncompleteRead: IncompleteRead(493775 bytes read, 127885 more expected)"
+    },
+    "5m": {
+      "ENA": "IncompleteRead: IncompleteRead(659435 bytes read, 7013 more expected)",
+      "HYPE": "IncompleteRead: IncompleteRead(530903 bytes read, 117711 more expected)",
+      "SOL": "IncompleteRead: IncompleteRead(552323 bytes read, 87007 more expected)",
+      "UNI": "IncompleteRead: IncompleteRead(515195 bytes read, 113169 more expected)",
+      "ZEC": "IncompleteRead: IncompleteRead(611547 bytes read, 25152 more expected)",
+      "NEAR": "IncompleteRead: IncompleteRead(512939 bytes read, 129986 more expected)",
+      "XMR": "IncompleteRead: IncompleteRead(413055 bytes read, 224266 more expected)",
+      "MORPHO": "IncompleteRead: IncompleteRead(503707 bytes read, 135814 more expected)",
+      "XRP": "IncompleteRead: IncompleteRead(477327 bytes read, 180029 more expected)",
+      "ETH": "IncompleteRead: IncompleteRead(450935 bytes read, 197811 more expected)",
+      "AVAX": "IncompleteRead: IncompleteRead(453791 bytes read, 180328 more expected)",
+      "AAVE": "IncompleteRead: IncompleteRead(400437 bytes read, 231298 more expected)",
+      "BTC": "IncompleteRead: IncompleteRead(438083 bytes read, 233610 more expected)",
+      "WLD": "IncompleteRead: IncompleteRead(500915 bytes read, 152586 more expected)",
+      "LINK": "IncompleteRead: IncompleteRead(442379 bytes read, 188434 more expected)",
+      "LIT": "IncompleteRead: IncompleteRead(479507 bytes read, 154907 more expected)",
+      "VVV": "IncompleteRead: IncompleteRead(475211 bytes read, 158260 more expected)",
+      "ARB": "IncompleteRead: IncompleteRead(545183 bytes read, 108610 more expected)",
+      "kPEPE": "IncompleteRead: IncompleteRead(496643 bytes read, 196887 more expected)",
+      "TRUMP": "IncompleteRead: IncompleteRead(530915 bytes read, 134453 more expected)",
+      "kSHIB": "IncompleteRead: IncompleteRead(568043 bytes read, 116499 more expected)",
+      "kBONK": "IncompleteRead: IncompleteRead(539471 bytes read, 146432 more expected)",
+      "FARTCOIN": "IncompleteRead: IncompleteRead(598031 bytes read, 85655 more expected)",
+      "XPL": "IncompleteRead: IncompleteRead(550895 bytes read, 126948 more expected)",
+      "DOGE": "IncompleteRead: IncompleteRead(558035 bytes read, 123822 more expected)",
+      "TRX": "IncompleteRead: IncompleteRead(575859 bytes read, 73501 more expected)",
+      "INJ": "IncompleteRead: IncompleteRead(493775 bytes read, 130936 more expected)",
+      "MON": "IncompleteRead: IncompleteRead(492347 bytes read, 188569 more expected)",
+      "SUI": "IncompleteRead: IncompleteRead(555179 bytes read, 96011 more expected)",
+      "TIA": "IncompleteRead: IncompleteRead(558035 bytes read, 86967 more expected)",
+      "LDO": "IncompleteRead: IncompleteRead(445235 bytes read, 200663 more expected)",
+      "AERO": "IncompleteRead: IncompleteRead(595163 bytes read, 59000 more expected)",
+      "PAXG": "IncompleteRead: IncompleteRead(473783 bytes read, 156208 more expected)"
+    }
+  },
+  "cache_appended": {
+    "BTC": {
+      "coin": "BTC",
+      "cached_before": 6420,
+      "fetched": 23,
+      "appended": 21,
+      "cached_after": 6441,
+      "oldest_ms": 1796441279999,
+      "oldest_iso": "2026-12-05T03:27:59Z",
+      "newest_ms": 1796827679999,
+      "newest_iso": "2026-12-09T14:47:59Z",
+      "fetch_start_iso": "2026-12-09T14:27:59Z"
+    },
+    "ETH": {
+      "coin": "ETH",
+      "cached_before": 6420,
+      "fetched": 23,
+      "appended": 21,
+      "cached_after": 6441,
+      "oldest_ms": 1796441279999,
+      "oldest_iso": "2026-12-05T03:27:59Z",
+      "newest_ms": 1796827679999,
+      "newest_iso": "2026-12-09T14:47:59Z",
+      "fetch_start_iso": "2026-12-09T14:27:59Z"
+    },
+    "HYPE": {
+      "coin": "HYPE",
+      "cached_before": 6421,
+      "fetched": 22,
+      "appended": 20,
+      "cached_after": 6441,
+      "oldest_ms": 1796441279999,
+      "oldest_iso": "2026-12-05T03:27:59Z",
+      "newest_ms": 1796827679999,
+      "newest_iso": "2026-12-09T14:47:59Z",
+      "fetch_start_iso": "2026-12-09T14:28:59Z"
+    }
+  },
+  "note_10s": "10s markouts not reported: public REST 1m candles cannot resolve 10s.",
+  "note_60s_10d": "60s markouts have zero coverage in W1 (1m archive starts Dec 5 03:27 UTC); the 10-day 60s persistence is INCONCLUSIVE by construction. See the R1/R2 replication split for the 60s test.",
+  "elapsed_s": 222.8
+}
