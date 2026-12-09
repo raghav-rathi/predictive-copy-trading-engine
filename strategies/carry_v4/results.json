@@ -1,0 +1,309 @@
+{
+  "main_window": {
+    "window": [
+      1789048800000,
+      1796824800000
+    ],
+    "bars": 2160,
+    "trigger": {
+      "BTC": {
+        "n_evaluated": 90,
+        "max_mean_apr_pct": 9.782526330000001,
+        "min_mean_apr_pct": 6.475457335,
+        "max_pos_share": 0.975,
+        "max_neg_share": 0.19166666666666668,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      },
+      "ETH": {
+        "n_evaluated": 90,
+        "max_mean_apr_pct": 10.191242380000002,
+        "min_mean_apr_pct": 3.7609989333333336,
+        "max_pos_share": 0.9583333333333334,
+        "max_neg_share": 0.2569444444444444,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      },
+      "HYPE": {
+        "n_evaluated": 90,
+        "max_mean_apr_pct": 12.608955051666667,
+        "min_mean_apr_pct": 8.347663879999999,
+        "max_pos_share": 0.9444444444444444,
+        "max_neg_share": 0.12361111111111112,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      },
+      "SOL": {
+        "n_evaluated": 90,
+        "max_mean_apr_pct": 8.680455793333335,
+        "min_mean_apr_pct": 1.2771158983333337,
+        "max_pos_share": 0.925,
+        "max_neg_share": 0.37916666666666665,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      }
+    },
+    "per_coin": {
+      "BTC": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      },
+      "ETH": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      },
+      "HYPE": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      },
+      "SOL": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      }
+    },
+    "total": {
+      "funding_earned_usd": 0.0,
+      "fees_usd": 0.0,
+      "net_usd": 0.0,
+      "invested_hours": 0,
+      "opens": 0,
+      "closes": 0,
+      "switches": 0
+    },
+    "spot_free_total": {
+      "fees_usd": 0.0,
+      "net_usd": 0.0
+    }
+  },
+  "falsification_window": {
+    "window": [
+      1791554400000,
+      1796738400000
+    ],
+    "bars": 1440,
+    "trigger": {
+      "BTC": {
+        "n_evaluated": 60,
+        "max_mean_apr_pct": 9.782526330000001,
+        "min_mean_apr_pct": 6.505064188333335,
+        "max_pos_share": 0.975,
+        "max_neg_share": 0.19166666666666668,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      },
+      "ETH": {
+        "n_evaluated": 60,
+        "max_mean_apr_pct": 9.892568111666666,
+        "min_mean_apr_pct": 3.7609989333333336,
+        "max_pos_share": 0.9513888888888888,
+        "max_neg_share": 0.2569444444444444,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      },
+      "HYPE": {
+        "n_evaluated": 60,
+        "max_mean_apr_pct": 12.608955051666667,
+        "min_mean_apr_pct": 8.347663879999999,
+        "max_pos_share": 0.9444444444444444,
+        "max_neg_share": 0.1111111111111111,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      },
+      "SOL": {
+        "n_evaluated": 60,
+        "max_mean_apr_pct": 8.680455793333334,
+        "min_mean_apr_pct": 1.3525362133333334,
+        "max_pos_share": 0.925,
+        "max_neg_share": 0.37222222222222223,
+        "days_trigger_std": 0,
+        "days_trigger_rev": 0
+      }
+    },
+    "per_coin": {
+      "BTC": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      },
+      "ETH": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      },
+      "HYPE": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      },
+      "SOL": {
+        "hours": 0,
+        "hours_std": 0,
+        "hours_rev": 0,
+        "funding_usd": 0.0,
+        "funding_std_usd": 0.0,
+        "funding_rev_usd": 0.0,
+        "fees_usd": 0.0,
+        "fees_std_usd": 0.0,
+        "fees_rev_usd": 0.0,
+        "net_usd": 0.0,
+        "net_std_usd": 0.0,
+        "net_rev_usd": 0.0,
+        "apr_pct": 0.0,
+        "apr_std_pct": 0.0,
+        "apr_rev_pct": 0.0,
+        "opens": 0,
+        "closes": 0,
+        "switches": 0,
+        "events": []
+      }
+    },
+    "total": {
+      "funding_earned_usd": 0.0,
+      "fees_usd": 0.0,
+      "net_usd": 0.0,
+      "invested_hours": 0,
+      "opens": 0,
+      "closes": 0,
+      "switches": 0
+    },
+    "spot_free_total": {
+      "fees_usd": 0.0,
+      "net_usd": 0.0
+    }
+  },
+  "gate_apr_pct": 4.5,
+  "trigger": {
+    "mean_apr_pct": 25.0,
+    "mean_rate_per_hour": 2.8538812785388127e-05,
+    "pos_share": 0.8,
+    "neg_share": 0.8,
+    "window_hours": 720
+  },
+  "costs": {
+    "spot_maker_bp": 4.0,
+    "perp_maker_bp": 1.4999999999999998,
+    "leg_change_bp": 5.5,
+    "round_trip_bp": 11.0,
+    "open_close_usd": 5.5,
+    "switch_usd": 11.0,
+    "min_hold_hours": 168,
+    "notional_usd": 10000.0
+  },
+  "verdict": "FAIL (regime shortfall \u2014 the trigger never fired on any coin in 90 days: max 30d-mean APR across coins 12.61%, min 1.28%, vs the +/-25% band; 0 hours deployed, net $0.00)"
+}
