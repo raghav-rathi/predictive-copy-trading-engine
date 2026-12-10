@@ -1,0 +1,1211 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1796911200000,
+    "start": "2026-03-14T22:00:00Z",
+    "end_exclusive": "2026-12-10T14:00:00Z",
+    "hours": 6496.0
+  },
+  "grid": {
+    "thresholds_apr_pct": [
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      30.0
+    ],
+    "positivity": [
+      0.5,
+      0.65,
+      0.8
+    ],
+    "trailing_hours": 720,
+    "notional_usd": 10000.0,
+    "round_trip_bp_per_episode": 11.0
+  },
+  "gate": {
+    "net_apr_total_pct_gt": 4.5,
+    "min_deployed_days": 30.0,
+    "pass": true,
+    "passing_cells": [
+      {
+        "coin": "BTC",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.5,
+        "deployed_days": 179.66666666666666,
+        "net_apr_total_pct": 5.194304814162562,
+        "net_usd": 385.18497800000006
+      },
+      {
+        "coin": "BTC",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.65,
+        "deployed_days": 179.66666666666666,
+        "net_apr_total_pct": 5.194304814162562,
+        "net_usd": 385.18497800000006
+      },
+      {
+        "coin": "BTC",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.8,
+        "deployed_days": 178.45833333333334,
+        "net_apr_total_pct": 5.027476237500002,
+        "net_usd": 372.8137630000001
+      },
+      {
+        "coin": "ETH",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.5,
+        "deployed_days": 173.0,
+        "net_apr_total_pct": 4.5089849316502475,
+        "net_usd": 334.36491000000007
+      },
+      {
+        "coin": "ETH",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.65,
+        "deployed_days": 173.0,
+        "net_apr_total_pct": 4.5089849316502475,
+        "net_usd": 334.36491000000007
+      },
+      {
+        "coin": "HYPE",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.5,
+        "deployed_days": 241.58333333333334,
+        "net_apr_total_pct": 8.672646132266012,
+        "net_usd": 643.1222520000001
+      },
+      {
+        "coin": "HYPE",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.65,
+        "deployed_days": 241.58333333333334,
+        "net_apr_total_pct": 8.672646132266012,
+        "net_usd": 643.1222520000001
+      },
+      {
+        "coin": "HYPE",
+        "threshold_apr_pct": 5.0,
+        "positivity": 0.8,
+        "deployed_days": 231.875,
+        "net_apr_total_pct": 8.221770563977833,
+        "net_usd": 609.6874610000001
+      }
+    ]
+  },
+  "per_coin": {
+    "BTC": {
+      "coin": "BTC",
+      "window_hours": 6496.0,
+      "bars_in_window": 6496,
+      "eligible_hours": 5798,
+      "first_eligible": "2026-04-13T00:00:00Z",
+      "mean_funding_apr_pct_window": 6.131684432327587,
+      "positive_share_window": 0.8186576354679803,
+      "max_trailing30d_mean_apr_pct": 9.801254358332399,
+      "min_trailing30d_mean_apr_pct": -1.033723800000002,
+      "always_on_benchmark": {
+        "deployed_hours": 5798,
+        "episodes": 1,
+        "gross_funding_usd": 444.58330700000005,
+        "net_usd": 433.58330700000005,
+        "net_apr_total_pct": 5.846967009421182
+      },
+      "cells": [
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.5,
+          "deployed_hours": 4312,
+          "deployed_days": 179.66666666666666,
+          "episodes": 1,
+          "gross_funding_usd": 396.18497800000006,
+          "episode_costs_usd": 11.0,
+          "net_usd": 385.18497800000006,
+          "net_apr_deployed_pct": 7.82518647328386,
+          "net_apr_total_pct": 5.194304814162562,
+          "episode_detail": [
+            {
+              "start": "2026-06-13T22:00:00Z",
+              "end_exclusive": "2026-12-10T14:00:00Z",
+              "hours": 4312,
+              "gross_usd": 396.18497800000006,
+              "net_usd": 385.18497800000006
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.65,
+          "deployed_hours": 4312,
+          "deployed_days": 179.66666666666666,
+          "episodes": 1,
+          "gross_funding_usd": 396.18497800000006,
+          "episode_costs_usd": 11.0,
+          "net_usd": 385.18497800000006,
+          "net_apr_deployed_pct": 7.82518647328386,
+          "net_apr_total_pct": 5.194304814162562,
+          "episode_detail": [
+            {
+              "start": "2026-06-13T22:00:00Z",
+              "end_exclusive": "2026-12-10T14:00:00Z",
+              "hours": 4312,
+              "gross_usd": 396.18497800000006,
+              "net_usd": 385.18497800000006
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.8,
+          "deployed_hours": 4283,
+          "deployed_days": 178.45833333333334,
+          "episodes": 2,
+          "gross_funding_usd": 394.8137630000001,
+          "episode_costs_usd": 22.0,
+          "net_usd": 372.8137630000001,
+          "net_apr_deployed_pct": 7.625142572682702,
+          "net_apr_total_pct": 5.027476237500002,
+          "episode_detail": [
+            {
+              "start": "2026-06-14T06:00:00Z",
+              "end_exclusive": "2026-06-22T01:00:00Z",
+              "hours": 187,
+              "gross_usd": 12.374478000000002,
+              "net_usd": 1.3744780000000016
+            },
+            {
+              "start": "2026-06-22T09:00:00Z",
+              "end_exclusive": "2026-12-10T01:00:00Z",
+              "hours": 4096,
+              "gross_usd": 382.4392850000001,
+              "net_usd": 371.4392850000001
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        }
+      ]
+    },
+    "ETH": {
+      "coin": "ETH",
+      "window_hours": 6496.0,
+      "bars_in_window": 6496,
+      "eligible_hours": 5798,
+      "first_eligible": "2026-04-13T00:00:00Z",
+      "mean_funding_apr_pct_window": 6.102804481588672,
+      "positive_share_window": 0.822814039408867,
+      "max_trailing30d_mean_apr_pct": 10.191242379999016,
+      "min_trailing30d_mean_apr_pct": -0.5496240566666757,
+      "always_on_benchmark": {
+        "deployed_hours": 5798,
+        "episodes": 1,
+        "gross_funding_usd": 427.44150500000006,
+        "net_usd": 416.44150500000006,
+        "net_apr_total_pct": 5.615806009544336
+      },
+      "cells": [
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.5,
+          "deployed_hours": 4152,
+          "deployed_days": 173.0,
+          "episodes": 2,
+          "gross_funding_usd": 356.36491000000007,
+          "episode_costs_usd": 22.0,
+          "net_usd": 334.36491000000007,
+          "net_apr_deployed_pct": 7.054519777456648,
+          "net_apr_total_pct": 4.5089849316502475,
+          "episode_detail": [
+            {
+              "start": "2026-05-20T00:00:00Z",
+              "end_exclusive": "2026-06-26T23:00:00Z",
+              "hours": 911,
+              "gross_usd": 56.90462000000001,
+              "net_usd": 45.90462000000001
+            },
+            {
+              "start": "2026-07-09T19:00:00Z",
+              "end_exclusive": "2026-11-21T20:00:00Z",
+              "hours": 3241,
+              "gross_usd": 299.46029000000004,
+              "net_usd": 288.46029000000004
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.65,
+          "deployed_hours": 4152,
+          "deployed_days": 173.0,
+          "episodes": 2,
+          "gross_funding_usd": 356.36491000000007,
+          "episode_costs_usd": 22.0,
+          "net_usd": 334.36491000000007,
+          "net_apr_deployed_pct": 7.054519777456648,
+          "net_apr_total_pct": 4.5089849316502475,
+          "episode_detail": [
+            {
+              "start": "2026-05-20T00:00:00Z",
+              "end_exclusive": "2026-06-26T23:00:00Z",
+              "hours": 911,
+              "gross_usd": 56.90462000000001,
+              "net_usd": 45.90462000000001
+            },
+            {
+              "start": "2026-07-09T19:00:00Z",
+              "end_exclusive": "2026-11-21T20:00:00Z",
+              "hours": 3241,
+              "gross_usd": 299.46029000000004,
+              "net_usd": 288.46029000000004
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.8,
+          "deployed_hours": 3903,
+          "deployed_days": 162.625,
+          "episodes": 3,
+          "gross_funding_usd": 340.37323400000014,
+          "episode_costs_usd": 33.0,
+          "net_usd": 307.37323400000014,
+          "net_apr_deployed_pct": 6.898768972175254,
+          "net_apr_total_pct": 4.144996197413795,
+          "episode_detail": [
+            {
+              "start": "2026-05-21T12:00:00Z",
+              "end_exclusive": "2026-06-11T07:00:00Z",
+              "hours": 499,
+              "gross_usd": 31.846018000000008,
+              "net_usd": 20.846018000000008
+            },
+            {
+              "start": "2026-06-16T08:00:00Z",
+              "end_exclusive": "2026-06-25T12:00:00Z",
+              "hours": 220,
+              "gross_usd": 16.181078000000003,
+              "net_usd": 5.181078000000003
+            },
+            {
+              "start": "2026-07-12T04:00:00Z",
+              "end_exclusive": "2026-11-21T20:00:00Z",
+              "hours": 3184,
+              "gross_usd": 292.34613800000005,
+              "net_usd": 281.34613800000005
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.5,
+          "deployed_hours": 330,
+          "deployed_days": 13.75,
+          "episodes": 1,
+          "gross_funding_usd": 39.57835600000001,
+          "episode_costs_usd": 11.0,
+          "net_usd": 28.578356000000007,
+          "net_apr_deployed_pct": 7.586254501818184,
+          "net_apr_total_pct": 0.3853854657635469,
+          "episode_detail": [
+            {
+              "start": "2026-09-24T23:00:00Z",
+              "end_exclusive": "2026-10-08T17:00:00Z",
+              "hours": 330,
+              "gross_usd": 39.57835600000001,
+              "net_usd": 28.578356000000007
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.65,
+          "deployed_hours": 330,
+          "deployed_days": 13.75,
+          "episodes": 1,
+          "gross_funding_usd": 39.57835600000001,
+          "episode_costs_usd": 11.0,
+          "net_usd": 28.578356000000007,
+          "net_apr_deployed_pct": 7.586254501818184,
+          "net_apr_total_pct": 0.3853854657635469,
+          "episode_detail": [
+            {
+              "start": "2026-09-24T23:00:00Z",
+              "end_exclusive": "2026-10-08T17:00:00Z",
+              "hours": 330,
+              "gross_usd": 39.57835600000001,
+              "net_usd": 28.578356000000007
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.8,
+          "deployed_hours": 330,
+          "deployed_days": 13.75,
+          "episodes": 1,
+          "gross_funding_usd": 39.57835600000001,
+          "episode_costs_usd": 11.0,
+          "net_usd": 28.578356000000007,
+          "net_apr_deployed_pct": 7.586254501818184,
+          "net_apr_total_pct": 0.3853854657635469,
+          "episode_detail": [
+            {
+              "start": "2026-09-24T23:00:00Z",
+              "end_exclusive": "2026-10-08T17:00:00Z",
+              "hours": 330,
+              "gross_usd": 39.57835600000001,
+              "net_usd": 28.578356000000007
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        }
+      ]
+    },
+    "HYPE": {
+      "coin": "HYPE",
+      "window_hours": 6496.0,
+      "bars_in_window": 6496,
+      "eligible_hours": 5798,
+      "first_eligible": "2026-04-13T00:00:00Z",
+      "mean_funding_apr_pct_window": 9.759427698768475,
+      "positive_share_window": 0.9024014778325123,
+      "max_trailing30d_mean_apr_pct": 14.260262258332473,
+      "min_trailing30d_mean_apr_pct": 5.037821858333515,
+      "always_on_benchmark": {
+        "deployed_hours": 5798,
+        "episodes": 1,
+        "gross_funding_usd": 654.1222520000001,
+        "net_usd": 643.1222520000001,
+        "net_apr_total_pct": 8.672646132266012
+      },
+      "cells": [
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.5,
+          "deployed_hours": 5798,
+          "deployed_days": 241.58333333333334,
+          "episodes": 1,
+          "gross_funding_usd": 654.1222520000001,
+          "episode_costs_usd": 11.0,
+          "net_usd": 643.1222520000001,
+          "net_apr_deployed_pct": 9.716714259261817,
+          "net_apr_total_pct": 8.672646132266012,
+          "episode_detail": [
+            {
+              "start": "2026-04-13T00:00:00Z",
+              "end_exclusive": "2026-12-10T14:00:00Z",
+              "hours": 5798,
+              "gross_usd": 654.1222520000001,
+              "net_usd": 643.1222520000001
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.65,
+          "deployed_hours": 5798,
+          "deployed_days": 241.58333333333334,
+          "episodes": 1,
+          "gross_funding_usd": 654.1222520000001,
+          "episode_costs_usd": 11.0,
+          "net_usd": 643.1222520000001,
+          "net_apr_deployed_pct": 9.716714259261817,
+          "net_apr_total_pct": 8.672646132266012,
+          "episode_detail": [
+            {
+              "start": "2026-04-13T00:00:00Z",
+              "end_exclusive": "2026-12-10T14:00:00Z",
+              "hours": 5798,
+              "gross_usd": 654.1222520000001,
+              "net_usd": 643.1222520000001
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 5.0,
+          "positivity": 0.8,
+          "deployed_hours": 5565,
+          "deployed_days": 231.875,
+          "episodes": 2,
+          "gross_funding_usd": 631.6874610000001,
+          "episode_costs_usd": 22.0,
+          "net_usd": 609.6874610000001,
+          "net_apr_deployed_pct": 9.597236582857144,
+          "net_apr_total_pct": 8.221770563977833,
+          "episode_detail": [
+            {
+              "start": "2026-04-13T00:00:00Z",
+              "end_exclusive": "2026-04-29T04:00:00Z",
+              "hours": 388,
+              "gross_usd": 20.001948000000002,
+              "net_usd": 9.001948000000002
+            },
+            {
+              "start": "2026-05-08T21:00:00Z",
+              "end_exclusive": "2026-12-10T14:00:00Z",
+              "hours": 5177,
+              "gross_usd": 611.685513,
+              "net_usd": 600.685513
+            }
+          ],
+          "gate_pass": true
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.5,
+          "deployed_hours": 2682,
+          "deployed_days": 111.75,
+          "episodes": 7,
+          "gross_funding_usd": 323.0579900000001,
+          "episode_costs_usd": 77.0,
+          "net_usd": 246.05799000000007,
+          "net_apr_deployed_pct": 8.036793409395976,
+          "net_apr_total_pct": 3.3181465400246317,
+          "episode_detail": [
+            {
+              "start": "2026-06-05T12:00:00Z",
+              "end_exclusive": "2026-07-20T06:00:00Z",
+              "hours": 1074,
+              "gross_usd": 134.602822,
+              "net_usd": 123.602822
+            },
+            {
+              "start": "2026-07-21T10:00:00Z",
+              "end_exclusive": "2026-07-24T04:00:00Z",
+              "hours": 66,
+              "gross_usd": 5.594899,
+              "net_usd": -5.405101
+            },
+            {
+              "start": "2026-08-21T21:00:00Z",
+              "end_exclusive": "2026-09-20T23:00:00Z",
+              "hours": 722,
+              "gross_usd": 84.026429,
+              "net_usd": 73.026429
+            },
+            {
+              "start": "2026-09-21T02:00:00Z",
+              "end_exclusive": "2026-09-21T04:00:00Z",
+              "hours": 2,
+              "gross_usd": 0.9692549999999999,
+              "net_usd": -10.030745
+            },
+            {
+              "start": "2026-09-21T20:00:00Z",
+              "end_exclusive": "2026-09-21T21:00:00Z",
+              "hours": 1,
+              "gross_usd": 0.24929199999999999,
+              "net_usd": -10.750708
+            },
+            {
+              "start": "2026-10-14T12:00:00Z",
+              "end_exclusive": "2026-10-17T15:00:00Z",
+              "hours": 75,
+              "gross_usd": 7.676414000000001,
+              "net_usd": -3.323585999999999
+            },
+            {
+              "start": "2026-10-30T09:00:00Z",
+              "end_exclusive": "2026-11-30T07:00:00Z",
+              "hours": 742,
+              "gross_usd": 89.938879,
+              "net_usd": 78.938879
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.65,
+          "deployed_hours": 2682,
+          "deployed_days": 111.75,
+          "episodes": 7,
+          "gross_funding_usd": 323.0579900000001,
+          "episode_costs_usd": 77.0,
+          "net_usd": 246.05799000000007,
+          "net_apr_deployed_pct": 8.036793409395976,
+          "net_apr_total_pct": 3.3181465400246317,
+          "episode_detail": [
+            {
+              "start": "2026-06-05T12:00:00Z",
+              "end_exclusive": "2026-07-20T06:00:00Z",
+              "hours": 1074,
+              "gross_usd": 134.602822,
+              "net_usd": 123.602822
+            },
+            {
+              "start": "2026-07-21T10:00:00Z",
+              "end_exclusive": "2026-07-24T04:00:00Z",
+              "hours": 66,
+              "gross_usd": 5.594899,
+              "net_usd": -5.405101
+            },
+            {
+              "start": "2026-08-21T21:00:00Z",
+              "end_exclusive": "2026-09-20T23:00:00Z",
+              "hours": 722,
+              "gross_usd": 84.026429,
+              "net_usd": 73.026429
+            },
+            {
+              "start": "2026-09-21T02:00:00Z",
+              "end_exclusive": "2026-09-21T04:00:00Z",
+              "hours": 2,
+              "gross_usd": 0.9692549999999999,
+              "net_usd": -10.030745
+            },
+            {
+              "start": "2026-09-21T20:00:00Z",
+              "end_exclusive": "2026-09-21T21:00:00Z",
+              "hours": 1,
+              "gross_usd": 0.24929199999999999,
+              "net_usd": -10.750708
+            },
+            {
+              "start": "2026-10-14T12:00:00Z",
+              "end_exclusive": "2026-10-17T15:00:00Z",
+              "hours": 75,
+              "gross_usd": 7.676414000000001,
+              "net_usd": -3.323585999999999
+            },
+            {
+              "start": "2026-10-30T09:00:00Z",
+              "end_exclusive": "2026-11-30T07:00:00Z",
+              "hours": 742,
+              "gross_usd": 89.938879,
+              "net_usd": 78.938879
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 10.0,
+          "positivity": 0.8,
+          "deployed_hours": 2682,
+          "deployed_days": 111.75,
+          "episodes": 7,
+          "gross_funding_usd": 323.0579900000001,
+          "episode_costs_usd": 77.0,
+          "net_usd": 246.05799000000007,
+          "net_apr_deployed_pct": 8.036793409395976,
+          "net_apr_total_pct": 3.3181465400246317,
+          "episode_detail": [
+            {
+              "start": "2026-06-05T12:00:00Z",
+              "end_exclusive": "2026-07-20T06:00:00Z",
+              "hours": 1074,
+              "gross_usd": 134.602822,
+              "net_usd": 123.602822
+            },
+            {
+              "start": "2026-07-21T10:00:00Z",
+              "end_exclusive": "2026-07-24T04:00:00Z",
+              "hours": 66,
+              "gross_usd": 5.594899,
+              "net_usd": -5.405101
+            },
+            {
+              "start": "2026-08-21T21:00:00Z",
+              "end_exclusive": "2026-09-20T23:00:00Z",
+              "hours": 722,
+              "gross_usd": 84.026429,
+              "net_usd": 73.026429
+            },
+            {
+              "start": "2026-09-21T02:00:00Z",
+              "end_exclusive": "2026-09-21T04:00:00Z",
+              "hours": 2,
+              "gross_usd": 0.9692549999999999,
+              "net_usd": -10.030745
+            },
+            {
+              "start": "2026-09-21T20:00:00Z",
+              "end_exclusive": "2026-09-21T21:00:00Z",
+              "hours": 1,
+              "gross_usd": 0.24929199999999999,
+              "net_usd": -10.750708
+            },
+            {
+              "start": "2026-10-14T12:00:00Z",
+              "end_exclusive": "2026-10-17T15:00:00Z",
+              "hours": 75,
+              "gross_usd": 7.676414000000001,
+              "net_usd": -3.323585999999999
+            },
+            {
+              "start": "2026-10-30T09:00:00Z",
+              "end_exclusive": "2026-11-30T07:00:00Z",
+              "hours": 742,
+              "gross_usd": 89.938879,
+              "net_usd": 78.938879
+            }
+          ],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 15.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 20.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 25.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.5,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.65,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        },
+        {
+          "threshold_apr_pct": 30.0,
+          "positivity": 0.8,
+          "deployed_hours": 0,
+          "deployed_days": 0.0,
+          "episodes": 0,
+          "gross_funding_usd": 0.0,
+          "episode_costs_usd": 0.0,
+          "net_usd": 0.0,
+          "net_apr_deployed_pct": 0.0,
+          "net_apr_total_pct": 0.0,
+          "episode_detail": [],
+          "gate_pass": false
+        }
+      ]
+    }
+  },
+  "caveats": [
+    "Frontier/falsification scan, not parameter tuning: a low threshold clearing in-sample is selection, not evidence the threshold was knowable ex ante.",
+    "Spot-leg basis risk unmodelled: all APRs are upper bounds.",
+    "Maker fill assumed at each episode open/close; non-fill is a missed deployment, not modelled.",
+    "Denominator is $10k notional; perp margin capital beyond that would lower APR on total capital further.",
+    "First ~29 window days are warmup (trailing 720h not yet available in cache) and count as idle in total-capital APR."
+  ]
+}
