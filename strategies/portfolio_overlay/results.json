@@ -1,0 +1,155 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1796911200000,
+    "bars": {
+      "BTC": 6496,
+      "ETH": 6496,
+      "HYPE": 6494
+    }
+  },
+  "cost_model": "maker-haircut 9bp RT (1.5bp fee + 3.0bp haircut per side)",
+  "baseline": {
+    "trades": 348,
+    "wins": 150,
+    "win_rate": 0.43103448275862066,
+    "net": 10167.085337947123,
+    "gross": 12721.726485591904,
+    "fees": 2554.64114764478,
+    "PF": 1.590110054479496
+  },
+  "per_strategy": {
+    "day_of_week_effect": {
+      "trades": 228,
+      "wins": 100,
+      "win_rate": 0.43859649122807015,
+      "net": 6565.849221900244,
+      "gross": 8221.589814448178,
+      "fees": 1655.7405925479338,
+      "PF": 1.6064720508739316
+    },
+    "hammer": {
+      "trades": 120,
+      "wins": 50,
+      "win_rate": 0.4166666666666667,
+      "net": 3601.2361160468795,
+      "gross": 4500.136671143726,
+      "fees": 898.9005550968468,
+      "PF": 1.5624441900342585
+    }
+  },
+  "per_book": {
+    "day_of_week_effect:BTC": {
+      "trades": 76,
+      "wins": 30,
+      "win_rate": 0.39473684210526316,
+      "net": 1462.734786652829,
+      "gross": 2183.5015171796217,
+      "fees": 720.7667305267928,
+      "PF": 1.3928705219150583
+    },
+    "day_of_week_effect:ETH": {
+      "trades": 76,
+      "wins": 40,
+      "win_rate": 0.5263157894736842,
+      "net": 3535.589690320622,
+      "gross": 4131.107108641437,
+      "fees": 595.5174183208161,
+      "PF": 2.067654918654725
+    },
+    "day_of_week_effect:HYPE": {
+      "trades": 76,
+      "wins": 30,
+      "win_rate": 0.39473684210526316,
+      "net": 1567.524744926794,
+      "gross": 1906.9811886271193,
+      "fees": 339.45644370032505,
+      "PF": 1.413425178780894
+    },
+    "hammer:BTC": {
+      "trades": 37,
+      "wins": 14,
+      "win_rate": 0.3783783783783784,
+      "net": 254.66271363276337,
+      "gross": 594.1773577017426,
+      "fees": 339.5146440689793,
+      "PF": 1.1215535796562974
+    },
+    "hammer:ETH": {
+      "trades": 41,
+      "wins": 18,
+      "win_rate": 0.43902439024390244,
+      "net": 2695.3186436936917,
+      "gross": 3067.9238573411153,
+      "fees": 372.6052136474238,
+      "PF": 2.2016228392065353
+    },
+    "hammer:HYPE": {
+      "trades": 42,
+      "wins": 18,
+      "win_rate": 0.42857142857142855,
+      "net": 651.2547587204239,
+      "gross": 838.0354561008676,
+      "fees": 186.7806973804436,
+      "PF": 1.3154231457895202
+    }
+  },
+  "baseline_daily": {
+    "net_pnl_usd": 10537.794745759995,
+    "end_equity_usd": 70537.79474576,
+    "sharpe_daily": 2.617457705207658,
+    "max_dd_pct": -3.1166850628659355,
+    "worst_week_pct": -1.5616697704900928,
+    "worst_week_end": "2026-05-17",
+    "days": 270
+  },
+  "inverse_vol": {
+    "net_pnl_usd": 9489.204413967382,
+    "end_equity_usd": 69489.20441396738,
+    "sharpe_daily": 2.378328364402743,
+    "max_dd_pct": -3.3929301424961484,
+    "worst_week_pct": -1.6592110446523978,
+    "worst_week_end": "2026-05-17",
+    "days": 270,
+    "avg_weights": {
+      "day_of_week_effect:BTC": 0.21705503919552982,
+      "day_of_week_effect:ETH": 0.1665480574295769,
+      "day_of_week_effect:HYPE": 0.11639690337489325,
+      "hammer:BTC": 0.21705503919552982,
+      "hammer:ETH": 0.1665480574295769,
+      "hammer:HYPE": 0.11639690337489325
+    }
+  },
+  "throttle": {
+    "net_pnl_usd": 10537.794745759995,
+    "end_equity_usd": 70537.79474576,
+    "sharpe_daily": 2.617457705207658,
+    "max_dd_pct": -3.1166850628659355,
+    "worst_week_pct": -1.5616697704900928,
+    "worst_week_end": "2026-05-17",
+    "days": 270,
+    "days_throttled": 0
+  },
+  "correlation_dow_hammer_daily": 0.12347370484195325,
+  "daily_days": 270,
+  "first_return_day": "2026-03-16",
+  "last_return_day": "2026-12-10",
+  "gate": {
+    "inverse_vol": {
+      "maxdd_improvement_rel": -0.08863426174224776,
+      "net_retention": 0.9004924315673802,
+      "maxdd_improves_ge_20pct": false,
+      "net_retains_ge_80pct": true,
+      "passes": false
+    },
+    "throttle": {
+      "maxdd_improvement_rel": 0.0,
+      "net_retention": 1.0,
+      "maxdd_improves_ge_20pct": false,
+      "net_retains_ge_80pct": true,
+      "passes": false
+    },
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
