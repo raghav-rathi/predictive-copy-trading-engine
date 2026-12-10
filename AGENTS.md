@@ -640,6 +640,20 @@ winners: cascade_filter_v2:dir3 +10275.46
 losers: fade_v4 -41605.57, maker_pullback -12426.03, slow_copy_v4 -6880.81, flow_gate_v2 gated +3735.90 vs ungated +10167.09 FAIL, markout_v2 60s rho +0.191 FAIL, carry_v4 0 deployments, forward_paper_v2 -125.72 OOS
 verdict: Worst batch by dollars since the fee-story era (-$50,637 across 48,583 trades, PF 0.78) — fade_v4's 46k-trade book is a real negative, not a scratch; markout 60s pass does NOT replicate (rho +0.191, n=16); slow-copy selection gap $27.57/trip fills losers and misses winners; carry trigger never fired in 90 days; cascade dir3 passes gate by $47 (noise); copy thesis CLOSED — persistence, selection and fade all fail
 <!-- experiment:end -->
+<!-- experiment:start id=61 -->
+batch: 61
+date: 2026-12-10
+commits: 33
+strategies: 6
+trades: 348
+net_usd: 10167.09
+gross_usd: 12721.73
+fees_usd: 2554.64
+pf: 1.59
+winners: portfolio_overlay baseline +10167.09 (re-run winners, not new alpha), winner_placebo PASS p=0.0011, cost_breakeven 45.44bp
+losers: cascade_placebo FAIL dir3 53.5th pct, portfolio_overlay FAIL, carry_frontier selective trigger falsified
+verdict: Falsification batch: counted print is dow+hammer re-run, not new alpha; winners survive placebo+cost tests but selection uncorrected, cascade dir3 shown noise, overlays fail, carry trigger falsified (always-on wins), forward OOS day3 0 fills 2 open
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
