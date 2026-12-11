@@ -1,0 +1,172 @@
+{
+  "unit": "drawdown_circuit_breaker",
+  "batch": 62,
+  "diagnostic_not_double_counted": true,
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1796997600000
+  },
+  "cost_model": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+  "baseline_combined_mtm": {
+    "trades": 351,
+    "win_rate": 0.4358974358974359,
+    "net_pnl_usd": 10853.600093889843,
+    "gross_pnl_usd": 13418.931279962815,
+    "total_fees_usd": 2565.331186072972,
+    "sharpe": 2.83498769330517,
+    "max_dd_pct": -3.373733543131642,
+    "expectancy_usd": 30.921937589429753,
+    "profit_factor": 1.6299562096522364,
+    "end_equity": 70853.60009388987
+  },
+  "baseline_no_breaker_realized": {
+    "trades_taken": 351,
+    "trades_skipped": 0,
+    "net_pnl_usd": 10853.600093889843,
+    "max_dd_pct": -3.153029857801254,
+    "end_equity_usd": 70853.60009388975
+  },
+  "grid": {
+    "thresholds": [
+      0.02,
+      0.03,
+      0.05
+    ],
+    "cooldown_days": [
+      3,
+      7,
+      14
+    ]
+  },
+  "cells": [
+    {
+      "trades_taken": 345,
+      "trades_skipped": 6,
+      "net_pnl_usd": 10774.395282049005,
+      "max_dd_pct": -3.274421052192822,
+      "end_equity_usd": 70774.39528204892,
+      "threshold": 0.02,
+      "cooldown_days": 3.0,
+      "halts": 1,
+      "time_halted_days": 3.0,
+      "maxdd_cut_pct_relative": -3.849985565192804,
+      "net_retained_pct": 99.27024387156638
+    },
+    {
+      "trades_taken": 341,
+      "trades_skipped": 10,
+      "net_pnl_usd": 11026.342390569933,
+      "max_dd_pct": -2.888280870604894,
+      "end_equity_usd": 71026.34239056983,
+      "threshold": 0.02,
+      "cooldown_days": 7.0,
+      "halts": 1,
+      "time_halted_days": 7.0,
+      "maxdd_cut_pct_relative": 8.396653350469109,
+      "net_retained_pct": 101.5915668090382
+    },
+    {
+      "trades_taken": 332,
+      "trades_skipped": 19,
+      "net_pnl_usd": 11594.52589429842,
+      "max_dd_pct": -2.0174692046446197,
+      "end_equity_usd": 71594.52589429835,
+      "threshold": 0.02,
+      "cooldown_days": 14.0,
+      "halts": 1,
+      "time_halted_days": 14.0,
+      "maxdd_cut_pct_relative": 36.01490326350765,
+      "net_retained_pct": 106.8265441328144
+    },
+    {
+      "trades_taken": 348,
+      "trades_skipped": 3,
+      "net_pnl_usd": 10464.32737049571,
+      "max_dd_pct": -3.7263409566357013,
+      "end_equity_usd": 70464.32737049565,
+      "threshold": 0.03,
+      "cooldown_days": 3.0,
+      "halts": 1,
+      "time_halted_days": 3.0,
+      "maxdd_cut_pct_relative": -18.18286298228213,
+      "net_retained_pct": 96.4134230114736
+    },
+    {
+      "trades_taken": 345,
+      "trades_skipped": 6,
+      "net_pnl_usd": 10500.214583868954,
+      "max_dd_pct": -3.6713393526483387,
+      "end_equity_usd": 70500.21458386889,
+      "threshold": 0.03,
+      "cooldown_days": 7.0,
+      "halts": 1,
+      "time_halted_days": 7.0,
+      "maxdd_cut_pct_relative": -16.43845818854772,
+      "net_retained_pct": 96.74407102745722
+    },
+    {
+      "trades_taken": 338,
+      "trades_skipped": 13,
+      "net_pnl_usd": 9406.242151645365,
+      "max_dd_pct": -3.153029857801254,
+      "end_equity_usd": 69406.24215164532,
+      "threshold": 0.03,
+      "cooldown_days": 14.0,
+      "halts": 1,
+      "time_halted_days": 14.0,
+      "maxdd_cut_pct_relative": 0.0,
+      "net_retained_pct": 86.66472018755063
+    },
+    {
+      "trades_taken": 351,
+      "trades_skipped": 0,
+      "net_pnl_usd": 10853.600093889843,
+      "max_dd_pct": -3.153029857801254,
+      "end_equity_usd": 70853.60009388975,
+      "threshold": 0.05,
+      "cooldown_days": 3.0,
+      "halts": 0,
+      "time_halted_days": 0.0,
+      "maxdd_cut_pct_relative": 0.0,
+      "net_retained_pct": 100.0
+    },
+    {
+      "trades_taken": 351,
+      "trades_skipped": 0,
+      "net_pnl_usd": 10853.600093889843,
+      "max_dd_pct": -3.153029857801254,
+      "end_equity_usd": 70853.60009388975,
+      "threshold": 0.05,
+      "cooldown_days": 7.0,
+      "halts": 0,
+      "time_halted_days": 0.0,
+      "maxdd_cut_pct_relative": 0.0,
+      "net_retained_pct": 100.0
+    },
+    {
+      "trades_taken": 351,
+      "trades_skipped": 0,
+      "net_pnl_usd": 10853.600093889843,
+      "max_dd_pct": -3.153029857801254,
+      "end_equity_usd": 70853.60009388975,
+      "threshold": 0.05,
+      "cooldown_days": 14.0,
+      "halts": 0,
+      "time_halted_days": 0.0,
+      "maxdd_cut_pct_relative": 0.0,
+      "net_retained_pct": 100.0
+    }
+  ],
+  "gate": {
+    "any_cell_cuts_maxdd_30pct_and_retains_80pct_net": true,
+    "qualifying_cells": [
+      {
+        "threshold": 0.02,
+        "cooldown_days": 14.0
+      }
+    ],
+    "passes": true
+  },
+  "verdict": "PASS",
+  "caveat": "Batch 61 portfolio_overlay FAILED its gate; this is the entry-level variant. Realized-equity DD understates MTM DD. In-sample, selection-biased underlyings. Paper only."
+}
