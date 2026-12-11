@@ -654,6 +654,20 @@ winners: portfolio_overlay baseline +10167.09 (re-run winners, not new alpha), w
 losers: cascade_placebo FAIL dir3 53.5th pct, portfolio_overlay FAIL, carry_frontier selective trigger falsified
 verdict: Falsification batch: counted print is dow+hammer re-run, not new alpha; winners survive placebo+cost tests but selection uncorrected, cascade dir3 shown noise, overlays fail, carry trigger falsified (always-on wins), forward OOS day3 0 fills 2 open
 <!-- experiment:end -->
+<!-- experiment:start id=62 -->
+batch: 62
+date: 2026-12-11
+commits: 74
+strategies: 10
+trades: 351
+net_usd: 10853.6
+gross_usd: 13418.93
+fees_usd: 2565.33
+pf: 1.63
+winners: winner_subperiod PASS halves, volatility_regime_gate PASS, carry_deployment PASS 5.18% APR, execution_latency PASS 283ms, forward_paper_v4 OOS +170.51 n=3
+losers: selection_correction FAIL Bonferroni p=0.7457, winner_leave_one_out FAIL top10=59% net, funding_overlay_winners FAIL, risk_sizing_kelly FAIL half-Kelly ruin 100%
+verdict: Winner audit: counted print is dow+hammer re-run extended 1 day, not new alpha; selection correction kills significance (p=0.75 at 678 trials), concentration high, but subperiod/vol-gate/carry/latency pass and forward OOS day4 cum +170.51 (n=3); no sizing up, forward paper remains arbiter
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
