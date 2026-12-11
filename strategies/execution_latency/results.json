@@ -1,0 +1,147 @@
+{
+  "unit": "execution_latency",
+  "batch": 62,
+  "window_ms": [
+    1773525600000,
+    1796997600000
+  ],
+  "probe": {
+    "n_samples": 40,
+    "failures": 0,
+    "min_ms": 193.6637129999781,
+    "median_ms": 283.02119750003385,
+    "mean_ms": 273.6722862999869,
+    "p90_ms": 341.6125906000616,
+    "p99_ms": 659.6431346699625,
+    "max_ms": 716.1484199999677,
+    "cold_first_ms": 716.1484199999677,
+    "median_warm_ms": 272.84379299999273,
+    "endpoint": "https://api.hyperliquid.xyz/info",
+    "payload": {
+      "type": "allMids"
+    },
+    "transport": "requests_keepalive",
+    "measured_at_utc": "2026-12-11T14:18:34Z",
+    "samples_ms": [
+      716.15,
+      219.0,
+      301.88,
+      220.64,
+      213.85,
+      194.69,
+      295.87,
+      195.13,
+      194.65,
+      293.9,
+      196.42,
+      195.65,
+      296.11,
+      313.18,
+      194.6,
+      294.75,
+      272.84,
+      341.48,
+      196.39,
+      293.2,
+      195.48,
+      208.47,
+      295.87,
+      294.75,
+      417.05,
+      195.48,
+      195.12,
+      193.73,
+      304.51,
+      196.01,
+      194.71,
+      294.7,
+      210.68,
+      294.74,
+      193.66,
+      295.31,
+      571.26,
+      308.2,
+      303.98,
+      342.79
+    ],
+    "errors": [],
+    "caveats": [
+      "VM egress is proxied; RTT includes the proxy hop.",
+      "REST /info RTT != signed /exchange order latency; WebSocket would differ (no per-request HTTP overhead).",
+      "p99 at this n is ~worst observed, not a stable tail."
+    ]
+  },
+  "delay_cost_model": {
+    "formula": "cost_bp = median_1h_range_bp * 0.5 * sqrt(delay_s/3600)",
+    "basis": "Brownian E|move| from 1h range, full move charged (conservative upper-bound proxy)",
+    "per_coin": {
+      "BTC": {
+        "bars": 6520,
+        "median_range_bp": 47.7535921486347,
+        "mean_range_bp": 62.04655027858478,
+        "p90_range_bp": 116.2729752492204,
+        "delay_cost_bp": {
+          "0.25s": 0.19897330061931126,
+          "0.5s": 0.28139074028596894,
+          "1s": 0.3979466012386225,
+          "2s": 0.5627814805719379
+        },
+        "delay_cost_bp_p90_range": {
+          "0.25s": 0.48447073020508497,
+          "0.5s": 0.6851450772288279,
+          "1s": 0.9689414604101699,
+          "2s": 1.3702901544576558
+        }
+      },
+      "ETH": {
+        "bars": 6520,
+        "median_range_bp": 61.2782674701023,
+        "mean_range_bp": 78.22732787597543,
+        "p90_range_bp": 144.59267955355025,
+        "delay_cost_bp": {
+          "0.25s": 0.2553261144587596,
+          "0.5s": 0.361085653895603,
+          "1s": 0.5106522289175192,
+          "2s": 0.722171307791206
+        },
+        "delay_cost_bp_p90_range": {
+          "0.25s": 0.6024694981397927,
+          "0.5s": 0.852020535185407,
+          "1s": 1.2049389962795853,
+          "2s": 1.704041070370814
+        }
+      },
+      "HYPE": {
+        "bars": 6518,
+        "median_range_bp": 108.2141185571452,
+        "mean_range_bp": 129.0347634334797,
+        "p90_range_bp": 226.54436393650937,
+        "delay_cost_bp": {
+          "0.25s": 0.45089216065477167,
+          "0.5s": 0.6376578087656866,
+          "1s": 0.9017843213095433,
+          "2s": 1.2753156175313731
+        },
+        "delay_cost_bp_p90_range": {
+          "0.25s": 0.9439348497354557,
+          "0.5s": 1.334925466492491,
+          "1s": 1.8878696994709114,
+          "2s": 2.669850932984982
+        }
+      }
+    },
+    "worst_coin": "HYPE",
+    "worst_1s_cost_bp": 0.9017843213095433,
+    "haircut_budget_bp": 9.0
+  },
+  "gate": {
+    "pass": true,
+    "status": "PASS",
+    "median_rtt_ms": 283.02119750003385,
+    "delay_cost_1s_bp": 0.9017843213095433,
+    "thresholds": {
+      "median_rtt_ms_lt": 500.0,
+      "delay_cost_1s_bp_lt": 3.0
+    }
+  }
+}

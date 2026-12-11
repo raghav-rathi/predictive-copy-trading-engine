@@ -1,0 +1,127 @@
+{
+  "unit": "risk_sizing_kelly",
+  "batch": 62,
+  "diagnostic_not_double_counted": true,
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1796997600000,
+    "window_years": 0.7437827971708875
+  },
+  "cost_model": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+  "baseline_combined": {
+    "trades": 351,
+    "win_rate": 0.4358974358974359,
+    "net_pnl_usd": 10853.600093889843,
+    "gross_pnl_usd": 13418.931279962815,
+    "total_fees_usd": 2565.331186072972,
+    "sharpe": 2.83498769330517,
+    "max_dd_pct": -3.373733543131642,
+    "expectancy_usd": 30.921937589429753,
+    "profit_factor": 1.6299562096522364,
+    "end_equity": 70853.60009388987
+  },
+  "return_series": {
+    "n_trades": 351,
+    "mean": 0.0030921937589429753,
+    "sd": 0.017749365406846542,
+    "min": -0.013707326288607621,
+    "max": 0.11827986065481821,
+    "per_underlying_trades": {
+      "day_of_week_effect": 231,
+      "hammer": 120
+    }
+  },
+  "kelly": {
+    "f_star_mean_var": 9.8152426053074,
+    "f_star_empirical": 13.515,
+    "half_kelly": 6.7575,
+    "quarter_kelly": 3.37875,
+    "log_growth_per_trade": {
+      "full_kelly": 0.018890937772897198,
+      "half_kelly": 0.014546434211498349,
+      "quarter_kelly": 0.008749600384574036,
+      "current_1.0x": 0.0029346920791506305
+    }
+  },
+  "bootstrap": {
+    "n_paths": 5000,
+    "seed": 62001,
+    "ruin_dd_threshold": 0.3,
+    "sizes": {
+      "0.25x_current": {
+        "size_multiplier": 0.25,
+        "median_terminal_growth": 1.3079255234201583,
+        "p05_terminal_growth": 1.148712635333247,
+        "p95_terminal_growth": 1.5027672836933978,
+        "prob_terminal_below_start": 0.0,
+        "median_max_dd": 0.03266617202146527,
+        "p95_max_dd": 0.05457678166120739,
+        "ruin_prob_dd_gt_30pct": 0.0
+      },
+      "0.5x_current": {
+        "size_multiplier": 0.5,
+        "median_terminal_growth": 1.6991436254186527,
+        "p05_terminal_growth": 1.3123330350719227,
+        "p95_terminal_growth": 2.234614372380316,
+        "prob_terminal_below_start": 0.0,
+        "median_max_dd": 0.06454387427981684,
+        "p95_max_dd": 0.10670796082983354,
+        "ruin_prob_dd_gt_30pct": 0.0
+      },
+      "1.0x_current": {
+        "size_multiplier": 1.0,
+        "median_terminal_growth": 2.8130736860289804,
+        "p05_terminal_growth": 1.6808399935813536,
+        "p95_terminal_growth": 4.842180307341659,
+        "prob_terminal_below_start": 0.0,
+        "median_max_dd": 0.12611253243068526,
+        "p95_max_dd": 0.2040381068095543,
+        "ruin_prob_dd_gt_30pct": 0.001
+      },
+      "quarter_kelly": {
+        "size_multiplier": 3.37875,
+        "median_terminal_growth": 21.761653170067955,
+        "p05_terminal_growth": 4.055530613754685,
+        "p95_terminal_growth": 127.7489805021374,
+        "prob_terminal_below_start": 0.0,
+        "median_max_dd": 0.3769794011770464,
+        "p95_max_dd": 0.5565276876540831,
+        "ruin_prob_dd_gt_30pct": 0.8284
+      },
+      "half_kelly": {
+        "size_multiplier": 6.7575,
+        "median_terminal_growth": 166.84966070205667,
+        "p05_terminal_growth": 6.799500309587959,
+        "p95_terminal_growth": 5010.847370650195,
+        "prob_terminal_below_start": 0.0026,
+        "median_max_dd": 0.6354609267955488,
+        "p95_max_dd": 0.82625518509735,
+        "ruin_prob_dd_gt_30pct": 1.0
+      },
+      "full_kelly": {
+        "size_multiplier": 13.515,
+        "median_terminal_growth": 777.3681976970063,
+        "p05_terminal_growth": 1.8905725130271231,
+        "p95_terminal_growth": 421913.19900519936,
+        "prob_terminal_below_start": 0.0346,
+        "median_max_dd": 0.90388971566958,
+        "p95_max_dd": 0.9857140685087953,
+        "ruin_prob_dd_gt_30pct": 1.0
+      }
+    }
+  },
+  "vol_target": {
+    "per_trade_sd": 0.017749365406846542,
+    "trades_per_year": 471.9119631901841,
+    "ann_vol_at_current_size": 0.38557895667822595,
+    "target_ann_vol": 0.1,
+    "size_multiplier_for_target": 0.25935025308824666
+  },
+  "gate": {
+    "half_kelly_ruin_prob_lt_1pct": false,
+    "half_kelly_median_growth_gt_current": true,
+    "passes": false
+  },
+  "verdict": "FAIL",
+  "caveat": "In-sample, selection-biased winner inputs; Kelly figures are upper bounds. Sequential compounding of overlapping books overstates growth/vol. Paper only."
+}

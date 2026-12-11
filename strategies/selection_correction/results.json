@@ -1,0 +1,261 @@
+{
+  "unit": "selection_correction",
+  "batch": 62,
+  "diagnostic_not_double_counted": true,
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1796997600000
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "headline_current_window": {
+    "haircut": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.4458874458874459,
+        "net_pnl_usd": 7252.363977842964,
+        "gross_pnl_usd": 8918.79460881909,
+        "total_fees_usd": 1666.430630976125,
+        "sharpe": 2.309753611062928,
+        "max_dd_pct": -5.1494522296588086,
+        "expectancy_usd": 31.395515055597247,
+        "profit_factor": 1.6698838043152178,
+        "end_equity": 37252.36397784297
+      },
+      "hammer": {
+        "trades": 120,
+        "win_rate": 0.4166666666666667,
+        "net_pnl_usd": 3601.2361160468795,
+        "gross_pnl_usd": 4500.136671143726,
+        "total_fees_usd": 898.9005550968468,
+        "sharpe": 1.873316796797927,
+        "max_dd_pct": -3.8544643858392935,
+        "expectancy_usd": 30.01030096705733,
+        "profit_factor": 1.5624441900342585,
+        "end_equity": 33601.23611604688
+      },
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10853.600093889843,
+        "gross_pnl_usd": 13418.931279962815,
+        "total_fees_usd": 2565.331186072972,
+        "sharpe": 2.83498769330517,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 30.921937589429753,
+        "profit_factor": 1.6299562096522364,
+        "end_equity": 70853.60009388987
+      }
+    },
+    "taker": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.4458874458874459,
+        "net_pnl_usd": 6842.835735708637,
+        "gross_pnl_usd": 8867.529581508032,
+        "total_fees_usd": 2024.6938457993951,
+        "sharpe": 2.1902695410795516,
+        "max_dd_pct": -5.28178953657727,
+        "expectancy_usd": 29.62266552254821,
+        "profit_factor": 1.6237943801615664,
+        "end_equity": 36842.835735708635
+      },
+      "hammer": {
+        "trades": 120,
+        "win_rate": 0.4166666666666667,
+        "net_pnl_usd": 3393.961456760957,
+        "gross_pnl_usd": 4489.045901644388,
+        "total_fees_usd": 1095.0844448834323,
+        "sharpe": 1.7689377531517212,
+        "max_dd_pct": -3.9741034588519875,
+        "expectancy_usd": 28.283012139674643,
+        "profit_factor": 1.5220990079151617,
+        "end_equity": 33393.96145676096
+      },
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10236.797192469594,
+        "gross_pnl_usd": 13356.575483152421,
+        "total_fees_usd": 3119.778290682828,
+        "sharpe": 2.6831660206682773,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 29.16466436601024,
+        "profit_factor": 1.5859540686272469,
+        "end_equity": 70236.7971924696
+      }
+    }
+  },
+  "observed_t_haircut_current_window": {
+    "day_of_week_effect": 2.901988147427529,
+    "hammer": 1.6355447153659028,
+    "combined": 3.2639043806845196
+  },
+  "batch61_sign_flip_p": {
+    "day_of_week_effect": 0.004899510048995101,
+    "hammer": 0.05399460053994601,
+    "combined": 0.0010998900109989002
+  },
+  "batch61_window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1796911200000
+  },
+  "sensitivity": [
+    {
+      "trials": 100,
+      "alpha": 0.05,
+      "expected_false_positives": 5.0,
+      "prob_at_least_one_false_positive": 0.994079470779666,
+      "per_label": {
+        "day_of_week_effect": {
+          "raw_p": 0.004899510048995101,
+          "bonferroni_p": 0.48995100489951005,
+          "bh_best_case_q": 0.24497550244975502,
+          "familywise_sidak_p": 0.388080903062923
+        },
+        "hammer": {
+          "raw_p": 0.05399460053994601,
+          "bonferroni_p": 1.0,
+          "bh_best_case_q": 1.0,
+          "familywise_sidak_p": 0.9961152639070295
+        },
+        "combined": {
+          "raw_p": 0.0010998900109989002,
+          "bonferroni_p": 0.10998900109989002,
+          "bh_best_case_q": 0.10998900109989002,
+          "familywise_sidak_p": 0.10421023730760404
+        }
+      }
+    },
+    {
+      "trials": 300,
+      "alpha": 0.05,
+      "expected_false_positives": 15.0,
+      "prob_at_least_one_false_positive": 0.9999997924696652,
+      "per_label": {
+        "day_of_week_effect": {
+          "raw_p": 0.004899510048995101,
+          "bonferroni_p": 1.0,
+          "bh_best_case_q": 0.7349265073492651,
+          "familywise_sidak_p": 0.7708699652537467
+        },
+        "hammer": {
+          "raw_p": 0.05399460053994601,
+          "bonferroni_p": 1.0,
+          "bh_best_case_q": 1.0,
+          "familywise_sidak_p": 0.9999999413747697
+        },
+        "combined": {
+          "raw_p": 0.0010998900109989002,
+          "bonferroni_p": 0.32996700329967005,
+          "bh_best_case_q": 0.32996700329967005,
+          "familywise_sidak_p": 0.2811830908234546
+        }
+      }
+    },
+    {
+      "trials": 678,
+      "alpha": 0.05,
+      "expected_false_positives": 33.9,
+      "prob_at_least_one_false_positive": 0.9999999999999992,
+      "per_label": {
+        "day_of_week_effect": {
+          "raw_p": 0.004899510048995101,
+          "bonferroni_p": 1.0,
+          "bh_best_case_q": 1.0,
+          "familywise_sidak_p": 0.9642080493967985
+        },
+        "hammer": {
+          "raw_p": 0.05399460053994601,
+          "bonferroni_p": 1.0,
+          "bh_best_case_q": 1.0,
+          "familywise_sidak_p": 1.0
+        },
+        "combined": {
+          "raw_p": 0.0010998900109989002,
+          "bonferroni_p": 0.7457254274572543,
+          "bh_best_case_q": 0.7457254274572543,
+          "familywise_sidak_p": 0.5258046144389735
+        }
+      }
+    }
+  ],
+  "null_simulation": {
+    "n_trades_per_strategy": 351,
+    "n_reps": 2000,
+    "seed": 62001,
+    "observed_t": 3.2639043806845196,
+    "nested_trial_counts": true,
+    "by_trials": {
+      "100": {
+        "max_t": {
+          "mean": 2.5185641999025603,
+          "p50": 2.476288850471575,
+          "p90": 3.09468583001931,
+          "p95": 3.299732280424798,
+          "p99": 3.7663997424157576,
+          "max": 4.559251767699375,
+          "empirical_p_ge_observed": 0.0559720139930035
+        },
+        "max_abs_t": {
+          "mean": 2.7565983190936785,
+          "p50": 2.7069008869074276,
+          "p90": 3.297504741441162,
+          "p95": 3.48910785079662,
+          "p99": 3.9310460682565496,
+          "max": 5.012290438189473,
+          "empirical_p_ge_observed": 0.10994502748625687
+        }
+      },
+      "300": {
+        "max_t": {
+          "mean": 2.8814738201253545,
+          "p50": 2.830764202727455,
+          "p90": 3.383290713281207,
+          "p95": 3.5894001977094954,
+          "p99": 3.931598152002004,
+          "max": 4.559251767699375,
+          "empirical_p_ge_observed": 0.14942528735632185
+        },
+        "max_abs_t": {
+          "mean": 3.0921806688860713,
+          "p50": 3.0509209222946057,
+          "p90": 3.5897266137417625,
+          "p95": 3.7663325119890443,
+          "p99": 4.156309529257067,
+          "max": 5.012290438189473,
+          "empirical_p_ge_observed": 0.2863568215892054
+        }
+      },
+      "678": {
+        "max_t": {
+          "mean": 3.1308254431977405,
+          "p50": 3.095191479717687,
+          "p90": 3.6050220701021383,
+          "p95": 3.78086788246565,
+          "p99": 4.1523097864465255,
+          "max": 4.698237113064092,
+          "empirical_p_ge_observed": 0.3078460769615192
+        },
+        "max_abs_t": {
+          "mean": 3.3338493930193938,
+          "p50": 3.292489786415322,
+          "p90": 3.778895741617639,
+          "p95": 3.9233941534704084,
+          "p99": 4.316602553039233,
+          "max": 5.012290438189473,
+          "empirical_p_ge_observed": 0.5397301349325337
+        }
+      }
+    }
+  },
+  "gate": {
+    "bonferroni_p_combined": 0.7457254274572543,
+    "gate_alpha": 0.05,
+    "passes": false,
+    "gate_trials": 678
+  },
+  "verdict": "FAIL"
+}

@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "oos_day": 4,
+    "as_of": "2026-12-11",
+    "oos_start": "2026-12-07T14:00:00Z",
+    "window_start_ms": 1796911200000,
+    "window_end_ms_exclusive": 1796997600000,
+    "fill_model": "strict_trade_through",
+    "cost_model": "maker_haircut",
+    "round_trip_bp": 9.0,
+    "fill_window_bars": 6,
+    "seed_last_processed_t": 1796907600000,
+    "changed": true,
+    "bars_processed": 144,
+    "fills_added": 2,
+    "per_book": {
+      "day_of_week_effect|BTC": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 1,
+          "entries_filled": 0,
+          "entries_posted": 1,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796994000000
+      },
+      "day_of_week_effect|ETH": {
+        "bars": 24,
+        "fills_added": 1,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 1,
+          "entries_posted": 1,
+          "exits_cancelled": 0,
+          "exits_filled": 1,
+          "exits_posted": 1
+        },
+        "equity": 10105.081602015685,
+        "last_processed_t": 1796994000000
+      },
+      "day_of_week_effect|HYPE": {
+        "bars": 24,
+        "fills_added": 1,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 1,
+          "entries_posted": 1,
+          "exits_cancelled": 0,
+          "exits_filled": 1,
+          "exits_posted": 1
+        },
+        "equity": 10191.150210516409,
+        "last_processed_t": 1796994000000
+      },
+      "hammer|BTC": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796994000000
+      },
+      "hammer|ETH": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 0,
+          "entries_posted": 0,
+          "exits_cancelled": 0,
+          "exits_filled": 0,
+          "exits_posted": 0
+        },
+        "equity": 10000.0,
+        "last_processed_t": 1796994000000
+      },
+      "hammer|HYPE": {
+        "bars": 24,
+        "fills_added": 0,
+        "open_position": null,
+        "stats": {
+          "entries_cancelled": 0,
+          "entries_filled": 1,
+          "entries_posted": 1,
+          "exits_cancelled": 0,
+          "exits_filled": 1,
+          "exits_posted": 1
+        },
+        "equity": 9874.280673647492,
+        "last_processed_t": 1796994000000
+      }
+    },
+    "open_positions": [],
+    "open_positions_mtm": [],
+    "open_mtm_total_usd": 0,
+    "cumulative_oos": {
+      "trades": 3,
+      "net_pnl_usd": 170.51248617958595,
+      "gross_pnl_usd": 179.26262866047935,
+      "total_fees_usd": 8.75014248089339,
+      "win_rate": 0.6666666666666666,
+      "profit_factor": 2.356294939900335,
+      "by_strategy": {
+        "day_of_week_effect": {
+          "trades": 2,
+          "win_rate": 1.0,
+          "net_pnl_usd": 296.23181253209435,
+          "gross_pnl_usd": 301.9376371907474,
+          "total_fees_usd": 5.705824658653052,
+          "profit_factor": null,
+          "expectancy_usd": 148.11590626604718,
+          "sharpe": 0.0,
+          "max_dd_pct": 0.0,
+          "end_equity": 0.0
+        },
+        "hammer": {
+          "trades": 1,
+          "win_rate": 0.0,
+          "net_pnl_usd": -125.71932635250839,
+          "gross_pnl_usd": -122.67500853026806,
+          "total_fees_usd": 3.044317822240337,
+          "profit_factor": 0.0,
+          "expectancy_usd": -125.71932635250839,
+          "sharpe": 0.0,
+          "max_dd_pct": 0.0,
+          "end_equity": 0.0
+        }
+      },
+      "books": {
+        "day_of_week_effect|BTC": {
+          "equity": 10000.0,
+          "fills": 0,
+          "stats": {
+            "entries_cancelled": 1,
+            "entries_filled": 0,
+            "entries_posted": 1,
+            "exits_cancelled": 0,
+            "exits_filled": 0,
+            "exits_posted": 0
+          },
+          "last_processed_t": 1796994000000,
+          "has_position": false,
+          "has_pending_entry": false,
+          "has_pending_exit": false
+        },
+        "day_of_week_effect|ETH": {
+          "equity": 10105.081602015685,
+          "fills": 1,
+          "stats": {
+            "entries_cancelled": 0,
+            "entries_filled": 1,
+            "entries_posted": 1,
+            "exits_cancelled": 0,
+            "exits_filled": 1,
+            "exits_posted": 1
+          },
+          "last_processed_t": 1796994000000,
+          "has_position": false,
+          "has_pending_entry": false,
+          "has_pending_exit": false
+        },
+        "day_of_week_effect|HYPE": {
+          "equity": 10191.150210516409,
+          "fills": 1,
+          "stats": {
+            "entries_cancelled": 0,
+            "entries_filled": 1,
+            "entries_posted": 1,
+            "exits_cancelled": 0,
+            "exits_filled": 1,
+            "exits_posted": 1
+          },
+          "last_processed_t": 1796994000000,
+          "has_position": false,
+          "has_pending_entry": false,
+          "has_pending_exit": false
+        },
+        "hammer|BTC": {
+          "equity": 10000.0,
+          "fills": 0,
+          "stats": {
+            "entries_cancelled": 0,
+            "entries_filled": 0,
+            "entries_posted": 0,
+            "exits_cancelled": 0,
+            "exits_filled": 0,
+            "exits_posted": 0
+          },
+          "last_processed_t": 1796994000000,
+          "has_position": false,
+          "has_pending_entry": false,
+          "has_pending_exit": false
+        },
+        "hammer|ETH": {
+          "equity": 10000.0,
+          "fills": 0,
+          "stats": {
+            "entries_cancelled": 0,
+            "entries_filled": 0,
+            "entries_posted": 0,
+            "exits_cancelled": 0,
+            "exits_filled": 0,
+            "exits_posted": 0
+          },
+          "last_processed_t": 1796994000000,
+          "has_position": false,
+          "has_pending_entry": false,
+          "has_pending_exit": false
+        },
+        "hammer|HYPE": {
+          "equity": 9874.280673647492,
+          "fills": 1,
+          "stats": {
+            "entries_cancelled": 0,
+            "entries_filled": 1,
+            "entries_posted": 1,
+            "exits_cancelled": 0,
+            "exits_filled": 1,
+            "exits_posted": 1
+          },
+          "last_processed_t": 1796994000000,
+          "has_position": false,
+          "has_pending_entry": false,
+          "has_pending_exit": false
+        }
+      }
+    },
+    "harness_gate": {
+      "idempotent_rerun": true,
+      "watermark_monotonic": true,
+      "pass": true,
+      "note": "Gate is harness integrity only (idempotent rerun, watermark monotonic, no lookahead). OOS PnL is evidence accumulation, not a pass/fail verdict on dow+hammer at this trade count."
+    }
+  }
+}
