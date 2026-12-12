@@ -1,0 +1,487 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1796997600000,
+    "note": "batch-62 funding window; cache ends 2026-12-11 13:00 UTC, ~1d stale vs Dec-12 candle window; windows not mixed",
+    "years": 0.7442922374429224
+  },
+  "cost_model": {
+    "round_trip_bp_once": 11.0,
+    "notional_usd": 10000.0,
+    "detail": "batch-62 maker both-legs 11bp RT once; rotation adds 11bp per extra RT"
+  },
+  "per_coin": {
+    "BTC": {
+      "hours": 6520,
+      "scenarios": {
+        "base_drag2": {
+          "gross_funding_usd": 456.33404900000005,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 296.47560151141556,
+          "net_apr_pct": 3.9833224988343567,
+          "gross_apr_pct": 6.1311139098773015
+        },
+        "base_drag5": {
+          "gross_funding_usd": 456.33404900000005,
+          "costs_usd": 11.0,
+          "drag_usd": 372.1461187214612,
+          "net_usd": 73.18793027853883,
+          "net_apr_pct": 0.983322498834356,
+          "gross_apr_pct": 6.1311139098773015
+        },
+        "funding_half_drag2": {
+          "gross_funding_usd": 228.16702450000003,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 68.30857701141554,
+          "net_apr_pct": 0.9177655438957056,
+          "gross_apr_pct": 3.0655569549386508
+        },
+        "funding_half_drag5_gate": {
+          "gross_funding_usd": 228.16702450000003,
+          "costs_usd": 11.0,
+          "drag_usd": 372.1461187214612,
+          "net_usd": -154.9790942214612,
+          "net_apr_pct": -2.0822344561042945,
+          "gross_apr_pct": 3.0655569549386508
+        },
+        "funding_zero_drag2": {
+          "gross_funding_usd": 0.0,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -159.8584474885845,
+          "net_apr_pct": -2.1477914110429452,
+          "gross_apr_pct": 0.0
+        },
+        "flip_positive_only_drag2": {
+          "gross_funding_usd": -624.5055570000001,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -784.3640044885846,
+          "net_apr_pct": -10.538387544969325,
+          "gross_apr_pct": -8.390596133926381
+        },
+        "flip_best_30d_drag2": {
+          "gross_funding_usd": 295.21753900000004,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 135.35909151141556,
+          "net_apr_pct": 1.818628284723927,
+          "gross_apr_pct": 3.9664196957668714,
+          "best_30d_start_idx": 5104
+        },
+        "flip_full_drag2": {
+          "gross_funding_usd": -456.33404900000005,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -616.1924964885845,
+          "net_apr_pct": -8.278905320920247,
+          "gross_apr_pct": -6.1311139098773015
+        },
+        "rotation_monthly_drag2": {
+          "gross_funding_usd": 456.33404900000005,
+          "costs_usd": 109.24657534246575,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 198.22902616894982,
+          "net_apr_pct": 2.663322498834357,
+          "gross_apr_pct": 6.1311139098773015
+        },
+        "rotation_weekly_drag2": {
+          "gross_funding_usd": 456.33404900000005,
+          "costs_usd": 436.7351598173516,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -129.25955830593603,
+          "net_apr_pct": -1.7366775011656435,
+          "gross_apr_pct": 6.1311139098773015
+        },
+        "taker_exit_shock_drag2": {
+          "gross_funding_usd": 456.33404900000005,
+          "costs_usd": 22.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 285.47560151141556,
+          "net_apr_pct": 3.8355310877914115,
+          "gross_apr_pct": 6.1311139098773015
+        }
+      }
+    },
+    "ETH": {
+      "hours": 6520,
+      "scenarios": {
+        "base_drag2": {
+          "gross_funding_usd": 454.16555000000005,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 294.30710251141556,
+          "net_apr_pct": 3.954187450920246,
+          "gross_apr_pct": 6.1019788619631905
+        },
+        "base_drag5": {
+          "gross_funding_usd": 454.16555000000005,
+          "costs_usd": 11.0,
+          "drag_usd": 372.1461187214612,
+          "net_usd": 71.01943127853883,
+          "net_apr_pct": 0.9541874509202457,
+          "gross_apr_pct": 6.1019788619631905
+        },
+        "funding_half_drag2": {
+          "gross_funding_usd": 227.08277500000003,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 67.22432751141554,
+          "net_apr_pct": 0.9031980199386505,
+          "gross_apr_pct": 3.0509894309815953
+        },
+        "funding_half_drag5_gate": {
+          "gross_funding_usd": 227.08277500000003,
+          "costs_usd": 11.0,
+          "drag_usd": 372.1461187214612,
+          "net_usd": -156.0633437214612,
+          "net_apr_pct": -2.0968019800613495,
+          "gross_apr_pct": 3.0509894309815953
+        },
+        "funding_zero_drag2": {
+          "gross_funding_usd": 0.0,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -159.8584474885845,
+          "net_apr_pct": -2.1477914110429452,
+          "gross_apr_pct": 0.0
+        },
+        "flip_positive_only_drag2": {
+          "gross_funding_usd": -656.8255800000001,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -816.6840274885845,
+          "net_apr_pct": -10.972625890797547,
+          "gross_apr_pct": -8.824834479754601
+        },
+        "flip_best_30d_drag2": {
+          "gross_funding_usd": 286.638278,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 126.77983051141553,
+          "net_apr_pct": 1.703360913006135,
+          "gross_apr_pct": 3.85115232404908,
+          "best_30d_start_idx": 3988
+        },
+        "flip_full_drag2": {
+          "gross_funding_usd": -454.16555000000005,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -614.0239974885845,
+          "net_apr_pct": -8.249770273006135,
+          "gross_apr_pct": -6.1019788619631905
+        },
+        "rotation_monthly_drag2": {
+          "gross_funding_usd": 454.16555000000005,
+          "costs_usd": 109.24657534246575,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 196.06052716894982,
+          "net_apr_pct": 2.6341874509202463,
+          "gross_apr_pct": 6.1019788619631905
+        },
+        "rotation_weekly_drag2": {
+          "gross_funding_usd": 454.16555000000005,
+          "costs_usd": 436.7351598173516,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -131.42805730593602,
+          "net_apr_pct": -1.7658125490797538,
+          "gross_apr_pct": 6.1019788619631905
+        },
+        "taker_exit_shock_drag2": {
+          "gross_funding_usd": 454.16555000000005,
+          "costs_usd": 22.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 283.30710251141556,
+          "net_apr_pct": 3.8063960398773014,
+          "gross_apr_pct": 6.1019788619631905
+        }
+      }
+    },
+    "HYPE": {
+      "hours": 6520,
+      "scenarios": {
+        "base_drag2": {
+          "gross_funding_usd": 725.9964600000002,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 566.1380125114157,
+          "net_apr_pct": 7.606394155828224,
+          "gross_apr_pct": 9.754185566871168
+        },
+        "base_drag5": {
+          "gross_funding_usd": 725.9964600000002,
+          "costs_usd": 11.0,
+          "drag_usd": 372.1461187214612,
+          "net_usd": 342.85034127853896,
+          "net_apr_pct": 4.606394155828222,
+          "gross_apr_pct": 9.754185566871168
+        },
+        "funding_half_drag2": {
+          "gross_funding_usd": 362.9982300000001,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 203.1397825114156,
+          "net_apr_pct": 2.729301372392639,
+          "gross_apr_pct": 4.877092783435584
+        },
+        "funding_half_drag5_gate": {
+          "gross_funding_usd": 362.9982300000001,
+          "costs_usd": 11.0,
+          "drag_usd": 372.1461187214612,
+          "net_usd": -20.14788872146113,
+          "net_apr_pct": -0.2706986276073612,
+          "gross_apr_pct": 4.877092783435584
+        },
+        "funding_zero_drag2": {
+          "gross_funding_usd": 0.0,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -159.8584474885845,
+          "net_apr_pct": -2.1477914110429452,
+          "gross_apr_pct": 0.0
+        },
+        "flip_positive_only_drag2": {
+          "gross_funding_usd": -874.7129440000001,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -1034.5713914885846,
+          "net_apr_pct": -13.900069615705524,
+          "gross_apr_pct": -11.752278204662577
+        },
+        "flip_best_30d_drag2": {
+          "gross_funding_usd": 491.58119000000005,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 331.72274251141556,
+          "net_apr_pct": 4.456888380981596,
+          "gross_apr_pct": 6.604679792024541,
+          "best_30d_start_idx": 1847
+        },
+        "flip_full_drag2": {
+          "gross_funding_usd": -725.9964600000002,
+          "costs_usd": 11.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": -885.8549074885847,
+          "net_apr_pct": -11.901976977914112,
+          "gross_apr_pct": -9.754185566871168
+        },
+        "rotation_monthly_drag2": {
+          "gross_funding_usd": 725.9964600000002,
+          "costs_usd": 109.24657534246575,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 467.89143716895,
+          "net_apr_pct": 6.286394155828223,
+          "gross_apr_pct": 9.754185566871168
+        },
+        "rotation_weekly_drag2": {
+          "gross_funding_usd": 725.9964600000002,
+          "costs_usd": 436.7351598173516,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 140.4028526940641,
+          "net_apr_pct": 1.8863941558282236,
+          "gross_apr_pct": 9.754185566871168
+        },
+        "taker_exit_shock_drag2": {
+          "gross_funding_usd": 725.9964600000002,
+          "costs_usd": 22.0,
+          "drag_usd": 148.8584474885845,
+          "net_usd": 555.1380125114157,
+          "net_apr_pct": 7.458602744785278,
+          "gross_apr_pct": 9.754185566871168
+        }
+      }
+    }
+  },
+  "basket": {
+    "hours": 6520,
+    "scenarios": {
+      "base_drag2": {
+        "gross_funding_usd": 545.4986863333334,
+        "costs_usd": 11.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": 385.64023884474886,
+        "net_apr_pct": 5.181301368527607,
+        "gross_apr_pct": 7.329092779570552
+      },
+      "base_drag5": {
+        "gross_funding_usd": 545.4986863333334,
+        "costs_usd": 11.0,
+        "drag_usd": 372.1461187214612,
+        "net_usd": 162.35256761187213,
+        "net_apr_pct": 2.181301368527607,
+        "gross_apr_pct": 7.329092779570552
+      },
+      "funding_half_drag2": {
+        "gross_funding_usd": 272.7493431666667,
+        "costs_usd": 11.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": 112.89089567808219,
+        "net_apr_pct": 1.5167549787423313,
+        "gross_apr_pct": 3.664546389785276
+      },
+      "funding_half_drag5_gate": {
+        "gross_funding_usd": 272.7493431666667,
+        "costs_usd": 11.0,
+        "drag_usd": 372.1461187214612,
+        "net_usd": -110.39677555479454,
+        "net_apr_pct": -1.4832450212576689,
+        "gross_apr_pct": 3.664546389785276
+      },
+      "funding_zero_drag2": {
+        "gross_funding_usd": 0.0,
+        "costs_usd": 11.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": -159.8584474885845,
+        "net_apr_pct": -2.1477914110429452,
+        "gross_apr_pct": 0.0
+      },
+      "flip_positive_only_drag2": {
+        "gross_funding_usd": -607.6869063333334,
+        "costs_usd": 11.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": -767.5453538219178,
+        "net_apr_pct": -10.312419170981595,
+        "gross_apr_pct": -8.16462775993865
+      },
+      "flip_best_30d_drag2": {
+        "gross_funding_usd": 372.6546576666667,
+        "costs_usd": 11.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": 212.79621017808222,
+        "net_apr_pct": 2.85904110607362,
+        "gross_apr_pct": 5.006832517116565,
+        "best_30d_start_idx": 3560
+      },
+      "flip_full_drag2": {
+        "gross_funding_usd": -545.4986863333334,
+        "costs_usd": 11.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": -705.3571338219178,
+        "net_apr_pct": -9.476884190613497,
+        "gross_apr_pct": -7.329092779570552
+      },
+      "rotation_monthly_drag2": {
+        "gross_funding_usd": 545.4986863333334,
+        "costs_usd": 109.24657534246575,
+        "drag_usd": 148.8584474885845,
+        "net_usd": 287.3936635022831,
+        "net_apr_pct": 3.861301368527607,
+        "gross_apr_pct": 7.329092779570552
+      },
+      "rotation_weekly_drag2": {
+        "gross_funding_usd": 545.4986863333334,
+        "costs_usd": 436.7351598173516,
+        "drag_usd": 148.8584474885845,
+        "net_usd": -40.09492097260272,
+        "net_apr_pct": -0.5386986314723923,
+        "gross_apr_pct": 7.329092779570552
+      },
+      "taker_exit_shock_drag2": {
+        "gross_funding_usd": 545.4986863333334,
+        "costs_usd": 22.0,
+        "drag_usd": 148.8584474885845,
+        "net_usd": 374.64023884474886,
+        "net_apr_pct": 5.033509957484663,
+        "gross_apr_pct": 7.329092779570552
+      }
+    }
+  },
+  "half_split_drag2": {
+    "BTC": {
+      "first_half": {
+        "hours": 3260,
+        "gross_funding_usd": 153.69640900000002,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 68.26718525570777,
+        "net_apr_pct": 1.8344188430674848,
+        "gross_apr_pct": 4.130001665153374
+      },
+      "second_half": {
+        "hours": 3260,
+        "gross_funding_usd": 302.63764000000003,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 217.2084162557078,
+        "net_apr_pct": 5.836643332515338,
+        "gross_apr_pct": 8.132226154601227
+      }
+    },
+    "ETH": {
+      "first_half": {
+        "hours": 3260,
+        "gross_funding_usd": 178.06526700000006,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 92.63604325570782,
+        "net_apr_pct": 2.489238462944787,
+        "gross_apr_pct": 4.784821285030676
+      },
+      "second_half": {
+        "hours": 3260,
+        "gross_funding_usd": 276.10028300000005,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 190.6710592557078,
+        "net_apr_pct": 5.123553616809817,
+        "gross_apr_pct": 7.419136438895707
+      }
+    },
+    "HYPE": {
+      "first_half": {
+        "hours": 3260,
+        "gross_funding_usd": 341.97739200000007,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 256.5481682557078,
+        "net_apr_pct": 6.8937483249079765,
+        "gross_apr_pct": 9.189331146993867
+      },
+      "second_half": {
+        "hours": 3260,
+        "gross_funding_usd": 384.0190680000001,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 298.5898442557079,
+        "net_apr_pct": 8.02345716466258,
+        "gross_apr_pct": 10.319039986748468
+      }
+    },
+    "BASKET": {
+      "first_half": {
+        "hours": 3260,
+        "gross_funding_usd": 224.57968933333336,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 139.15046558904112,
+        "net_apr_pct": 3.7391352103067494,
+        "gross_apr_pct": 6.034718032392639
+      },
+      "second_half": {
+        "hours": 3260,
+        "gross_funding_usd": 320.9189970000001,
+        "costs_usd": 11.0,
+        "drag_usd": 74.42922374429224,
+        "net_usd": 235.48977325570786,
+        "net_apr_pct": 6.327884704662578,
+        "gross_apr_pct": 8.623467526748469
+      }
+    }
+  },
+  "gate": {
+    "stressed_apr_pct": -1.4832450212576689,
+    "stressed_apr_gt_0": false,
+    "unstressed_apr_pct": 5.181301368527607,
+    "replication_delta_pp": 0.0013013685276073161,
+    "replicates_within_tol": true,
+    "passes": false
+  },
+  "verdict": "FAIL",
+  "caveats": [
+    "Upper bound inherited from batch 62: spot basis PnL, maker non-fill, ADL, downtime unmodelled.",
+    "APR on $10k notional, not total capital (spot+margin).",
+    "Haircuts stress one realised path; not a forward distribution."
+  ]
+}
