@@ -1,0 +1,266 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797084000000
+  },
+  "cost_model": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+  "selection_caveat": "Bootstrap conditions on the selected winners; batch 62 Bonferroni p=0.7457 stands. A PASS is not OOS evidence.",
+  "bars": {
+    "BTC": 6544,
+    "ETH": 6544,
+    "HYPE": 6542
+  },
+  "baseline_book": {
+    "day_of_week_effect": {
+      "trades": 231,
+      "win_rate": 0.4458874458874459,
+      "net_pnl_usd": 7252.363977842964,
+      "gross_pnl_usd": 8918.79460881909,
+      "total_fees_usd": 1666.430630976125,
+      "sharpe": 2.305512304416656,
+      "max_dd_pct": -5.1494522296588086,
+      "expectancy_usd": 31.395515055597247,
+      "profit_factor": 1.6698838043152178,
+      "end_equity": 37252.36397784297
+    },
+    "hammer": {
+      "trades": 120,
+      "win_rate": 0.4166666666666667,
+      "net_pnl_usd": 3601.2361160468795,
+      "gross_pnl_usd": 4500.136671143726,
+      "total_fees_usd": 898.9005550968468,
+      "sharpe": 1.8698776160381865,
+      "max_dd_pct": -3.8544643858392935,
+      "expectancy_usd": 30.01030096705733,
+      "profit_factor": 1.5624441900342585,
+      "end_equity": 33601.23611604688
+    },
+    "combined": {
+      "trades": 351,
+      "win_rate": 0.4358974358974359,
+      "net_pnl_usd": 10853.600093889843,
+      "gross_pnl_usd": 13418.931279962815,
+      "total_fees_usd": 2565.331186072972,
+      "sharpe": 2.8297803197526297,
+      "max_dd_pct": -3.373733543131642,
+      "expectancy_usd": 30.921937589429753,
+      "profit_factor": 1.6299562096522364,
+      "end_equity": 70853.60009388987
+    }
+  },
+  "observed": {
+    "day_of_week_effect": {
+      "n_trades": 231,
+      "net_usd": 7252.363977842964,
+      "expectancy_usd": 31.395515055597247,
+      "sd_usd": 164.42883048701748,
+      "median_usd": -22.00982725548374,
+      "win_rate": 0.4458874458874459,
+      "profit_factor": 1.6698838043152178,
+      "best_usd": 690.6514362704659,
+      "worst_usd": -135.16455409558182
+    },
+    "hammer": {
+      "n_trades": 120,
+      "net_usd": 3601.2361160468795,
+      "expectancy_usd": 30.01030096705733,
+      "sd_usd": 201.00115445023533,
+      "median_usd": -39.694629711191965,
+      "win_rate": 0.4166666666666667,
+      "profit_factor": 1.5624441900342585,
+      "best_usd": 1182.798606548182,
+      "worst_usd": -137.0732628860762
+    },
+    "combined": {
+      "n_trades": 351,
+      "net_usd": 10853.600093889843,
+      "expectancy_usd": 30.921937589429753,
+      "sd_usd": 177.49365406846542,
+      "median_usd": -27.05380391703625,
+      "win_rate": 0.4358974358974359,
+      "profit_factor": 1.6299562096522364,
+      "best_usd": 1182.798606548182,
+      "worst_usd": -137.0732628860762
+    }
+  },
+  "iid_bootstrap": {
+    "day_of_week_effect": {
+      "n_draws": 20000,
+      "seed": 63001,
+      "expectancy_ci95_usd": [
+        10.909097210823969,
+        52.923529456783996
+      ],
+      "expectancy_ci90_usd": [
+        14.12206675144964,
+        49.31485631606077
+      ],
+      "net_ci95_usd": [
+        2520.001455700337,
+        12225.335304517104
+      ],
+      "net_ci90_usd": [
+        3262.197419584867,
+        11391.731809010038
+      ],
+      "expectancy_se_usd": 10.713176767990056,
+      "net_se_usd": 2474.7438334057033,
+      "p_expectancy_le_0": 0.0013,
+      "p_net_le_0": 0.0013,
+      "draw_mean_expectancy_usd": 31.51947975541042,
+      "draw_median_expectancy_usd": 31.467875009326328
+    },
+    "hammer": {
+      "n_draws": 20000,
+      "seed": 63001,
+      "expectancy_ci95_usd": [
+        -4.641842899324669,
+        67.66185288305547
+      ],
+      "expectancy_ci90_usd": [
+        0.5785309852851462,
+        60.69750463539415
+      ],
+      "net_ci95_usd": [
+        -557.0211479189603,
+        8119.422345966657
+      ],
+      "net_ci90_usd": [
+        69.42371823421755,
+        7283.700556247298
+      ],
+      "expectancy_se_usd": 18.30979240238186,
+      "net_se_usd": 2197.175088285823,
+      "p_expectancy_le_0": 0.04605,
+      "p_net_le_0": 0.04605,
+      "draw_mean_expectancy_usd": 29.766198168786506,
+      "draw_median_expectancy_usd": 29.11702798937267
+    },
+    "combined": {
+      "n_draws": 20000,
+      "seed": 63001,
+      "expectancy_ci95_usd": [
+        12.758538952848708,
+        49.84814040931097
+      ],
+      "expectancy_ci90_usd": [
+        15.626253071624586,
+        46.69982434716421
+      ],
+      "net_ci95_usd": [
+        4478.247172449896,
+        17496.697283668153
+      ],
+      "net_ci90_usd": [
+        5484.814828140229,
+        16391.638345854637
+      ],
+      "expectancy_se_usd": 9.485891305241243,
+      "net_se_usd": 3329.5478481396763,
+      "p_expectancy_le_0": 0.0004,
+      "p_net_le_0": 0.0004,
+      "draw_mean_expectancy_usd": 30.91777276052452,
+      "draw_median_expectancy_usd": 30.84679550726075
+    }
+  },
+  "block_bootstrap": {
+    "day_of_week_effect": {
+      "n_draws": 10000,
+      "seed": 63002,
+      "expectancy_ci95_usd": [
+        2.9901385604572708,
+        60.68570414303896
+      ],
+      "expectancy_ci90_usd": [
+        7.5205507915616625,
+        55.785060443282596
+      ],
+      "net_ci95_usd": [
+        699.6165153972871,
+        13977.95678225516
+      ],
+      "net_ci90_usd": [
+        1723.0507400835916,
+        12869.118857415107
+      ],
+      "expectancy_se_usd": 14.802423256700845,
+      "net_se_usd": 3414.1114726894925,
+      "p_expectancy_le_0": 0.0162,
+      "p_net_le_0": 0.0162,
+      "draw_mean_expectancy_usd": 31.314278675819647,
+      "draw_median_expectancy_usd": 31.103048216278133,
+      "n_weeks": 39,
+      "trades_per_week_mean": 5.923076923076923,
+      "trades_per_week_min": 3,
+      "trades_per_week_max": 6
+    },
+    "hammer": {
+      "n_draws": 10000,
+      "seed": 63002,
+      "expectancy_ci95_usd": [
+        -6.50521884609438,
+        69.18014904117759
+      ],
+      "expectancy_ci90_usd": [
+        -0.16635309861538064,
+        62.03377433129177
+      ],
+      "net_ci95_usd": [
+        -778.075118925185,
+        8199.999434859485
+      ],
+      "net_ci90_usd": [
+        -21.13508338604859,
+        7441.370189622494
+      ],
+      "expectancy_se_usd": 19.069532752050513,
+      "net_se_usd": 2275.3741738888652,
+      "p_expectancy_le_0": 0.0509,
+      "p_net_le_0": 0.0509,
+      "draw_mean_expectancy_usd": 29.767655237987032,
+      "draw_median_expectancy_usd": 29.14616885688293,
+      "n_weeks": 39,
+      "trades_per_week_mean": 3.076923076923077,
+      "trades_per_week_min": 1,
+      "trades_per_week_max": 7
+    },
+    "combined": {
+      "n_draws": 10000,
+      "seed": 63002,
+      "expectancy_ci95_usd": [
+        6.72715328345115,
+        54.9283136443562
+      ],
+      "expectancy_ci90_usd": [
+        10.69812805280568,
+        50.96052073822506
+      ],
+      "net_ci95_usd": [
+        2381.1327370628346,
+        19392.318418873547
+      ],
+      "net_ci90_usd": [
+        3726.02238836262,
+        17950.604039338403
+      ],
+      "expectancy_se_usd": 12.254586929047537,
+      "net_se_usd": 4334.668652682457,
+      "p_expectancy_le_0": 0.0051,
+      "p_net_le_0": 0.0051,
+      "draw_mean_expectancy_usd": 30.75099976253411,
+      "draw_median_expectancy_usd": 30.707822192132504,
+      "n_weeks": 39,
+      "trades_per_week_mean": 9.0,
+      "trades_per_week_min": 4,
+      "trades_per_week_max": 13
+    }
+  },
+  "gate": {
+    "expectancy_ci95_lower_usd": 12.758538952848708,
+    "expectancy_ci95_upper_usd": 49.84814040931097,
+    "ci95_lower_gt_0": true,
+    "p_expectancy_le_0": 0.0004,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
