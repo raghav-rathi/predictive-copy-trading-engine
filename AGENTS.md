@@ -668,6 +668,20 @@ winners: winner_subperiod PASS halves, volatility_regime_gate PASS, carry_deploy
 losers: selection_correction FAIL Bonferroni p=0.7457, winner_leave_one_out FAIL top10=59% net, funding_overlay_winners FAIL, risk_sizing_kelly FAIL half-Kelly ruin 100%
 verdict: Winner audit: counted print is dow+hammer re-run extended 1 day, not new alpha; selection correction kills significance (p=0.75 at 678 trials), concentration high, but subperiod/vol-gate/carry/latency pass and forward OOS day4 cum +170.51 (n=3); no sizing up, forward paper remains arbiter
 <!-- experiment:end -->
+<!-- experiment:start id=63 -->
+batch: 63
+date: 2026-12-12
+commits: 49
+strategies: 8
+trades: 351
+net_usd: 10853.6
+gross_usd: 13418.93
+fees_usd: 2565.33
+pf: 1.63
+winners: forward_paper_v5 OOS +170.51 n=3 silent day5, winner_coin_split PASS 3/3 coins, winner_entry_delay PASS 78% at +2 bars, winner_bootstrap PASS CI95 lower 12.76, winner_exit_ablation PASS all ablations positive, cost_curve_winners PASS breakeven 47.47bp
+losers: trend_regime_gate FAIL exp flat 42% retained, carry_stress FAIL combined stress -1.48% APR
+verdict: Robustness audit: counted print identical to batch 62 (no new closed trades), not new alpha; coin/delay/bootstrap/exit/cost gates pass, trend gate and carry stress fail; selection correction still stands, forward paper OOS day5 silent at +170.51 n=3, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)

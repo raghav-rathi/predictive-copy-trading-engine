@@ -1,0 +1,435 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797084000000,
+    "bars": {
+      "BTC": 6544,
+      "ETH": 6544,
+      "HYPE": 6542
+    }
+  },
+  "cost_model": "maker-haircut 9bp RT (0.015% fee + 0.03% haircut/side)",
+  "sizing_note": "no-stop variants: stop_atr_mult=1000 with risk_frac scaled x500, notional formula identical at equal equity",
+  "variants": {
+    "baseline": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.4458874458874459,
+        "net_pnl_usd": 7252.363977842964,
+        "gross_pnl_usd": 8918.79460881909,
+        "total_fees_usd": 1666.430630976125,
+        "sharpe": 2.305512304416656,
+        "max_dd_pct": -5.1494522296588086,
+        "expectancy_usd": 31.395515055597247,
+        "profit_factor": 1.6698838043152178,
+        "end_equity": 37252.36397784297
+      },
+      "hammer": {
+        "trades": 120,
+        "win_rate": 0.4166666666666667,
+        "net_pnl_usd": 3601.2361160468795,
+        "gross_pnl_usd": 4500.136671143726,
+        "total_fees_usd": 898.9005550968468,
+        "sharpe": 1.8698776160381865,
+        "max_dd_pct": -3.8544643858392935,
+        "expectancy_usd": 30.01030096705733,
+        "profit_factor": 1.5624441900342585,
+        "end_equity": 33601.23611604688
+      },
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10853.600093889843,
+        "gross_pnl_usd": 13418.931279962815,
+        "total_fees_usd": 2565.331186072972,
+        "sharpe": 2.8297803197526297,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 30.921937589429753,
+        "profit_factor": 1.6299562096522364,
+        "end_equity": 70853.60009388987
+      },
+      "diagnostics": {
+        "combined": {
+          "exit_reasons": {
+            "stop": 292,
+            "signal": 59
+          },
+          "mean_hold_hours": 16.245014245014247,
+          "worst_trade_usd": -137.0732628860762,
+          "best_trade_usd": 1182.798606548182
+        },
+        "day_of_week_effect": {
+          "exit_reasons": {
+            "stop": 177,
+            "signal": 54
+          },
+          "mean_hold_hours": 13.212121212121213,
+          "worst_trade_usd": -135.16455409558182,
+          "best_trade_usd": 690.6514362704659
+        },
+        "hammer": {
+          "exit_reasons": {
+            "stop": 115,
+            "signal": 5
+          },
+          "mean_hold_hours": 22.083333333333332,
+          "worst_trade_usd": -137.0732628860762,
+          "best_trade_usd": 1182.798606548182
+        }
+      }
+    },
+    "no_hard_stop": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.46320346320346323,
+        "net_pnl_usd": 7598.358620890093,
+        "gross_pnl_usd": 9258.821946655142,
+        "total_fees_usd": 1660.4633257650482,
+        "sharpe": 2.3090032713615183,
+        "max_dd_pct": -5.927047713036663,
+        "expectancy_usd": 32.89332736316058,
+        "profit_factor": 1.6983377036473597,
+        "end_equity": 37598.3586208901
+      },
+      "hammer": {
+        "trades": 119,
+        "win_rate": 0.44537815126050423,
+        "net_pnl_usd": 4305.7544088164395,
+        "gross_pnl_usd": 5211.342894377315,
+        "total_fees_usd": 905.5884855608742,
+        "sharpe": 2.1476238752354493,
+        "max_dd_pct": -2.7268372980910023,
+        "expectancy_usd": 36.18281015812134,
+        "profit_factor": 1.6467241799012795,
+        "end_equity": 34305.75440881644
+      },
+      "combined": {
+        "trades": 350,
+        "win_rate": 0.45714285714285713,
+        "net_pnl_usd": 11904.113029706536,
+        "gross_pnl_usd": 14470.164841032458,
+        "total_fees_usd": 2566.0518113259227,
+        "sharpe": 3.007507767056371,
+        "max_dd_pct": -3.3129135861294463,
+        "expectancy_usd": 34.011751513447244,
+        "profit_factor": 1.678744609823206,
+        "end_equity": 71904.11302970655
+      },
+      "diagnostics": {
+        "combined": {
+          "exit_reasons": {
+            "stop": 286,
+            "signal": 64
+          },
+          "mean_hold_hours": 17.64,
+          "worst_trade_usd": -189.07592744804862,
+          "best_trade_usd": 1191.9014938710436
+        },
+        "day_of_week_effect": {
+          "exit_reasons": {
+            "stop": 173,
+            "signal": 58
+          },
+          "mean_hold_hours": 14.264069264069263,
+          "worst_trade_usd": -189.07592744804862,
+          "best_trade_usd": 697.4283146991406
+        },
+        "hammer": {
+          "exit_reasons": {
+            "stop": 113,
+            "signal": 6
+          },
+          "mean_hold_hours": 24.19327731092437,
+          "worst_trade_usd": -187.17887386128228,
+          "best_trade_usd": 1191.9014938710436
+        }
+      }
+    },
+    "no_chandelier": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.4458874458874459,
+        "net_pnl_usd": 8348.781857172273,
+        "gross_pnl_usd": 10070.071593201843,
+        "total_fees_usd": 1721.2897360295697,
+        "sharpe": 2.2099757699196014,
+        "max_dd_pct": -4.464512731144117,
+        "expectancy_usd": 36.14191280161157,
+        "profit_factor": 1.607696974774472,
+        "end_equity": 38348.781857172275
+      },
+      "hammer": {
+        "trades": 112,
+        "win_rate": 0.21428571428571427,
+        "net_pnl_usd": 1956.7432940440897,
+        "gross_pnl_usd": 2771.5305048687665,
+        "total_fees_usd": 814.787210824677,
+        "sharpe": 0.7517961705161151,
+        "max_dd_pct": -9.29102826100865,
+        "expectancy_usd": 17.4709222682508,
+        "profit_factor": 1.205744947269141,
+        "end_equity": 31956.743294044085
+      },
+      "combined": {
+        "trades": 343,
+        "win_rate": 0.37026239067055394,
+        "net_pnl_usd": 10305.525151216365,
+        "gross_pnl_usd": 12841.602098070613,
+        "total_fees_usd": 2536.0769468542467,
+        "sharpe": 2.1082888768104775,
+        "max_dd_pct": -4.350921255138352,
+        "expectancy_usd": 30.045262831534593,
+        "profit_factor": 1.4432688829075024,
+        "end_equity": 70305.52515121635
+      },
+      "diagnostics": {
+        "combined": {
+          "exit_reasons": {
+            "stop": 188,
+            "signal": 140,
+            "max_hold": 15
+          },
+          "mean_hold_hours": 26.35860058309038,
+          "worst_trade_usd": -146.05884905047358,
+          "best_trade_usd": 2746.849441307056
+        },
+        "day_of_week_effect": {
+          "exit_reasons": {
+            "signal": 124,
+            "stop": 107
+          },
+          "mean_hold_hours": 16.952380952380953,
+          "worst_trade_usd": -143.86494387509393,
+          "best_trade_usd": 919.1026177053429
+        },
+        "hammer": {
+          "exit_reasons": {
+            "stop": 81,
+            "signal": 16,
+            "max_hold": 15
+          },
+          "mean_hold_hours": 45.75892857142857,
+          "worst_trade_usd": -146.05884905047358,
+          "best_trade_usd": 2746.849441307056
+        }
+      }
+    },
+    "no_atr_target": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.4458874458874459,
+        "net_pnl_usd": 7252.363977842964,
+        "gross_pnl_usd": 8918.79460881909,
+        "total_fees_usd": 1666.430630976125,
+        "sharpe": 2.305512304416656,
+        "max_dd_pct": -5.1494522296588086,
+        "expectancy_usd": 31.395515055597247,
+        "profit_factor": 1.6698838043152178,
+        "end_equity": 37252.36397784297
+      },
+      "hammer": {
+        "trades": 120,
+        "win_rate": 0.4166666666666667,
+        "net_pnl_usd": 3601.2361160468795,
+        "gross_pnl_usd": 4500.136671143726,
+        "total_fees_usd": 898.9005550968468,
+        "sharpe": 1.8698776160381865,
+        "max_dd_pct": -3.8544643858392935,
+        "expectancy_usd": 30.01030096705733,
+        "profit_factor": 1.5624441900342585,
+        "end_equity": 33601.23611604688
+      },
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10853.600093889843,
+        "gross_pnl_usd": 13418.931279962815,
+        "total_fees_usd": 2565.331186072972,
+        "sharpe": 2.8297803197526297,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 30.921937589429753,
+        "profit_factor": 1.6299562096522364,
+        "end_equity": 70853.60009388987
+      },
+      "diagnostics": {
+        "combined": {
+          "exit_reasons": {
+            "stop": 292,
+            "signal": 59
+          },
+          "mean_hold_hours": 16.245014245014247,
+          "worst_trade_usd": -137.0732628860762,
+          "best_trade_usd": 1182.798606548182
+        },
+        "day_of_week_effect": {
+          "exit_reasons": {
+            "stop": 177,
+            "signal": 54
+          },
+          "mean_hold_hours": 13.212121212121213,
+          "worst_trade_usd": -135.16455409558182,
+          "best_trade_usd": 690.6514362704659
+        },
+        "hammer": {
+          "exit_reasons": {
+            "stop": 115,
+            "signal": 5
+          },
+          "mean_hold_hours": 22.083333333333332,
+          "worst_trade_usd": -137.0732628860762,
+          "best_trade_usd": 1182.798606548182
+        }
+      }
+    },
+    "signal_exit_only": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.5238095238095238,
+        "net_pnl_usd": 4630.689679194159,
+        "gross_pnl_usd": 6260.649343343925,
+        "total_fees_usd": 1629.9596641497658,
+        "sharpe": 1.082563842275881,
+        "max_dd_pct": -11.337842146546997,
+        "expectancy_usd": 20.04627566750718,
+        "profit_factor": 1.2662964338059306,
+        "end_equity": 34630.68967919417
+      },
+      "hammer": {
+        "trades": 63,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 3118.2540925051903,
+        "gross_pnl_usd": 3589.918271233164,
+        "total_fees_usd": 471.66417872797444,
+        "sharpe": 0.18089416815899081,
+        "max_dd_pct": -21.457152669042056,
+        "expectancy_usd": 49.496096706431594,
+        "profit_factor": 1.2607437200446356,
+        "end_equity": 30329.114544393655
+      },
+      "combined": {
+        "trades": 294,
+        "win_rate": 0.5034013605442177,
+        "net_pnl_usd": 7748.943771699349,
+        "gross_pnl_usd": 9850.567614577089,
+        "total_fees_usd": 2101.62384287774,
+        "sharpe": 0.7793281665479577,
+        "max_dd_pct": -9.203381028000514,
+        "expectancy_usd": 26.356951604419553,
+        "profit_factor": 1.2640337706842104,
+        "end_equity": 64959.80422358782
+      },
+      "diagnostics": {
+        "combined": {
+          "exit_reasons": {
+            "signal": 294
+          },
+          "mean_hold_hours": 62.53741496598639,
+          "worst_trade_usd": -2389.521027301384,
+          "best_trade_usd": 2884.24137715518
+        },
+        "day_of_week_effect": {
+          "exit_reasons": {
+            "signal": 231
+          },
+          "mean_hold_hours": 24.0,
+          "worst_trade_usd": -884.9259050370813,
+          "best_trade_usd": 805.668109401558
+        },
+        "hammer": {
+          "exit_reasons": {
+            "signal": 63
+          },
+          "mean_hold_hours": 203.84126984126985,
+          "worst_trade_usd": -2389.521027301384,
+          "best_trade_usd": 2884.24137715518
+        }
+      }
+    },
+    "signal_plus_maxhold": {
+      "day_of_week_effect": {
+        "trades": 231,
+        "win_rate": 0.5238095238095238,
+        "net_pnl_usd": 4630.689679194159,
+        "gross_pnl_usd": 6260.649343343925,
+        "total_fees_usd": 1629.9596641497658,
+        "sharpe": 1.082563842275881,
+        "max_dd_pct": -11.337842146546997,
+        "expectancy_usd": 20.04627566750718,
+        "profit_factor": 1.2662964338059306,
+        "end_equity": 34630.68967919417
+      },
+      "hammer": {
+        "trades": 88,
+        "win_rate": 0.36363636363636365,
+        "net_pnl_usd": 4495.795080791197,
+        "gross_pnl_usd": 5206.346618709573,
+        "total_fees_usd": 710.5515379183735,
+        "sharpe": 1.097098547964361,
+        "max_dd_pct": -18.615254024464196,
+        "expectancy_usd": 51.088580463536324,
+        "profit_factor": 1.3210264266606913,
+        "end_equity": 34502.89939673192
+      },
+      "combined": {
+        "trades": 319,
+        "win_rate": 0.47962382445141066,
+        "net_pnl_usd": 9126.484759985357,
+        "gross_pnl_usd": 11466.995962053494,
+        "total_fees_usd": 2340.511202068139,
+        "sharpe": 1.5172174357130477,
+        "max_dd_pct": -9.694980707127831,
+        "expectancy_usd": 28.609670093997984,
+        "profit_factor": 1.290711002126771,
+        "end_equity": 69133.5890759261
+      },
+      "diagnostics": {
+        "combined": {
+          "exit_reasons": {
+            "signal": 272,
+            "max_hold": 47
+          },
+          "mean_hold_hours": 42.81504702194357,
+          "worst_trade_usd": -1839.2314487733875,
+          "best_trade_usd": 4867.875922741517
+        },
+        "day_of_week_effect": {
+          "exit_reasons": {
+            "signal": 231
+          },
+          "mean_hold_hours": 24.0,
+          "worst_trade_usd": -884.9259050370813,
+          "best_trade_usd": 805.668109401558
+        },
+        "hammer": {
+          "exit_reasons": {
+            "max_hold": 47,
+            "signal": 41
+          },
+          "mean_hold_hours": 92.20454545454545,
+          "worst_trade_usd": -1839.2314487733875,
+          "best_trade_usd": 4867.875922741517
+        }
+      }
+    }
+  },
+  "no_atr_target_is_identity": true,
+  "gate": {
+    "baseline_positive": true,
+    "ablation_net_positive": {
+      "no_hard_stop": true,
+      "no_chandelier": true,
+      "no_atr_target": true,
+      "signal_exit_only": true
+    },
+    "net_drop_vs_baseline_usd": {
+      "no_hard_stop": -1050.5129358166923,
+      "no_chandelier": 548.0749426734783,
+      "no_atr_target": 0.0,
+      "signal_exit_only": 3104.6563221904944
+    },
+    "largest_drop_variant": "signal_exit_only",
+    "sign_flips": [],
+    "passes": true
+  },
+  "verdict": "PASS"
+}
