@@ -682,6 +682,20 @@ winners: forward_paper_v5 OOS +170.51 n=3 silent day5, winner_coin_split PASS 3/
 losers: trend_regime_gate FAIL exp flat 42% retained, carry_stress FAIL combined stress -1.48% APR
 verdict: Robustness audit: counted print identical to batch 62 (no new closed trades), not new alpha; coin/delay/bootstrap/exit/cost gates pass, trend gate and carry stress fail; selection correction still stands, forward paper OOS day5 silent at +170.51 n=3, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=64 -->
+batch: 64
+date: 2026-12-13
+commits: 61
+strategies: 10
+trades: 351
+net_usd: 10853.6
+gross_usd: 13418.93
+fees_usd: 2565.33
+pf: 1.63
+winners: winner_side_split PASS both sides +, maker_fill_simulation PASS 98.9% fill, carry_rebalance_sweep PASS monthly +0.77pp, forward_paper_v6 OOS +170.51 n=3 silent
+losers: dow_weekday_profile FAIL Thu 84.7%, winner_mfe_mae FAIL capture -0.171, winner_volume_gate FAIL 48% retained, winner_correlation_gate FAIL exp 18.84, winner_streak_runs FAIL z=-5.28, winner_tail_risk FAIL CVaR95 4.3x exp
+verdict: Anatomy audit: counted print identical to batch 62/63 (no new closed trades), not new alpha; side balance compositional, maker fill near-tautological, monthly carry rotation passes; weekday breadth, capture, volume/correlation gates, streak independence and tail gates fail; forward OOS day6 silent +170.51 n=3, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
