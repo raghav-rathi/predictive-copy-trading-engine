@@ -1,0 +1,236 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1797170400000,
+    "start": "2026-03-14T22:00:00Z",
+    "end_exclusive": "2026-12-13T14:00:00Z",
+    "hours": 6568,
+    "years": 0.7497716894977169
+  },
+  "cost_model": {
+    "round_trip_bp": 11.0,
+    "detail": "maker both legs 11bp RT once entry+exit; each rotation 11bp on rotated notional (2/3 leaving basket, 1.0 coin-to-coin, 0 if unchanged)",
+    "spot_drag_scenarios_apr_pct": [
+      0.0,
+      2.0,
+      5.0
+    ],
+    "notional_usd": 10000.0,
+    "lookback_hours": 168
+  },
+  "baseline_replication_batch62": {
+    "window": {
+      "start_ms": 1773525600000,
+      "end_ms_exclusive": 1796997600000,
+      "start": "2026-03-14T22:00:00Z",
+      "end_exclusive": "2026-12-11T14:00:00Z",
+      "hours": 6520
+    },
+    "basket_net_apr_drag2_pct": 5.181301368527607,
+    "batch62_target_pct": 5.18,
+    "delta_pp": 0.0013013685276073161,
+    "gross_funding_usd": 545.4986863333334,
+    "gross_apr_pct": 7.329092779570552,
+    "entry_exit_cost_usd": 11.0,
+    "rotation_cost_usd": 0.0,
+    "scenarios": {
+      "drag_0pct": {
+        "spot_drag_apr_pct": 0.0,
+        "net_usd": 534.4986863333334,
+        "net_apr_pct": 7.181301368527608
+      },
+      "drag_2pct": {
+        "spot_drag_apr_pct": 2.0,
+        "net_usd": 385.64023884474886,
+        "net_apr_pct": 5.181301368527607
+      },
+      "drag_5pct": {
+        "spot_drag_apr_pct": 5.0,
+        "net_usd": 162.35256761187213,
+        "net_apr_pct": 2.181301368527607
+      }
+    },
+    "hourly_net_at_gate_drag": {
+      "expectancy_usd_per_day": 1.4600254190604254,
+      "positive_hour_share": 0.8498466257668712,
+      "sharpe_annualised": 82.70761247257013,
+      "max_dd_usd": -14.119436401826487
+    }
+  },
+  "books": {
+    "never": {
+      "period_hours": null,
+      "rotations": 0,
+      "switches": 0,
+      "occupancy": {
+        "BTC": 0.3333333333333333,
+        "ETH": 0.3333333333333333,
+        "HYPE": 0.3333333333333333
+      },
+      "basket_hours_share": 1.0,
+      "rotated_fraction_sum": 0.0,
+      "gross_funding_usd": 548.868518,
+      "gross_apr_pct": 7.320475361875761,
+      "entry_exit_cost_usd": 11.0,
+      "rotation_cost_usd": 0.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 537.868518,
+          "net_apr_pct": 7.1737640342265525
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 387.91418010045663,
+          "net_apr_pct": 5.173764034226553
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 162.98267325114153,
+          "net_apr_pct": 2.173764034226553
+        }
+      },
+      "hourly_net_at_gate_drag": {
+        "expectancy_usd_per_day": 1.4576644827056882,
+        "positive_hour_share": 0.8495736906211937,
+        "sharpe_annualised": 82.69383500404852,
+        "max_dd_usd": -14.119436401826487
+      }
+    },
+    "monthly": {
+      "period_hours": 720,
+      "rotations": 9,
+      "switches": 5,
+      "occupancy": {
+        "BTC": 0.0,
+        "ETH": 0.2192448233861145,
+        "HYPE": 0.7551766138855055
+      },
+      "basket_hours_share": 0.025578562728380026,
+      "rotated_fraction_sum": 4.666666666666667,
+      "gross_funding_usd": 657.578246,
+      "gross_apr_pct": 8.770379773081608,
+      "entry_exit_cost_usd": 11.0,
+      "rotation_cost_usd": 51.333333333333336,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 595.2449126666667,
+          "net_apr_pct": 7.939015583069428
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 445.2905747671233,
+          "net_apr_pct": 5.939015583069429
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 220.3590679178082,
+          "net_apr_pct": 2.9390155830694273
+        }
+      },
+      "hourly_net_at_gate_drag": {
+        "expectancy_usd_per_day": 1.854898567967564,
+        "positive_hour_share": 0.8625152253349574,
+        "sharpe_annualised": 60.870440055385586,
+        "max_dd_usd": -4.230353041095782
+      }
+    },
+    "weekly": {
+      "period_hours": 168,
+      "rotations": 39,
+      "switches": 18,
+      "occupancy": {
+        "BTC": 0.1278928136419001,
+        "ETH": 0.2046285018270402,
+        "HYPE": 0.6419001218026796
+      },
+      "basket_hours_share": 0.025578562728380026,
+      "rotated_fraction_sum": 17.666666666666668,
+      "gross_funding_usd": 645.426146,
+      "gross_apr_pct": 8.60830243447016,
+      "entry_exit_cost_usd": 11.0,
+      "rotation_cost_usd": 194.33333333333334,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 440.09281266666665,
+          "net_apr_pct": 5.86969098501827
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 290.1384747671233,
+          "net_apr_pct": 3.8696909850182704
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 65.20696791780819,
+          "net_apr_pct": 0.8696909850182699
+        }
+      },
+      "hourly_net_at_gate_drag": {
+        "expectancy_usd_per_day": 1.8104938176630574,
+        "positive_hour_share": 0.8657125456760049,
+        "sharpe_annualised": 63.95405220802705,
+        "max_dd_usd": -21.85871447945206
+      }
+    },
+    "daily": {
+      "period_hours": 24,
+      "rotations": 267,
+      "switches": 33,
+      "occupancy": {
+        "BTC": 0.10962241169305725,
+        "ETH": 0.23751522533495736,
+        "HYPE": 0.6272838002436053
+      },
+      "basket_hours_share": 0.025578562728380026,
+      "rotated_fraction_sum": 32.66666666666667,
+      "gross_funding_usd": 694.86544,
+      "gross_apr_pct": 9.26769374908648,
+      "entry_exit_cost_usd": 11.0,
+      "rotation_cost_usd": 359.33333333333337,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 324.53210666666666,
+          "net_apr_pct": 4.328412384896469
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 174.57776876712327,
+          "net_apr_pct": 2.3284123848964677
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": -50.353738082191796,
+          "net_apr_pct": -0.6715876151035326
+        }
+      },
+      "hourly_net_at_gate_drag": {
+        "expectancy_usd_per_day": 1.9911489723524605,
+        "positive_hour_share": 0.8861144945188795,
+        "sharpe_annualised": 68.16336982434188,
+        "max_dd_usd": -8.990911479452109
+      }
+    }
+  },
+  "gate": {
+    "never_net_apr_drag2_pct": 5.173764034226553,
+    "uplift_pp_vs_never": {
+      "monthly": 0.7652515488428753,
+      "weekly": -1.304073049208283,
+      "daily": -2.8453516493300857
+    },
+    "best_frequency": "monthly",
+    "best_uplift_pp": 0.7652515488428753,
+    "passes": true
+  },
+  "verdict": "PASS",
+  "caveats": [
+    "Upper bound inherited from carry_deployment: spot basis PnL, maker non-fill, ADL, downtime unmodelled.",
+    "APR on $10k notional, not total capital (spot+margin).",
+    "Rotation concentrates the whole book in one coin; basis/liquidation risk of that coin is not diversified away.",
+    "One window, in-sample rule; trailing-7d pick may just be a HYPE-regime proxy. Not forward evidence."
+  ]
+}
