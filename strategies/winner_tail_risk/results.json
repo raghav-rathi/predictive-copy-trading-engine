@@ -1,0 +1,292 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1797170400000
+  },
+  "bars": {
+    "BTC": 6568,
+    "ETH": 6568,
+    "HYPE": 6566
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Tail stats describe the same pooled dow+hammer trades under two cost accountings; never double-count.",
+  "books": {
+    "haircut": {
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10853.600093889843,
+        "gross_pnl_usd": 13418.931279962815,
+        "total_fees_usd": 2565.331186072972,
+        "sharpe": 2.824601536277449,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 30.921937589429753,
+        "profit_factor": 1.6299562096522364,
+        "end_equity": 70853.60009388987
+      },
+      "tail": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10853.600093889843,
+        "gross_pnl_usd": 13418.931279962815,
+        "total_fees_usd": 2565.331186072972,
+        "expectancy_usd": 30.921937589429753,
+        "median_trade_usd": -27.05380391703625,
+        "cvar95": {
+          "alpha": 0.95,
+          "k": 18,
+          "cvar_usd": -131.8213681626843,
+          "var_threshold_usd": -126.86143509258297
+        },
+        "cvar99": {
+          "alpha": 0.99,
+          "k": 4,
+          "cvar_usd": -135.37550087534737,
+          "var_threshold_usd": -134.3589135372544
+        },
+        "worst10": {
+          "k": 10,
+          "worst_k_loss_usd": 1342.4777577656703,
+          "gross_loss_usd": 17229.13422804659,
+          "share": 0.07791904921027933,
+          "worst_trade_usd": -137.0732628860762,
+          "best_trade_usd": 1182.798606548182
+        },
+        "skew": 1.9469974185637802,
+        "excess_kurtosis": 6.062029133033937,
+        "std_usd": 177.24063376297147
+      },
+      "daily": {
+        "days": 275,
+        "return_days": 274,
+        "start_equity_usd": 60000.0,
+        "end_equity_usd": 70853.60009388987,
+        "mean_daily_return": 0.0006168525130557859,
+        "std_daily_return": 0.004465871322701981,
+        "downside_deviation_daily": 0.0017793243249582598,
+        "downside_deviation_annualised": 0.03399394349713903,
+        "sortino_annualised": 6.623272974620047,
+        "gain_to_pain": 0.7060958807812991,
+        "positive_day_share": 0.33211678832116787,
+        "max_single_day_loss_usd": -487.23017443472054,
+        "max_single_day_loss_pct": -0.7284589397756143,
+        "max_single_day_loss_date": "2026-08-24",
+        "best_day_pnl_usd": 2209.666177142979,
+        "worst_exit_day_realised_usd": -487.2301744347124,
+        "worst_exit_day_date": "2026-08-24",
+        "best_exit_day_realised_usd": 2126.39370821593
+      },
+      "per_slug_tail": {
+        "day_of_week_effect": {
+          "trades": 231,
+          "win_rate": 0.4458874458874459,
+          "net_pnl_usd": 7252.363977842964,
+          "gross_pnl_usd": 8918.79460881909,
+          "total_fees_usd": 1666.430630976125,
+          "expectancy_usd": 31.395515055597247,
+          "median_trade_usd": -22.00982725548374,
+          "cvar95": {
+            "alpha": 0.95,
+            "k": 12,
+            "cvar_usd": -131.09450848416137,
+            "var_threshold_usd": -126.86143509258297
+          },
+          "cvar99": {
+            "alpha": 0.99,
+            "k": 3,
+            "cvar_usd": -134.61438781584687,
+            "var_threshold_usd": -133.77333636948174
+          },
+          "worst10": {
+            "k": 10,
+            "worst_k_loss_usd": 1319.1235606114392,
+            "gross_loss_usd": 10826.301413954356,
+            "share": 0.12184434094095883,
+            "worst_trade_usd": -135.16455409558182,
+            "best_trade_usd": 690.6514362704659
+          },
+          "skew": 1.3571376985224641,
+          "excess_kurtosis": 1.7335378065525289,
+          "std_usd": 164.0725379112765
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "expectancy_usd": 30.01030096705733,
+          "median_trade_usd": -39.694629711191965,
+          "cvar95": {
+            "alpha": 0.95,
+            "k": 6,
+            "cvar_usd": -133.2750875197302,
+            "var_threshold_usd": -129.24507873743894
+          },
+          "cvar99": {
+            "alpha": 0.99,
+            "k": 2,
+            "cvar_usd": -135.7160882116653,
+            "var_threshold_usd": -134.3589135372544
+          },
+          "worst10": {
+            "k": 10,
+            "worst_k_loss_usd": 1275.0931724410211,
+            "gross_loss_usd": 6402.832814092236,
+            "share": 0.19914516112846498,
+            "worst_trade_usd": -137.0732628860762,
+            "best_trade_usd": 1182.798606548182
+          },
+          "skew": 2.519626543515387,
+          "excess_kurtosis": 9.214318537378295,
+          "std_usd": 200.16189753024418
+        }
+      }
+    },
+    "taker": {
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10236.797192469594,
+        "gross_pnl_usd": 13356.575483152421,
+        "total_fees_usd": 3119.778290682828,
+        "sharpe": 2.6733370063274102,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 29.16466436601024,
+        "profit_factor": 1.5859540686272469,
+        "end_equity": 70236.7971924696
+      },
+      "tail": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10236.797192469594,
+        "gross_pnl_usd": 13356.575483152421,
+        "total_fees_usd": 3119.778290682828,
+        "expectancy_usd": 29.16466436601024,
+        "median_trade_usd": -28.014157925899188,
+        "cvar95": {
+          "alpha": 0.95,
+          "k": 18,
+          "cvar_usd": -133.1974054549287,
+          "var_threshold_usd": -127.47561253150326
+        },
+        "cvar99": {
+          "alpha": 0.99,
+          "k": 4,
+          "cvar_usd": -136.50219096254625,
+          "var_threshold_usd": -135.46097613551956
+        },
+        "worst10": {
+          "k": 10,
+          "worst_k_loss_usd": 1355.0146841454682,
+          "gross_loss_usd": 17470.306531793547,
+          "share": 0.07756101369369384,
+          "worst_trade_usd": -138.87107162628607,
+          "best_trade_usd": 1175.7237028498494
+        },
+        "skew": 1.9466055828409825,
+        "excess_kurtosis": 6.064045104337625,
+        "std_usd": 176.41063303616593
+      },
+      "daily": {
+        "days": 275,
+        "return_days": 274,
+        "start_equity_usd": 60000.0,
+        "end_equity_usd": 70236.7971924696,
+        "mean_daily_return": 0.0005849314204315167,
+        "std_daily_return": 0.004467528080309062,
+        "downside_deviation_daily": 0.0018117284686381744,
+        "downside_deviation_annualised": 0.034613023792887825,
+        "sortino_annualised": 6.168197547114414,
+        "gain_to_pain": 0.654139678854966,
+        "positive_day_share": 0.3284671532846715,
+        "max_single_day_loss_usd": -490.78202414787665,
+        "max_single_day_loss_pct": -0.7375237836537609,
+        "max_single_day_loss_date": "2026-08-24",
+        "best_day_pnl_usd": 2208.185293708717,
+        "worst_exit_day_realised_usd": -490.78202414787467,
+        "worst_exit_day_date": "2026-08-24",
+        "best_exit_day_realised_usd": 2118.540681573856
+      },
+      "per_slug_tail": {
+        "day_of_week_effect": {
+          "trades": 231,
+          "win_rate": 0.4458874458874459,
+          "net_pnl_usd": 6842.835735708637,
+          "gross_pnl_usd": 8867.529581508032,
+          "total_fees_usd": 2024.6938457993951,
+          "expectancy_usd": 29.62266552254821,
+          "median_trade_usd": -23.18594827922472,
+          "cvar95": {
+            "alpha": 0.95,
+            "k": 12,
+            "cvar_usd": -131.96517741687884,
+            "var_threshold_usd": -127.47561253150326
+          },
+          "cvar99": {
+            "alpha": 0.99,
+            "k": 3,
+            "cvar_usd": -135.18486738027204,
+            "var_threshold_usd": -134.8152277749417
+          },
+          "worst10": {
+            "k": 10,
+            "worst_k_loss_usd": 1328.5981560474509,
+            "gross_loss_usd": 10969.697633275093,
+            "share": 0.12111529419164009,
+            "worst_trade_usd": -135.48173165910544,
+            "best_trade_usd": 679.0348433120889
+          },
+          "skew": 1.352479125515707,
+          "excess_kurtosis": 1.707298060052877,
+          "std_usd": 163.09321851368534
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "expectancy_usd": 28.283012139674643,
+          "median_trade_usd": -43.61113835099147,
+          "cvar95": {
+            "alpha": 0.95,
+            "k": 6,
+            "cvar_usd": -135.6618615310284,
+            "var_threshold_usd": -133.7087094823678
+          },
+          "cvar99": {
+            "alpha": 0.99,
+            "k": 2,
+            "cvar_usd": -137.53302802778003,
+            "var_threshold_usd": -136.194984429274
+          },
+          "worst10": {
+            "k": 10,
+            "worst_k_loss_usd": 1292.8755819711855,
+            "gross_loss_usd": 6500.608898518454,
+            "share": 0.1988853047698106,
+            "worst_trade_usd": -138.87107162628607,
+            "best_trade_usd": 1175.7237028498494
+          },
+          "skew": 2.5166354371142896,
+          "excess_kurtosis": 9.179671144174026,
+          "std_usd": 199.55715690432982
+        }
+      }
+    }
+  },
+  "gate": {
+    "expectancy_usd": 30.921937589429753,
+    "cvar95_usd": -131.8213681626843,
+    "cvar95_floor_usd": -92.76581276828927,
+    "cvar95_gt_minus_3x_expectancy": false,
+    "worst10_share_of_gross_losses": 0.07791904921027933,
+    "worst10_share_lt_40pct": true,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
