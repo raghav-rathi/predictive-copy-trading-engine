@@ -1,0 +1,700 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797170400000
+  },
+  "bars": {
+    "BTC": 6568,
+    "ETH": 6568,
+    "HYPE": 6566
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "fill_model": {
+    "limit": "signal-bar close (bar before baseline entry bar)",
+    "k_bars": 4,
+    "rule": "fill only on strict trade-through within K bars starting with the entry bar (long low < limit, short high > limit); touch does not fill",
+    "filled_pnl": "baseline exit/qty/fees kept; gross adjusted for entry-price difference (limit vs entry)"
+  },
+  "diagnostic_note": "Filled/missed partition the same baseline closed trades; filled book is a subset, not independent capital. Never double-count.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 231,
+          "win_rate": 0.4458874458874459,
+          "net_pnl_usd": 7252.363977842964,
+          "gross_pnl_usd": 8918.79460881909,
+          "total_fees_usd": 1666.430630976125,
+          "sharpe": 2.301294276710081,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 31.395515055597247,
+          "profit_factor": 1.6698838043152178,
+          "end_equity": 37252.36397784297
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8664573077419204,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10853.600093889843,
+        "gross_pnl_usd": 13418.931279962815,
+        "total_fees_usd": 2565.331186072972,
+        "sharpe": 2.824601536277449,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 30.921937589429753,
+        "profit_factor": 1.6299562096522364,
+        "end_equity": 70853.60009388987
+      },
+      "fill_summary": {
+        "baseline": {
+          "trades": 351,
+          "win_rate": 0.4358974358974359,
+          "net_pnl_usd": 10853.600093889843,
+          "gross_pnl_usd": 13418.931279962815,
+          "total_fees_usd": 2565.331186072972,
+          "expectancy_usd": 30.921937589429753,
+          "profit_factor": 1.6299562096522364,
+          "net_positive": true
+        },
+        "filled_book": {
+          "trades": 347,
+          "win_rate": 0.42939481268011526,
+          "net_pnl_usd": 10294.628509183025,
+          "gross_pnl_usd": 12829.443112135152,
+          "total_fees_usd": 2534.814602952127,
+          "expectancy_usd": 29.667517317530333,
+          "profit_factor": 1.5977747231169135,
+          "net_positive": true
+        },
+        "filled_at_baseline_prices": {
+          "trades": 347,
+          "win_rate": 0.42939481268011526,
+          "net_pnl_usd": 10285.125887294775,
+          "gross_pnl_usd": 12819.940490246901,
+          "total_fees_usd": 2534.814602952127,
+          "expectancy_usd": 29.64013224004258,
+          "profit_factor": 1.596961272177684,
+          "net_positive": true
+        },
+        "missed_at_baseline_prices": {
+          "trades": 4,
+          "win_rate": 1.0,
+          "net_pnl_usd": 568.4742065950684,
+          "gross_pnl_usd": 598.9907897159127,
+          "total_fees_usd": 30.51658312084441,
+          "expectancy_usd": 142.1185516487671,
+          "profit_factor": Infinity,
+          "net_positive": true
+        },
+        "fill_rate": 0.9886039886039886,
+        "filled_trades": 347,
+        "missed_trades": 4,
+        "fill_delay_bars_counts": {
+          "0": 343,
+          "1": 4
+        },
+        "fills_after_baseline_exit": 0,
+        "entry_price_improvement_usd": 9.50262188825036,
+        "selection_gap_expectancy_usd": -112.47841940872452,
+        "expectancy_ratio_filled_vs_baseline": 0.9594326756442253,
+        "partition_check": {
+          "filled_plus_missed_trades": 351,
+          "baseline_trades": 351,
+          "partitions_exactly": true
+        }
+      },
+      "by_underlying": {
+        "day_of_week_effect": {
+          "baseline": {
+            "trades": 231,
+            "win_rate": 0.4458874458874459,
+            "net_pnl_usd": 7252.363977842964,
+            "gross_pnl_usd": 8918.79460881909,
+            "total_fees_usd": 1666.430630976125,
+            "expectancy_usd": 31.395515055597247,
+            "profit_factor": 1.6698838043152178,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 227,
+            "win_rate": 0.43612334801762115,
+            "net_pnl_usd": 6693.333787898295,
+            "gross_pnl_usd": 8329.247835753577,
+            "total_fees_usd": 1635.9140478552806,
+            "expectancy_usd": 29.48605192906738,
+            "profit_factor": 1.618730316294052,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 227,
+            "win_rate": 0.43612334801762115,
+            "net_pnl_usd": 6683.889771247896,
+            "gross_pnl_usd": 8319.803819103177,
+            "total_fees_usd": 1635.9140478552806,
+            "expectancy_usd": 29.444448331488527,
+            "profit_factor": 1.6173751788060167,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 4,
+            "win_rate": 1.0,
+            "net_pnl_usd": 568.4742065950684,
+            "gross_pnl_usd": 598.9907897159127,
+            "total_fees_usd": 30.51658312084441,
+            "expectancy_usd": 142.1185516487671,
+            "profit_factor": Infinity,
+            "net_positive": true
+          },
+          "fill_rate": 0.9826839826839827,
+          "filled_trades": 227,
+          "missed_trades": 4,
+          "fill_delay_bars_counts": {
+            "0": 224,
+            "1": 3
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": 9.444016650399135,
+          "selection_gap_expectancy_usd": -112.67410331727856,
+          "expectancy_ratio_filled_vs_baseline": 0.9391803853783426,
+          "partition_check": {
+            "filled_plus_missed_trades": 231,
+            "baseline_trades": 231,
+            "partitions_exactly": true
+          }
+        },
+        "hammer": {
+          "baseline": {
+            "trades": 120,
+            "win_rate": 0.4166666666666667,
+            "net_pnl_usd": 3601.2361160468795,
+            "gross_pnl_usd": 4500.136671143726,
+            "total_fees_usd": 898.9005550968468,
+            "expectancy_usd": 30.01030096705733,
+            "profit_factor": 1.5624441900342585,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 120,
+            "win_rate": 0.4166666666666667,
+            "net_pnl_usd": 3601.294721284729,
+            "gross_pnl_usd": 4500.195276381575,
+            "total_fees_usd": 898.9005550968468,
+            "expectancy_usd": 30.010789344039406,
+            "profit_factor": 1.5623743464518536,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 120,
+            "win_rate": 0.4166666666666667,
+            "net_pnl_usd": 3601.2361160468795,
+            "gross_pnl_usd": 4500.136671143726,
+            "total_fees_usd": 898.9005550968468,
+            "expectancy_usd": 30.01030096705733,
+            "profit_factor": 1.5624441900342585,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 0,
+            "win_rate": 0.0,
+            "net_pnl_usd": 0.0,
+            "gross_pnl_usd": 0.0,
+            "total_fees_usd": 0.0,
+            "expectancy_usd": 0.0,
+            "profit_factor": 0.0,
+            "net_positive": false
+          },
+          "fill_rate": 1.0,
+          "filled_trades": 120,
+          "missed_trades": 0,
+          "fill_delay_bars_counts": {
+            "0": 119,
+            "1": 1
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": 0.05860523784940597,
+          "selection_gap_expectancy_usd": 0.0,
+          "expectancy_ratio_filled_vs_baseline": 1.0000162736449265,
+          "partition_check": {
+            "filled_plus_missed_trades": 120,
+            "baseline_trades": 120,
+            "partitions_exactly": true
+          }
+        }
+      },
+      "by_side": {
+        "long": {
+          "baseline": {
+            "trades": 212,
+            "win_rate": 0.4009433962264151,
+            "net_pnl_usd": 5401.637083987382,
+            "gross_pnl_usd": 7084.523412834001,
+            "total_fees_usd": 1682.8863288466196,
+            "expectancy_usd": 25.47942020748765,
+            "profit_factor": 1.4925096992878424,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 209,
+            "win_rate": 0.3923444976076555,
+            "net_pnl_usd": 5122.494513473526,
+            "gross_pnl_usd": 6778.360397980893,
+            "total_fees_usd": 1655.8658845073674,
+            "expectancy_usd": 24.50954312666759,
+            "profit_factor": 1.4673832383883827,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 209,
+            "win_rate": 0.3923444976076555,
+            "net_pnl_usd": 5110.38875201326,
+            "gross_pnl_usd": 6766.254636520628,
+            "total_fees_usd": 1655.8658845073674,
+            "expectancy_usd": 24.451620823029952,
+            "profit_factor": 1.4659543002174602,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 3,
+            "win_rate": 1.0,
+            "net_pnl_usd": 291.2483319741207,
+            "gross_pnl_usd": 318.2687763133728,
+            "total_fees_usd": 27.02044433925213,
+            "expectancy_usd": 97.0827773247069,
+            "profit_factor": Infinity,
+            "net_positive": true
+          },
+          "fill_rate": 0.9858490566037735,
+          "filled_trades": 209,
+          "missed_trades": 3,
+          "fill_delay_bars_counts": {
+            "0": 205,
+            "1": 4
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": 12.105761460265967,
+          "selection_gap_expectancy_usd": -72.63115650167694,
+          "expectancy_ratio_filled_vs_baseline": 0.9619348841958719,
+          "partition_check": {
+            "filled_plus_missed_trades": 212,
+            "baseline_trades": 212,
+            "partitions_exactly": true
+          }
+        },
+        "short": {
+          "baseline": {
+            "trades": 139,
+            "win_rate": 0.4892086330935252,
+            "net_pnl_usd": 5451.963009902463,
+            "gross_pnl_usd": 6334.407867128813,
+            "total_fees_usd": 882.444857226352,
+            "expectancy_usd": 39.2227554669242,
+            "profit_factor": 1.8707037408118459,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 138,
+            "win_rate": 0.4855072463768116,
+            "net_pnl_usd": 5172.133995709499,
+            "gross_pnl_usd": 6051.082714154258,
+            "total_fees_usd": 878.9487184447598,
+            "expectancy_usd": 37.47923185296738,
+            "profit_factor": 1.8260030033767618,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 138,
+            "win_rate": 0.4855072463768116,
+            "net_pnl_usd": 5174.737135281514,
+            "gross_pnl_usd": 6053.685853726274,
+            "total_fees_usd": 878.9487184447598,
+            "expectancy_usd": 37.49809518319938,
+            "profit_factor": 1.8264294847972924,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 1,
+            "win_rate": 1.0,
+            "net_pnl_usd": 277.2258746209476,
+            "gross_pnl_usd": 280.72201340253986,
+            "total_fees_usd": 3.49613878159228,
+            "expectancy_usd": 277.2258746209476,
+            "profit_factor": Infinity,
+            "net_positive": true
+          },
+          "fill_rate": 0.9928057553956835,
+          "filled_trades": 138,
+          "missed_trades": 1,
+          "fill_delay_bars_counts": {
+            "0": 138
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": -2.603139572015607,
+          "selection_gap_expectancy_usd": -239.7277794377482,
+          "expectancy_ratio_filled_vs_baseline": 0.9555481609284922,
+          "partition_check": {
+            "filled_plus_missed_trades": 139,
+            "baseline_trades": 139,
+            "partitions_exactly": true
+          }
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 231,
+          "win_rate": 0.4458874458874459,
+          "net_pnl_usd": 6842.835735708637,
+          "gross_pnl_usd": 8867.529581508032,
+          "total_fees_usd": 2024.6938457993951,
+          "sharpe": 2.182248299498281,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 29.62266552254821,
+          "profit_factor": 1.6237943801615664,
+          "end_equity": 36842.835735708635
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.762460746425411,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 351,
+        "win_rate": 0.4358974358974359,
+        "net_pnl_usd": 10236.797192469594,
+        "gross_pnl_usd": 13356.575483152421,
+        "total_fees_usd": 3119.778290682828,
+        "sharpe": 2.6733370063274102,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 29.16466436601024,
+        "profit_factor": 1.5859540686272469,
+        "end_equity": 70236.7971924696
+      },
+      "fill_summary": {
+        "baseline": {
+          "trades": 351,
+          "win_rate": 0.4358974358974359,
+          "net_pnl_usd": 10236.797192469594,
+          "gross_pnl_usd": 13356.575483152421,
+          "total_fees_usd": 3119.778290682828,
+          "expectancy_usd": 29.16466436601024,
+          "profit_factor": 1.5859540686272469,
+          "net_positive": true
+        },
+        "filled_book": {
+          "trades": 347,
+          "win_rate": 0.4265129682997118,
+          "net_pnl_usd": 9689.687800598398,
+          "gross_pnl_usd": 12772.338012373531,
+          "total_fees_usd": 3082.6502117751324,
+          "expectancy_usd": 27.924172336018437,
+          "profit_factor": 1.5548767547672846,
+          "net_positive": true
+        },
+        "filled_at_baseline_prices": {
+          "trades": 347,
+          "win_rate": 0.42939481268011526,
+          "net_pnl_usd": 9680.205892411868,
+          "gross_pnl_usd": 12762.856104187002,
+          "total_fees_usd": 3082.6502117751324,
+          "expectancy_usd": 27.896846952195585,
+          "profit_factor": 1.5540947936314242,
+          "net_positive": true
+        },
+        "missed_at_baseline_prices": {
+          "trades": 4,
+          "win_rate": 1.0,
+          "net_pnl_usd": 556.5913000577236,
+          "gross_pnl_usd": 593.7193789654187,
+          "total_fees_usd": 37.12807890769509,
+          "expectancy_usd": 139.1478250144309,
+          "profit_factor": Infinity,
+          "net_positive": true
+        },
+        "fill_rate": 0.9886039886039886,
+        "filled_trades": 347,
+        "missed_trades": 4,
+        "fill_delay_bars_counts": {
+          "0": 343,
+          "1": 4
+        },
+        "fills_after_baseline_exit": 0,
+        "entry_price_improvement_usd": 9.481908186529836,
+        "selection_gap_expectancy_usd": -111.25097806223532,
+        "expectancy_ratio_filled_vs_baseline": 0.9574659247086167,
+        "partition_check": {
+          "filled_plus_missed_trades": 351,
+          "baseline_trades": 351,
+          "partitions_exactly": true
+        }
+      },
+      "by_underlying": {
+        "day_of_week_effect": {
+          "baseline": {
+            "trades": 231,
+            "win_rate": 0.4458874458874459,
+            "net_pnl_usd": 6842.835735708637,
+            "gross_pnl_usd": 8867.529581508032,
+            "total_fees_usd": 2024.6938457993951,
+            "expectancy_usd": 29.62266552254821,
+            "profit_factor": 1.6237943801615664,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 227,
+            "win_rate": 0.43171806167400884,
+            "net_pnl_usd": 6295.669682503942,
+            "gross_pnl_usd": 8283.23544939564,
+            "total_fees_usd": 1987.5657668917002,
+            "expectancy_usd": 27.73422767622882,
+            "profit_factor": 1.5743555295209408,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 227,
+            "win_rate": 0.43612334801762115,
+            "net_pnl_usd": 6286.244435650915,
+            "gross_pnl_usd": 8273.810202542612,
+            "total_fees_usd": 1987.5657668917002,
+            "expectancy_usd": 27.692706764982006,
+            "profit_factor": 1.5730553973140007,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 4,
+            "win_rate": 1.0,
+            "net_pnl_usd": 556.5913000577236,
+            "gross_pnl_usd": 593.7193789654187,
+            "total_fees_usd": 37.12807890769509,
+            "expectancy_usd": 139.1478250144309,
+            "profit_factor": Infinity,
+            "net_positive": true
+          },
+          "fill_rate": 0.9826839826839827,
+          "filled_trades": 227,
+          "missed_trades": 4,
+          "fill_delay_bars_counts": {
+            "0": 224,
+            "1": 3
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": 9.425246853026692,
+          "selection_gap_expectancy_usd": -111.4551182494489,
+          "expectancy_ratio_filled_vs_baseline": 0.9362502390312598,
+          "partition_check": {
+            "filled_plus_missed_trades": 231,
+            "baseline_trades": 231,
+            "partitions_exactly": true
+          }
+        },
+        "hammer": {
+          "baseline": {
+            "trades": 120,
+            "win_rate": 0.4166666666666667,
+            "net_pnl_usd": 3393.961456760957,
+            "gross_pnl_usd": 4489.045901644388,
+            "total_fees_usd": 1095.0844448834323,
+            "expectancy_usd": 28.283012139674643,
+            "profit_factor": 1.5220990079151617,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 120,
+            "win_rate": 0.4166666666666667,
+            "net_pnl_usd": 3394.018118094457,
+            "gross_pnl_usd": 4489.102562977891,
+            "total_fees_usd": 1095.0844448834323,
+            "expectancy_usd": 28.28348431745381,
+            "profit_factor": 1.5220362895617907,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 120,
+            "win_rate": 0.4166666666666667,
+            "net_pnl_usd": 3393.961456760957,
+            "gross_pnl_usd": 4489.045901644388,
+            "total_fees_usd": 1095.0844448834323,
+            "expectancy_usd": 28.283012139674643,
+            "profit_factor": 1.5220990079151617,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 0,
+            "win_rate": 0.0,
+            "net_pnl_usd": 0.0,
+            "gross_pnl_usd": 0.0,
+            "total_fees_usd": 0.0,
+            "expectancy_usd": 0.0,
+            "profit_factor": 0.0,
+            "net_positive": false
+          },
+          "fill_rate": 1.0,
+          "filled_trades": 120,
+          "missed_trades": 0,
+          "fill_delay_bars_counts": {
+            "0": 119,
+            "1": 1
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": 0.056661333499960165,
+          "selection_gap_expectancy_usd": 0.0,
+          "expectancy_ratio_filled_vs_baseline": 1.0000166947486653,
+          "partition_check": {
+            "filled_plus_missed_trades": 120,
+            "baseline_trades": 120,
+            "partitions_exactly": true
+          }
+        }
+      },
+      "by_side": {
+        "long": {
+          "baseline": {
+            "trades": 212,
+            "win_rate": 0.4009433962264151,
+            "net_pnl_usd": 5030.690725457238,
+            "gross_pnl_usd": 7077.632121814244,
+            "total_fees_usd": 2046.9413963570041,
+            "expectancy_usd": 23.729673233288857,
+            "profit_factor": 1.4519304628152505,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 209,
+            "win_rate": 0.3875598086124402,
+            "net_pnl_usd": 4758.474504506228,
+            "gross_pnl_usd": 6772.496644281511,
+            "total_fees_usd": 2014.022139775282,
+            "expectancy_usd": 22.76782059572358,
+            "profit_factor": 1.4277688738920462,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 209,
+            "win_rate": 0.3923444976076555,
+            "net_pnl_usd": 4746.3925686808,
+            "gross_pnl_usd": 6760.414708456082,
+            "total_fees_usd": 2014.022139775282,
+            "expectancy_usd": 22.710012290338756,
+            "profit_factor": 1.4263906304977267,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 3,
+            "win_rate": 1.0,
+            "net_pnl_usd": 284.2981567764393,
+            "gross_pnl_usd": 317.21741335816137,
+            "total_fees_usd": 32.919256581722095,
+            "expectancy_usd": 94.7660522588131,
+            "profit_factor": Infinity,
+            "net_positive": true
+          },
+          "fill_rate": 0.9858490566037735,
+          "filled_trades": 209,
+          "missed_trades": 3,
+          "fill_delay_bars_counts": {
+            "0": 205,
+            "1": 4
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": 12.081935825428445,
+          "selection_gap_expectancy_usd": -72.05603996847435,
+          "expectancy_ratio_filled_vs_baseline": 0.9594662502045771,
+          "partition_check": {
+            "filled_plus_missed_trades": 212,
+            "baseline_trades": 212,
+            "partitions_exactly": true
+          }
+        },
+        "short": {
+          "baseline": {
+            "trades": 139,
+            "win_rate": 0.4892086330935252,
+            "net_pnl_usd": 5206.106467012354,
+            "gross_pnl_usd": 6278.943361338179,
+            "total_fees_usd": 1072.8368943258233,
+            "expectancy_usd": 37.454003359801106,
+            "profit_factor": 1.8213147233594207,
+            "net_positive": true
+          },
+          "filled_book": {
+            "trades": 138,
+            "win_rate": 0.4855072463768116,
+            "net_pnl_usd": 4931.21329609217,
+            "gross_pnl_usd": 5999.84136809202,
+            "total_fees_usd": 1068.6280719998504,
+            "expectancy_usd": 35.73342968182732,
+            "profit_factor": 1.7779366464193382,
+            "net_positive": true
+          },
+          "filled_at_baseline_prices": {
+            "trades": 138,
+            "win_rate": 0.4855072463768116,
+            "net_pnl_usd": 4933.81332373107,
+            "gross_pnl_usd": 6002.441395730921,
+            "total_fees_usd": 1068.6280719998504,
+            "expectancy_usd": 35.75227046181935,
+            "profit_factor": 1.778357790176478,
+            "net_positive": true
+          },
+          "missed_at_baseline_prices": {
+            "trades": 1,
+            "win_rate": 1.0,
+            "net_pnl_usd": 272.29314328128436,
+            "gross_pnl_usd": 276.5019656072574,
+            "total_fees_usd": 4.208822325972996,
+            "expectancy_usd": 272.29314328128436,
+            "profit_factor": Infinity,
+            "net_positive": true
+          },
+          "fill_rate": 0.9928057553956835,
+          "filled_trades": 138,
+          "missed_trades": 1,
+          "fill_delay_bars_counts": {
+            "0": 138
+          },
+          "fills_after_baseline_exit": 0,
+          "entry_price_improvement_usd": -2.6000276389004284,
+          "selection_gap_expectancy_usd": -236.540872819465,
+          "expectancy_ratio_filled_vs_baseline": 0.9540616883742671,
+          "partition_check": {
+            "filled_plus_missed_trades": 139,
+            "baseline_trades": 139,
+            "partitions_exactly": true
+          }
+        }
+      }
+    }
+  },
+  "gate": {
+    "fill_rate": 0.9886039886039886,
+    "fill_rate_min": 0.6,
+    "fill_rate_ok": true,
+    "expectancy_ratio_filled_vs_baseline": 0.9594326756442253,
+    "expectancy_ratio_min": 0.7,
+    "expectancy_ok": true,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
