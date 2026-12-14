@@ -1,0 +1,241 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797256800000
+  },
+  "bars": {
+    "BTC": 6592,
+    "ETH": 6592,
+    "HYPE": 6590
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6954.535804785119,
+          "gross_pnl_usd": 8644.07914527246,
+          "total_fees_usd": 1689.5433404873424,
+          "sharpe": 2.2021148587126844,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 29.720238481987685,
+          "profit_factor": 1.625175727268116,
+          "end_equity": 36954.53580478512
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8630556999341361,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 10555.771920831996,
+        "gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "sharpe": 2.737651970564811,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 29.818564748112983,
+        "profit_factor": 1.6022590611689131,
+        "end_equity": 70555.77192083199
+      },
+      "analysis": {
+        "pooled": {
+          "trades": 354,
+          "win_rate": 0.4322033898305085,
+          "net_pnl_usd": 10555.771920831998,
+          "gross_pnl_usd": 13144.215816416185,
+          "total_fees_usd": 2588.443895584189,
+          "expectancy_usd": 29.818564748112987,
+          "profit_factor": 1.6022590611689125,
+          "net_positive": true
+        },
+        "base_equity_usd": 60000.0,
+        "end_equity_usd": 70555.77192083199,
+        "max_dd_usd": 2057.2755533660675,
+        "max_dd_pct_of_base": 3.4287925889434456,
+        "recovery_factor": 5.130947044775254,
+        "n_episodes": 27,
+        "longest_underwater_days": 51.416666666666664,
+        "deepest_episodes": [
+          {
+            "peak_t": 1778335200000,
+            "trough_t": 1780380000000,
+            "recovery_t": 1782777600000,
+            "depth_usd": 2057.2755533660675,
+            "underwater_days": 51.416666666666664
+          },
+          {
+            "peak_t": 1789423200000,
+            "trough_t": 1790870400000,
+            "recovery_t": 1792713600000,
+            "depth_usd": 1309.3052748757036,
+            "underwater_days": 38.083333333333336
+          },
+          {
+            "peak_t": 1784851200000,
+            "trough_t": 1786906800000,
+            "recovery_t": 1787155200000,
+            "depth_usd": 1183.5960562404289,
+            "underwater_days": 26.666666666666668
+          },
+          {
+            "peak_t": 1782799200000,
+            "trough_t": 1783911600000,
+            "recovery_t": 1784246400000,
+            "depth_usd": 1084.968123909115,
+            "underwater_days": 16.75
+          },
+          {
+            "peak_t": 1793923200000,
+            "trough_t": 1795399200000,
+            "recovery_t": 1796302800000,
+            "depth_usd": 1081.5289035236055,
+            "underwater_days": 27.541666666666668
+          }
+        ],
+        "gate": {
+          "max_dd_usd": 2057.2755533660675,
+          "max_dd_pct_of_base": 3.4287925889434456,
+          "max_allowed_dd_pct": 10.0,
+          "recovery_factor": 5.130947044775254,
+          "min_recovery_factor": 2.0,
+          "longest_underwater_days": 51.416666666666664,
+          "max_underwater_days": 60.0,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6543.140263195792,
+          "gross_pnl_usd": 8595.763535648042,
+          "total_fees_usd": 2052.623272452251,
+          "sharpe": 2.0828030757016442,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 27.962137876905093,
+          "profit_factor": 1.5806115912165004,
+          "end_equity": 36543.14026319579
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.759248809748422,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 9937.101719956747,
+        "gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "sharpe": 2.58647822749407,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 28.07090881343714,
+        "profit_factor": 1.5592065615720576,
+        "end_equity": 69937.10171995676
+      },
+      "analysis": {
+        "pooled": {
+          "trades": 354,
+          "win_rate": 0.4322033898305085,
+          "net_pnl_usd": 9937.101719956749,
+          "gross_pnl_usd": 13084.809437292432,
+          "total_fees_usd": 3147.7077173356834,
+          "expectancy_usd": 28.070908813437143,
+          "profit_factor": 1.5592065615720576,
+          "net_positive": true
+        },
+        "base_equity_usd": 60000.0,
+        "end_equity_usd": 69937.10171995676,
+        "max_dd_usd": 2108.2042292106926,
+        "max_dd_pct_of_base": 3.513673715351154,
+        "recovery_factor": 4.713538461915134,
+        "n_episodes": 26,
+        "longest_underwater_days": 51.416666666666664,
+        "deepest_episodes": [
+          {
+            "peak_t": 1778335200000,
+            "trough_t": 1780380000000,
+            "recovery_t": 1782777600000,
+            "depth_usd": 2108.2042292106926,
+            "underwater_days": 51.416666666666664
+          },
+          {
+            "peak_t": 1789423200000,
+            "trough_t": 1790870400000,
+            "recovery_t": 1792713600000,
+            "depth_usd": 1333.7133599645022,
+            "underwater_days": 38.083333333333336
+          },
+          {
+            "peak_t": 1784851200000,
+            "trough_t": 1786906800000,
+            "recovery_t": 1787155200000,
+            "depth_usd": 1248.3390377309988,
+            "underwater_days": 26.666666666666668
+          },
+          {
+            "peak_t": 1782799200000,
+            "trough_t": 1783911600000,
+            "recovery_t": 1784246400000,
+            "depth_usd": 1104.7984591514542,
+            "underwater_days": 16.75
+          },
+          {
+            "peak_t": 1793923200000,
+            "trough_t": 1795399200000,
+            "recovery_t": 1796302800000,
+            "depth_usd": 1096.7831217975763,
+            "underwater_days": 27.541666666666668
+          }
+        ],
+        "gate": {
+          "max_dd_usd": 2108.2042292106926,
+          "max_dd_pct_of_base": 3.513673715351154,
+          "max_allowed_dd_pct": 10.0,
+          "recovery_factor": 4.713538461915134,
+          "min_recovery_factor": 2.0,
+          "longest_underwater_days": 51.416666666666664,
+          "max_underwater_days": 60.0,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "max_dd_usd": 2057.2755533660675,
+    "max_dd_pct_of_base": 3.4287925889434456,
+    "max_allowed_dd_pct": 10.0,
+    "recovery_factor": 5.130947044775254,
+    "min_recovery_factor": 2.0,
+    "longest_underwater_days": 51.416666666666664,
+    "max_underwater_days": 60.0,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
