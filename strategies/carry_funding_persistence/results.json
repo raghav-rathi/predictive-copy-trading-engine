@@ -1,0 +1,73 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797256800000
+  },
+  "cost_note": "Upper bound: funding only, no spot drag/fees; gate is gross conditional APR vs ledger 4.5% net gate.",
+  "analysis": {
+    "per_coin": {
+      "BTC": {
+        "hours": 6592,
+        "unconditional_apr_pct": 6.133068395752427,
+        "episodes": 0,
+        "conditional_fwd_apr_pct": 0.0,
+        "conditional_fwd_apr_median_pct": 0.0,
+        "share_episodes_fwd_positive": 0.0,
+        "sign_runs": {
+          "positive_runs": 308,
+          "median_positive_run_h": 4.0,
+          "max_positive_run_h": 468
+        },
+        "autocorr_lag24": 0.40360665212000324,
+        "autocorr_lag168": 0.1142866146405608
+      },
+      "ETH": {
+        "hours": 6592,
+        "unconditional_apr_pct": 6.093813203883496,
+        "episodes": 0,
+        "conditional_fwd_apr_pct": 0.0,
+        "conditional_fwd_apr_median_pct": 0.0,
+        "share_episodes_fwd_positive": 0.0,
+        "sign_runs": {
+          "positive_runs": 309,
+          "median_positive_run_h": 4.0,
+          "max_positive_run_h": 536
+        },
+        "autocorr_lag24": 0.3871613867167974,
+        "autocorr_lag168": 0.08678145666846604
+      },
+      "HYPE": {
+        "hours": 6592,
+        "unconditional_apr_pct": 9.727167068810681,
+        "episodes": 6,
+        "conditional_fwd_apr_pct": 16.425361263094327,
+        "conditional_fwd_apr_median_pct": 17.089833160713457,
+        "share_episodes_fwd_positive": 1.0,
+        "sign_runs": {
+          "positive_runs": 347,
+          "median_positive_run_h": 5.0,
+          "max_positive_run_h": 325
+        },
+        "autocorr_lag24": 0.1514307224423175,
+        "autocorr_lag168": -0.015322547520518964
+      }
+    },
+    "pooled_episodes": 6,
+    "pooled_conditional_apr_pct": 16.425361263094327,
+    "gate": {
+      "pooled_conditional_apr_pct": 16.425361263094327,
+      "min_conditional_apr_pct": 4.5,
+      "episodes": 6,
+      "min_episodes": 30,
+      "passes": false
+    }
+  },
+  "gate": {
+    "pooled_conditional_apr_pct": 16.425361263094327,
+    "min_conditional_apr_pct": 4.5,
+    "episodes": 6,
+    "min_episodes": 30,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
