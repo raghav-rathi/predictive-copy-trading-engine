@@ -696,6 +696,20 @@ winners: winner_side_split PASS both sides +, maker_fill_simulation PASS 98.9% f
 losers: dow_weekday_profile FAIL Thu 84.7%, winner_mfe_mae FAIL capture -0.171, winner_volume_gate FAIL 48% retained, winner_correlation_gate FAIL exp 18.84, winner_streak_runs FAIL z=-5.28, winner_tail_risk FAIL CVaR95 4.3x exp
 verdict: Anatomy audit: counted print identical to batch 62/63 (no new closed trades), not new alpha; side balance compositional, maker fill near-tautological, monthly carry rotation passes; weekday breadth, capture, volume/correlation gates, streak independence and tail gates fail; forward OOS day6 silent +170.51 n=3, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=65 -->
+batch: 65
+date: 2026-12-14
+commits: 34
+strategies: 6
+trades: 354
+net_usd: 10555.77
+gross_usd: 13144.22
+fees_usd: 2588.44
+pf: 1.6
+winners: winner_drawdown_anatomy PASS maxDD 3.43% recovery 5.13
+losers: winner_hold_time FAIL short holds bleed, winner_entry_hour FAIL 00Z 79.3% net, winner_exit_reason FAIL signal 100.3% net, carry_funding_persistence FAIL 6 episodes, forward_paper_v7 OOS cum -29.05 n=6
+verdict: Anatomy batch: counted print +10555.77/354/PF1.60 is dow+hammer re-run extended 1 day (3 new dow trades -297.83), not new alpha; drawdown path passes, hold/hour/exit/carry-trigger gates fail, forward OOS day7 turned cumulative negative -29.05 n=6; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)

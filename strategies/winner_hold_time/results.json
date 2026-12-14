@@ -1,0 +1,305 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797256800000
+  },
+  "bars": {
+    "BTC": 6592,
+    "ETH": 6592,
+    "HYPE": 6590
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6954.535804785119,
+          "gross_pnl_usd": 8644.07914527246,
+          "total_fees_usd": 1689.5433404873424,
+          "sharpe": 2.2021148587126844,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 29.720238481987685,
+          "profit_factor": 1.625175727268116,
+          "end_equity": 36954.53580478512
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8630556999341361,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 10555.771920831996,
+        "gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "sharpe": 2.737651970564811,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 29.818564748112983,
+        "profit_factor": 1.6022590611689131,
+        "end_equity": 70555.77192083199
+      },
+      "analysis": {
+        "pooled": {
+          "trades": 354,
+          "win_rate": 0.4322033898305085,
+          "net_pnl_usd": 10555.771920831996,
+          "gross_pnl_usd": 13144.215816416185,
+          "total_fees_usd": 2588.443895584189,
+          "expectancy_usd": 29.818564748112983,
+          "profit_factor": 1.6022590611689131,
+          "net_positive": true
+        },
+        "median_hold_h": 14.0,
+        "mean_hold_h": 16.161016949152543,
+        "p10_hold_h": 3.0,
+        "p90_hold_h": 30.0,
+        "share_net_le_24h": 0.3533047295206091,
+        "buckets": {
+          "<=4h": {
+            "trades": 69,
+            "win_rate": 0.18840579710144928,
+            "net_pnl_usd": -5174.323000527409,
+            "gross_pnl_usd": -4580.352023133041,
+            "total_fees_usd": 593.9709773943671,
+            "expectancy_usd": -74.9901884134407,
+            "profit_factor": 0.12886144632145352,
+            "net_positive": false,
+            "median_hold_h": 3.0
+          },
+          "5-12h": {
+            "trades": 93,
+            "win_rate": 0.1935483870967742,
+            "net_pnl_usd": -4347.7999130353965,
+            "gross_pnl_usd": -3631.041609089181,
+            "total_fees_usd": 716.7583039462156,
+            "expectancy_usd": -46.750536699305336,
+            "profit_factor": 0.40119779423247726,
+            "net_positive": false,
+            "median_hold_h": 8.0
+          },
+          "13-24h": {
+            "trades": 148,
+            "win_rate": 0.6148648648648649,
+            "net_pnl_usd": 13251.527056933595,
+            "gross_pnl_usd": 14221.797482947663,
+            "total_fees_usd": 970.2704260140683,
+            "expectancy_usd": 89.53734497928104,
+            "profit_factor": 4.815112810078412,
+            "net_positive": true,
+            "median_hold_h": 20.0
+          },
+          "25-72h": {
+            "trades": 39,
+            "win_rate": 0.6923076923076923,
+            "net_pnl_usd": 5247.043623915666,
+            "gross_pnl_usd": 5520.51128251912,
+            "total_fees_usd": 273.46765860345215,
+            "expectancy_usd": 134.5395801004017,
+            "profit_factor": 7.648778851608348,
+            "net_positive": true,
+            "median_hold_h": 35.0
+          },
+          ">72h": {
+            "trades": 5,
+            "win_rate": 0.8,
+            "net_pnl_usd": 1579.3241535455404,
+            "gross_pnl_usd": 1613.3006831716261,
+            "total_fees_usd": 33.97652962608578,
+            "expectancy_usd": 315.8648307091081,
+            "profit_factor": 25.75205177907877,
+            "net_positive": true,
+            "median_hold_h": 75.0
+          }
+        },
+        "per_slug": {
+          "day_of_week_effect": {
+            "trades": 234,
+            "median_hold_h": 13.5,
+            "mean_hold_h": 13.123931623931623,
+            "p90_hold_h": 24.0
+          },
+          "hammer": {
+            "trades": 120,
+            "median_hold_h": 14.5,
+            "mean_hold_h": 22.083333333333332,
+            "p90_hold_h": 48.20000000000002
+          }
+        },
+        "gate": {
+          "median_hold_h": 14.0,
+          "min_median_hold_h": 4.0,
+          "positive_buckets_20plus": [
+            "13-24h",
+            "25-72h"
+          ],
+          "min_positive_buckets": 3,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6543.140263195792,
+          "gross_pnl_usd": 8595.763535648042,
+          "total_fees_usd": 2052.623272452251,
+          "sharpe": 2.0828030757016442,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 27.962137876905093,
+          "profit_factor": 1.5806115912165004,
+          "end_equity": 36543.14026319579
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.759248809748422,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 9937.101719956747,
+        "gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "sharpe": 2.58647822749407,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 28.07090881343714,
+        "profit_factor": 1.5592065615720576,
+        "end_equity": 69937.10171995676
+      },
+      "analysis": {
+        "pooled": {
+          "trades": 354,
+          "win_rate": 0.4322033898305085,
+          "net_pnl_usd": 9937.101719956747,
+          "gross_pnl_usd": 13084.809437292432,
+          "total_fees_usd": 3147.707717335683,
+          "expectancy_usd": 28.07090881343714,
+          "profit_factor": 1.5592065615720576,
+          "net_positive": true
+        },
+        "median_hold_h": 14.0,
+        "mean_hold_h": 16.161016949152543,
+        "p10_hold_h": 3.0,
+        "p90_hold_h": 30.0,
+        "share_net_le_24h": 0.3217410292522209,
+        "buckets": {
+          "<=4h": {
+            "trades": 69,
+            "win_rate": 0.18840579710144928,
+            "net_pnl_usd": -5280.8929367013825,
+            "gross_pnl_usd": -4558.966036005958,
+            "total_fees_usd": 721.9269006954258,
+            "expectancy_usd": -76.53468024204902,
+            "profit_factor": 0.12211118491702776,
+            "net_positive": false,
+            "median_hold_h": 3.0
+          },
+          "5-12h": {
+            "trades": 93,
+            "win_rate": 0.1935483870967742,
+            "net_pnl_usd": -4484.5909523150385,
+            "gross_pnl_usd": -3613.913082786985,
+            "total_fees_usd": 870.6778695280533,
+            "expectancy_usd": -48.22140808940902,
+            "profit_factor": 0.3884943486518165,
+            "net_positive": false,
+            "median_hold_h": 8.0
+          },
+          "13-24h": {
+            "trades": 148,
+            "win_rate": 0.6148648648648649,
+            "net_pnl_usd": 12962.657224179318,
+            "gross_pnl_usd": 14143.118661412875,
+            "total_fees_usd": 1180.4614372335536,
+            "expectancy_usd": 87.5855217849954,
+            "profit_factor": 4.650125531819702,
+            "net_positive": true,
+            "median_hold_h": 20.0
+          },
+          "25-72h": {
+            "trades": 39,
+            "win_rate": 0.6923076923076923,
+            "net_pnl_usd": 5169.8159017408925,
+            "gross_pnl_usd": 5503.029178271063,
+            "total_fees_usd": 333.21327653017136,
+            "expectancy_usd": 132.5593820959203,
+            "profit_factor": 7.422385392823721,
+            "net_positive": true,
+            "median_hold_h": 35.0
+          },
+          ">72h": {
+            "trades": 5,
+            "win_rate": 0.8,
+            "net_pnl_usd": 1570.1124830529566,
+            "gross_pnl_usd": 1611.540716401436,
+            "total_fees_usd": 41.42823334847924,
+            "expectancy_usd": 314.0224966105913,
+            "profit_factor": 25.301395249447786,
+            "net_positive": true,
+            "median_hold_h": 75.0
+          }
+        },
+        "per_slug": {
+          "day_of_week_effect": {
+            "trades": 234,
+            "median_hold_h": 13.5,
+            "mean_hold_h": 13.123931623931623,
+            "p90_hold_h": 24.0
+          },
+          "hammer": {
+            "trades": 120,
+            "median_hold_h": 14.5,
+            "mean_hold_h": 22.083333333333332,
+            "p90_hold_h": 48.20000000000002
+          }
+        },
+        "gate": {
+          "median_hold_h": 14.0,
+          "min_median_hold_h": 4.0,
+          "positive_buckets_20plus": [
+            "13-24h",
+            "25-72h"
+          ],
+          "min_positive_buckets": 3,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "median_hold_h": 14.0,
+    "min_median_hold_h": 4.0,
+    "positive_buckets_20plus": [
+      "13-24h",
+      "25-72h"
+    ],
+    "min_positive_buckets": 3,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
