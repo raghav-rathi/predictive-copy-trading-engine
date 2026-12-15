@@ -1,0 +1,248 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1797343200000,
+    "start": "2026-03-14T22:00:00Z",
+    "end_exclusive": "2026-12-15T14:00:00Z",
+    "hours": 6616.0
+  },
+  "cost_model": {
+    "round_trip_bp_once": 11.0,
+    "detail": "maker both legs: spot 4.0bp + perp 1.5bp per side, entry+exit once for always-on hold",
+    "spot_drag_scenarios_apr_pct": [
+      0.0,
+      2.0,
+      5.0
+    ],
+    "notional_usd": 10000.0
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours_in_window": 6616,
+      "window_hours": 6616.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 463.0454360000001,
+      "gross_apr_pct": 6.131012725755745,
+      "round_trip_cost_usd": 11.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 452.0454360000001,
+          "net_apr_pct": 5.985365809189845
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 300.9952076894978,
+          "net_apr_pct": 3.9853658091898447
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 74.41986522374441,
+          "net_apr_pct": 0.9853658091898443
+        }
+      },
+      "negative_hours": 1200,
+      "negative_share": 0.18137847642079807,
+      "positive_share": 0.8186215235792019,
+      "income_share": 0.27965212860087246
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours_in_window": 6616,
+      "window_hours": 6616.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 459.9281000000001,
+      "gross_apr_pct": 6.089737237001211,
+      "round_trip_cost_usd": 11.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 448.9281000000001,
+          "net_apr_pct": 5.9440903204353095
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 297.8778716894978,
+          "net_apr_pct": 3.9440903204353095
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 71.30252922374439,
+          "net_apr_pct": 0.9440903204353096
+        }
+      },
+      "negative_hours": 1169,
+      "negative_share": 0.17669286577992746,
+      "positive_share": 0.8233071342200725,
+      "income_share": 0.27776944154645533
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours_in_window": 6616,
+      "window_hours": 6616.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 732.817315,
+      "gross_apr_pct": 9.702962030532044,
+      "round_trip_cost_usd": 11.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 721.817315,
+          "net_apr_pct": 9.557315113966142
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 570.7670866894978,
+          "net_apr_pct": 7.557315113966144
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 344.1917442237443,
+          "net_apr_pct": 4.557315113966142
+        }
+      },
+      "negative_hours": 656,
+      "negative_share": 0.09915356711003627,
+      "positive_share": 0.9008464328899637,
+      "income_share": 0.4425784298526722
+    }
+  },
+  "basket": {
+    "label": "BASKET_BTC+ETH+HYPE",
+    "hours_in_window": 6616,
+    "window_hours": 6616.0,
+    "coverage_share": 1.0,
+    "gross_funding_usd": 551.9302836666667,
+    "gross_apr_pct": 7.307903997762999,
+    "round_trip_cost_usd": 11.0,
+    "scenarios": {
+      "drag_0pct": {
+        "spot_drag_apr_pct": 0.0,
+        "net_usd": 540.9302836666667,
+        "net_apr_pct": 7.162257081197099
+      },
+      "drag_2pct": {
+        "spot_drag_apr_pct": 2.0,
+        "net_usd": 389.8800553561644,
+        "net_apr_pct": 5.162257081197098
+      },
+      "drag_5pct": {
+        "spot_drag_apr_pct": 5.0,
+        "net_usd": 163.304712890411,
+        "net_apr_pct": 2.1622570811970983
+      }
+    },
+    "negative_hours": 619,
+    "negative_share": 0.09356106408706166,
+    "positive_share": 0.9064389359129383
+  },
+  "leave_one_coin_out": {
+    "excl_BTC": {
+      "label": "BASKET_ETH+HYPE",
+      "hours_in_window": 6616,
+      "window_hours": 6616.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 596.3727075,
+      "gross_apr_pct": 7.8963496337666275,
+      "round_trip_cost_usd": 11.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 585.3727075,
+          "net_apr_pct": 7.750702717200726
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 434.32247918949776,
+          "net_apr_pct": 5.750702717200727
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 207.74713672374435,
+          "net_apr_pct": 2.7507027172007263
+        }
+      },
+      "negative_hours": 611,
+      "negative_share": 0.09235187424425635,
+      "positive_share": 0.9076481257557436
+    },
+    "excl_ETH": {
+      "label": "BASKET_BTC+HYPE",
+      "hours_in_window": 6616,
+      "window_hours": 6616.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 597.9313755000001,
+      "gross_apr_pct": 7.916987378143895,
+      "round_trip_cost_usd": 11.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 586.9313755000001,
+          "net_apr_pct": 7.771340461577994
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 435.88114718949777,
+          "net_apr_pct": 5.771340461577994
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 209.30580472374436,
+          "net_apr_pct": 2.771340461577994
+        }
+      },
+      "negative_hours": 621,
+      "negative_share": 0.093863361547763,
+      "positive_share": 0.906136638452237
+    },
+    "excl_HYPE": {
+      "label": "BASKET_BTC+ETH",
+      "hours_in_window": 6616,
+      "window_hours": 6616.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 461.48676800000004,
+      "gross_apr_pct": 6.110374981378477,
+      "round_trip_cost_usd": 11.0,
+      "scenarios": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_usd": 450.48676800000004,
+          "net_apr_pct": 5.964728064812577
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_usd": 299.43653968949775,
+          "net_apr_pct": 3.9647280648125762
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_usd": 72.86119722374434,
+          "net_apr_pct": 0.9647280648125762
+        }
+      },
+      "negative_hours": 1055,
+      "negative_share": 0.15946191051995162,
+      "positive_share": 0.8405380894800484
+    }
+  },
+  "gate": {
+    "loco_net_apr_after_2pct_drag": {
+      "excl_BTC": 5.750702717200727,
+      "excl_ETH": 5.771340461577994,
+      "excl_HYPE": 3.9647280648125762
+    },
+    "all_loco_positive": true,
+    "max_income_share": 0.4425784298526722,
+    "max_allowed_income_share": 0.6,
+    "concentration_ok": true,
+    "passes": true
+  },
+  "verdict": "PASS",
+  "caveats": [
+    "Upper bound: realised spot-leg basis PnL unmodelled (no spot series in cache).",
+    "APR on $10k notional; total capital is spot + perp margin, cutting APR on total capital (~1/2 at 1x).",
+    "Maker fills assumed; non-fill/ADL/downtime and post-window funding regime change unmodelled.",
+    "One window, one regime; not forward evidence."
+  ]
+}
