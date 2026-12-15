@@ -710,6 +710,20 @@ winners: winner_drawdown_anatomy PASS maxDD 3.43% recovery 5.13
 losers: winner_hold_time FAIL short holds bleed, winner_entry_hour FAIL 00Z 79.3% net, winner_exit_reason FAIL signal 100.3% net, carry_funding_persistence FAIL 6 episodes, forward_paper_v7 OOS cum -29.05 n=6
 verdict: Anatomy batch: counted print +10555.77/354/PF1.60 is dow+hammer re-run extended 1 day (3 new dow trades -297.83), not new alpha; drawdown path passes, hold/hour/exit/carry-trigger gates fail, forward OOS day7 turned cumulative negative -29.05 n=6; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=66 -->
+batch: 66
+date: 2026-12-15
+commits: 58
+strategies: 9
+trades: 354
+net_usd: 10555.77
+gross_usd: 13144.22
+fees_usd: 2588.44
+pf: 1.6
+winners: carry_coin_concentration PASS excl-HYPE 3.96% APR, winner_funding_cost_audit PASS -0.34bp/trade, forward_paper_v8 harness PASS silent
+losers: winner_take_profit_overlay FAIL best -6077 vs base, winner_atr_stop_sweep FAIL, winner_equity_curve_gate FAIL, dow_hammer_allocation FAIL, winner_position_overlap FAIL max conc 5, winner_trade_size_sensitivity FAIL +6.37% superlinear
+verdict: Exit-shape audit: counted print identical to batch 65 (+10555.77/354/PF1.60), not new alpha; TP overlay destroys book, stop/equity/allocation overlays fail, funding drag negligible and carry not HYPE-load-bearing; forward OOS day8 silent cum -29.05 n=6; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
