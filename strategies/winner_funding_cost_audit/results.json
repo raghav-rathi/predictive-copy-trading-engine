@@ -1,0 +1,385 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797343200000
+  },
+  "bars": {
+    "BTC": 6616,
+    "ETH": 6616,
+    "HYPE": 6614
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6954.535804785119,
+          "gross_pnl_usd": 8644.07914527246,
+          "total_fees_usd": 1689.5433404873424,
+          "sharpe": 2.198115464991483,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 29.720238481987685,
+          "profit_factor": 1.625175727268116,
+          "end_equity": 36954.53580478512
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8596726228258378,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 10555.771920831996,
+        "gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "sharpe": 2.7326784585361046,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 29.818564748112983,
+        "profit_factor": 1.6022590611689131,
+        "end_equity": 70555.77192083199
+      },
+      "analysis": {
+        "trades": 354,
+        "coverage": {
+          "full_coverage_trades": 354,
+          "total_trades": 354,
+          "bars_found": 5721,
+          "bars_expected": 5721
+        },
+        "net_funding_usd": -101.0468191606717,
+        "funding_paid_usd": 241.2993404202751,
+        "funding_received_usd": 140.25252125960338,
+        "mean_bp_per_trade": -0.33891468644065487,
+        "notional_weighted_bp": -0.35136807182964924,
+        "gross_pnl_usd": 13144.215816416185,
+        "net_pnl_usd": 10555.771920831996,
+        "funding_pct_of_gross": -0.7687550217676086,
+        "funding_adjusted_net_usd": 10454.725101671325,
+        "funding_adjusted_pf": 1.594628850864775,
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 234,
+            "funding_usd": 15.403511543200315,
+            "mean_bp_per_trade": 0.2057672435897262,
+            "gross_pnl_usd": 8644.07914527246,
+            "net_pnl_usd": 6954.535804785119
+          },
+          "hammer": {
+            "trades": 120,
+            "funding_usd": -116.45033070387201,
+            "mean_bp_per_trade": -1.4010444499998982,
+            "gross_pnl_usd": 4500.136671143726,
+            "net_pnl_usd": 3601.2361160468795
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 115,
+            "funding_usd": -16.413439121770722,
+            "mean_bp_per_trade": -0.09756901739127763,
+            "gross_pnl_usd": 2958.648364617942,
+            "net_pnl_usd": 1887.2423939190712
+          },
+          "ETH": {
+            "trades": 119,
+            "funding_usd": -50.805374473740414,
+            "mean_bp_per_trade": -0.48017543697476467,
+            "gross_pnl_usd": 7334.603425286511,
+            "net_pnl_usd": 6352.650843065397
+          },
+          "HYPE": {
+            "trades": 120,
+            "funding_usd": -33.82800556516056,
+            "mean_bp_per_trade": -0.43012070833331606,
+            "gross_pnl_usd": 2850.964026511733,
+            "net_pnl_usd": 2315.8786838475294
+          }
+        },
+        "by_side": {
+          "long": {
+            "trades": 215,
+            "funding_usd": -217.9044928421534,
+            "mean_bp_per_trade": -1.3767534465115447,
+            "gross_pnl_usd": 6809.807949287373,
+            "net_pnl_usd": 5103.808910929535
+          },
+          "short": {
+            "trades": 139,
+            "funding_usd": 116.8576736814817,
+            "mean_bp_per_trade": 1.2663754820143185,
+            "gross_pnl_usd": 6334.407867128813,
+            "net_pnl_usd": 5451.963009902463
+          }
+        },
+        "worst_trades": [
+          {
+            "underlying": "hammer",
+            "coin": "ETH",
+            "side": "long",
+            "entry_t": 1791039600000,
+            "exit_t": 1791172800000,
+            "notional_usd": 16190.15885528997,
+            "funding_usd": -7.487948470570786,
+            "funding_bp": -4.62499999999949,
+            "net_pnl_usd": 143.62809902871425
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1786849200000,
+            "exit_t": 1786906800000,
+            "notional_usd": 31825.38432342166,
+            "funding_usd": -5.948017933278999,
+            "funding_bp": -1.8689539999998048,
+            "net_pnl_usd": -35.907762584275716
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1793376000000,
+            "exit_t": 1793638800000,
+            "notional_usd": 6064.829127114688,
+            "funding_usd": -5.534156578491544,
+            "funding_bp": -9.124999999998996,
+            "net_pnl_usd": -63.8057874006403
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1794092400000,
+            "exit_t": 1794171600000,
+            "notional_usd": 19947.749835914634,
+            "funding_usd": -5.48563120487592,
+            "funding_bp": -2.749999999999697,
+            "net_pnl_usd": -68.13637707953833
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1790974800000,
+            "exit_t": 1791212400000,
+            "notional_usd": 7658.8678591294265,
+            "funding_usd": -5.3796669047042185,
+            "funding_bp": -7.024101999999408,
+            "net_pnl_usd": 67.23596320432682
+          }
+        ],
+        "gate": {
+          "net_funding_usd": -101.0468191606717,
+          "funding_pct_of_gross": -0.7687550217676086,
+          "max_abs_pct_of_gross": 10.0,
+          "mean_bp_per_trade": -0.33891468644065487,
+          "max_abs_mean_bp_per_trade": 2.0,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6543.140263195792,
+          "gross_pnl_usd": 8595.763535648042,
+          "total_fees_usd": 2052.623272452251,
+          "sharpe": 2.079020591417302,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 27.962137876905093,
+          "profit_factor": 1.5806115912165004,
+          "end_equity": 36543.14026319579
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7560543697637376,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 9937.101719956747,
+        "gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "sharpe": 2.581779784210822,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 28.07090881343714,
+        "profit_factor": 1.5592065615720576,
+        "end_equity": 69937.10171995676
+      },
+      "analysis": {
+        "trades": 354,
+        "coverage": {
+          "full_coverage_trades": 354,
+          "total_trades": 354,
+          "bars_found": 5721,
+          "bars_expected": 5721
+        },
+        "net_funding_usd": -100.79319281345232,
+        "funding_paid_usd": 240.28526763808173,
+        "funding_received_usd": 139.49207482462938,
+        "mean_bp_per_trade": -0.3389146864406549,
+        "notional_weighted_bp": -0.35226498441174803,
+        "gross_pnl_usd": 13084.809437292432,
+        "net_pnl_usd": 9937.101719956747,
+        "funding_pct_of_gross": -0.7703069219043125,
+        "funding_adjusted_net_usd": 9836.308527143296,
+        "funding_adjusted_pf": 1.551792129348021,
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 234,
+            "funding_usd": 15.201056766083749,
+            "mean_bp_per_trade": 0.20576724358972617,
+            "gross_pnl_usd": 8595.763535648042,
+            "net_pnl_usd": 6543.140263195792
+          },
+          "hammer": {
+            "trades": 120,
+            "funding_usd": -115.99424957953607,
+            "mean_bp_per_trade": -1.4010444499998982,
+            "gross_pnl_usd": 4489.045901644388,
+            "net_pnl_usd": 3393.961456760957
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 115,
+            "funding_usd": -16.354859573886685,
+            "mean_bp_per_trade": -0.09756901739127766,
+            "gross_pnl_usd": 2937.793294443037,
+            "net_pnl_usd": 1636.4266894082268
+          },
+          "ETH": {
+            "trades": 119,
+            "funding_usd": -50.651140509654574,
+            "mean_bp_per_trade": -0.48017543697476467,
+            "gross_pnl_usd": 7302.586687440115,
+            "net_pnl_usd": 6108.275181687613
+          },
+          "HYPE": {
+            "trades": 120,
+            "funding_usd": -33.78719272991107,
+            "mean_bp_per_trade": -0.43012070833331606,
+            "gross_pnl_usd": 2844.429455409281,
+            "net_pnl_usd": 2192.3998488609072
+          }
+        },
+        "by_side": {
+          "long": {
+            "trades": 215,
+            "funding_usd": -216.9338279839193,
+            "mean_bp_per_trade": -1.3767534465115447,
+            "gross_pnl_usd": 6805.866075954253,
+            "net_pnl_usd": 4730.995252944394
+          },
+          "short": {
+            "trades": 139,
+            "funding_usd": 116.14063517046694,
+            "mean_bp_per_trade": 1.2663754820143185,
+            "gross_pnl_usd": 6278.943361338179,
+            "net_pnl_usd": 5206.106467012354
+          }
+        },
+        "worst_trades": [
+          {
+            "underlying": "hammer",
+            "coin": "ETH",
+            "side": "long",
+            "entry_t": 1791039600000,
+            "exit_t": 1791172800000,
+            "notional_usd": 16105.172077130233,
+            "funding_usd": -7.448642085671913,
+            "funding_bp": -4.62499999999949,
+            "net_pnl_usd": 139.6373756431976
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1786849200000,
+            "exit_t": 1786906800000,
+            "notional_usd": 31708.27315364947,
+            "funding_usd": -5.9261303943599595,
+            "funding_bp": -1.8689539999998048,
+            "net_pnl_usd": -42.11655955005969
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1793376000000,
+            "exit_t": 1793638800000,
+            "notional_usd": 6027.239957365319,
+            "funding_usd": -5.4998564610952485,
+            "funding_bp": -9.124999999998996,
+            "net_pnl_usd": -64.60997267589545
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1794092400000,
+            "exit_t": 1794171600000,
+            "notional_usd": 19817.616253503456,
+            "funding_usd": -5.4498444697128505,
+            "funding_bp": -2.749999999999697,
+            "net_pnl_usd": -71.65040967441374
+          },
+          {
+            "underlying": "hammer",
+            "coin": "BTC",
+            "side": "long",
+            "entry_t": 1790974800000,
+            "exit_t": 1791212400000,
+            "notional_usd": 7615.575648833927,
+            "funding_usd": -5.349258014612117,
+            "funding_bp": -7.024101999999408,
+            "net_pnl_usd": 65.32541844568743
+          }
+        ],
+        "gate": {
+          "net_funding_usd": -100.79319281345232,
+          "funding_pct_of_gross": -0.7703069219043125,
+          "max_abs_pct_of_gross": 10.0,
+          "mean_bp_per_trade": -0.3389146864406549,
+          "max_abs_mean_bp_per_trade": 2.0,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "net_funding_usd": -101.0468191606717,
+    "funding_pct_of_gross": -0.7687550217676086,
+    "max_abs_pct_of_gross": 10.0,
+    "mean_bp_per_trade": -0.33891468644065487,
+    "max_abs_mean_bp_per_trade": 2.0,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
