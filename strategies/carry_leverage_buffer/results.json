@@ -1,0 +1,564 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1797429600000,
+    "start": "2026-03-14T22:00:00Z",
+    "end_exclusive": "2026-12-16T14:00:00Z",
+    "hours": 6640.0
+  },
+  "cost_model": {
+    "round_trip_bp_once": 11.0,
+    "detail": "maker both legs once (carry_coin_concentration convention); liquidation distance approx 1/leverage - 0.5% maintenance buffer",
+    "spot_drag_scenarios_apr_pct": [
+      0.0,
+      2.0,
+      5.0
+    ],
+    "gate_spot_drag_apr_pct": 2.0,
+    "notional_usd": 10000.0,
+    "maintenance_buffer_pct": 0.5
+  },
+  "books": {
+    "BTC": {
+      "label": "BTC",
+      "worst_7d_adverse": {
+        "horizon_h": 168,
+        "pairs": 6472,
+        "worst_move": 0.2605807282147454,
+        "worst_move_pct": 26.058072821474543,
+        "start_ms": 1786694400000,
+        "start": "2026-08-14T08:00:00Z",
+        "end_ms": 1787299200000,
+        "end": "2026-08-21T08:00:00Z",
+        "start_close": 62921.0,
+        "end_close": 79317.0,
+        "best_move_pct": -30.205675077318283,
+        "worst_intraperiod_high_move_pct": 27.118806504168937,
+        "worst_intraperiod_high_start": "2026-08-14T14:00:00Z"
+      },
+      "funding": {
+        "hours_in_window": 6640,
+        "gross_funding_usd_per_10k": 463.68840300000005,
+        "gross_apr_pct": 6.117334955240965,
+        "scenarios": {
+          "drag_0pct": {
+            "spot_drag_apr_pct": 0.0,
+            "net_usd": 452.68840300000005,
+            "net_apr_pct": 5.972214473313254
+          },
+          "drag_2pct": {
+            "spot_drag_apr_pct": 2.0,
+            "net_usd": 301.0902294840183,
+            "net_apr_pct": 3.972214473313254
+          },
+          "drag_5pct": {
+            "spot_drag_apr_pct": 5.0,
+            "net_usd": 73.69296921004576,
+            "net_apr_pct": 0.9722144733132545
+          }
+        }
+      },
+      "net_apr_pct_at_gate_drag": 3.972214473313254,
+      "liquidation": {
+        "1x": {
+          "leverage": 1.0,
+          "margin_fraction_of_notional": 1.0,
+          "margin_usd_per_10k": 10000.0,
+          "liquidation_distance": 0.995,
+          "liquidation_distance_pct": 99.5,
+          "distance_over_worst_move": 3.8183944254696276,
+          "worst_move_margin_consumption": 0.2605807282147454,
+          "survives_worst_move": true
+        },
+        "2x": {
+          "leverage": 2.0,
+          "margin_fraction_of_notional": 0.5,
+          "margin_usd_per_10k": 5000.0,
+          "liquidation_distance": 0.495,
+          "liquidation_distance_pct": 49.5,
+          "distance_over_worst_move": 1.8996032568919252,
+          "worst_move_margin_consumption": 0.5211614564294909,
+          "survives_worst_move": true
+        },
+        "3x": {
+          "leverage": 3.0,
+          "margin_fraction_of_notional": 0.3333333333333333,
+          "margin_usd_per_10k": 3333.333333333333,
+          "liquidation_distance": 0.3283333333333333,
+          "liquidation_distance_pct": 32.83333333333333,
+          "distance_over_worst_move": 1.2600062006993578,
+          "worst_move_margin_consumption": 0.7817421846442363,
+          "survives_worst_move": true
+        }
+      },
+      "required_margin_fraction_of_notional": 0.5211614564294909,
+      "required_margin_pct_of_notional": 52.116145642949085,
+      "required_margin_usd_per_10k": 5211.614564294909,
+      "max_leverage_for_consumption_limit": 1.9187911685777022,
+      "return_on_margin_at_2x_pct": 7.944428946626508,
+      "return_on_total_capital_at_2x_pct": 2.648142982208836,
+      "annual_net_funding_usd_per_10k": 397.2214473313254,
+      "years_of_net_funding_to_cover_required_margin": 13.12017414796805,
+      "gate_coin_passes": false
+    },
+    "ETH": {
+      "label": "ETH",
+      "worst_7d_adverse": {
+        "horizon_h": 168,
+        "pairs": 6472,
+        "worst_move": 0.3433081747634741,
+        "worst_move_pct": 34.330817476347406,
+        "start_ms": 1786752000000,
+        "start": "2026-08-15T00:00:00Z",
+        "end_ms": 1787356800000,
+        "end": "2026-08-22T00:00:00Z",
+        "start_close": 1881.4,
+        "end_close": 2527.3,
+        "best_move_pct": -24.3171981493458,
+        "worst_intraperiod_high_move_pct": 36.041177725624074,
+        "worst_intraperiod_high_start": "2026-08-16T21:00:00Z"
+      },
+      "funding": {
+        "hours_in_window": 6640,
+        "gross_funding_usd_per_10k": 462.58588900000007,
+        "gross_apr_pct": 6.102789740421688,
+        "scenarios": {
+          "drag_0pct": {
+            "spot_drag_apr_pct": 0.0,
+            "net_usd": 451.58588900000007,
+            "net_apr_pct": 5.957669258493977
+          },
+          "drag_2pct": {
+            "spot_drag_apr_pct": 2.0,
+            "net_usd": 299.98771548401834,
+            "net_apr_pct": 3.9576692584939774
+          },
+          "drag_5pct": {
+            "spot_drag_apr_pct": 5.0,
+            "net_usd": 72.59045521004577,
+            "net_apr_pct": 0.9576692584939774
+          }
+        }
+      },
+      "net_apr_pct_at_gate_drag": 3.9576692584939774,
+      "liquidation": {
+        "1x": {
+          "leverage": 1.0,
+          "margin_fraction_of_notional": 1.0,
+          "margin_usd_per_10k": 10000.0,
+          "liquidation_distance": 0.995,
+          "liquidation_distance_pct": 99.5,
+          "distance_over_worst_move": 2.8982706301285024,
+          "worst_move_margin_consumption": 0.3433081747634741,
+          "survives_worst_move": true
+        },
+        "2x": {
+          "leverage": 2.0,
+          "margin_fraction_of_notional": 0.5,
+          "margin_usd_per_10k": 5000.0,
+          "liquidation_distance": 0.495,
+          "liquidation_distance_pct": 49.5,
+          "distance_over_worst_move": 1.441853228053878,
+          "worst_move_margin_consumption": 0.6866163495269482,
+          "survives_worst_move": true
+        },
+        "3x": {
+          "leverage": 3.0,
+          "margin_fraction_of_notional": 0.3333333333333333,
+          "margin_usd_per_10k": 3333.333333333333,
+          "liquidation_distance": 0.3283333333333333,
+          "liquidation_distance_pct": 32.83333333333333,
+          "distance_over_worst_move": 0.9563807606956698,
+          "worst_move_margin_consumption": 1.0299245242904222,
+          "survives_worst_move": false
+        }
+      },
+      "required_margin_fraction_of_notional": 0.6866163495269482,
+      "required_margin_pct_of_notional": 68.66163495269481,
+      "required_margin_usd_per_10k": 6866.163495269481,
+      "max_leverage_for_consumption_limit": 1.4564174020746243,
+      "return_on_margin_at_2x_pct": 7.915338516987955,
+      "return_on_total_capital_at_2x_pct": 2.6384461723293184,
+      "annual_net_funding_usd_per_10k": 395.76692584939775,
+      "years_of_net_funding_to_cover_required_margin": 17.349007829629205,
+      "gate_coin_passes": false
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "worst_7d_adverse": {
+        "horizon_h": 168,
+        "pairs": 6470,
+        "worst_move": 0.5016551617952731,
+        "worst_move_pct": 50.165516179527316,
+        "start_ms": 1778745600000,
+        "start": "2026-05-14T08:00:00Z",
+        "end_ms": 1779350400000,
+        "end": "2026-05-21T08:00:00Z",
+        "start_close": 38.969,
+        "end_close": 58.518,
+        "best_move_pct": -28.948877655814453,
+        "worst_intraperiod_high_move_pct": 53.46670589389036,
+        "worst_intraperiod_high_start": "2026-05-16T10:00:00Z"
+      },
+      "funding": {
+        "hours_in_window": 6640,
+        "gross_funding_usd_per_10k": 735.239988,
+        "gross_apr_pct": 9.69985285373494,
+        "scenarios": {
+          "drag_0pct": {
+            "spot_drag_apr_pct": 0.0,
+            "net_usd": 724.239988,
+            "net_apr_pct": 9.55473237180723
+          },
+          "drag_2pct": {
+            "spot_drag_apr_pct": 2.0,
+            "net_usd": 572.6418144840184,
+            "net_apr_pct": 7.554732371807231
+          },
+          "drag_5pct": {
+            "spot_drag_apr_pct": 5.0,
+            "net_usd": 345.24455421004575,
+            "net_apr_pct": 4.554732371807231
+          }
+        }
+      },
+      "net_apr_pct_at_gate_drag": 7.554732371807231,
+      "liquidation": {
+        "1x": {
+          "leverage": 1.0,
+          "margin_fraction_of_notional": 1.0,
+          "margin_usd_per_10k": 10000.0,
+          "liquidation_distance": 0.995,
+          "liquidation_distance_pct": 99.5,
+          "distance_over_worst_move": 1.9834341910072126,
+          "worst_move_margin_consumption": 0.5016551617952731,
+          "survives_worst_move": true
+        },
+        "2x": {
+          "leverage": 2.0,
+          "margin_fraction_of_notional": 0.5,
+          "margin_usd_per_10k": 5000.0,
+          "liquidation_distance": 0.495,
+          "liquidation_distance_pct": 49.5,
+          "distance_over_worst_move": 0.9867335925111259,
+          "worst_move_margin_consumption": 1.0033103235905463,
+          "survives_worst_move": false
+        },
+        "3x": {
+          "leverage": 3.0,
+          "margin_fraction_of_notional": 0.3333333333333333,
+          "margin_usd_per_10k": 3333.333333333333,
+          "liquidation_distance": 0.3283333333333333,
+          "liquidation_distance_pct": 32.83333333333333,
+          "distance_over_worst_move": 0.654500059679097,
+          "worst_move_margin_consumption": 1.5049654853858194,
+          "survives_worst_move": false
+        }
+      },
+      "required_margin_fraction_of_notional": 1.0033103235905463,
+      "required_margin_pct_of_notional": 100.33103235905463,
+      "required_margin_usd_per_10k": 10033.103235905462,
+      "max_leverage_for_consumption_limit": 0.9967005984960868,
+      "return_on_margin_at_2x_pct": 15.109464743614462,
+      "return_on_total_capital_at_2x_pct": 5.036488247871487,
+      "annual_net_funding_usd_per_10k": 755.4732371807231,
+      "years_of_net_funding_to_cover_required_margin": 13.280554150861812,
+      "gate_coin_passes": false
+    }
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "worst_7d_adverse": {
+        "horizon_h": 168,
+        "pairs": 6472,
+        "worst_move": 0.2605807282147454,
+        "worst_move_pct": 26.058072821474543,
+        "start_ms": 1786694400000,
+        "start": "2026-08-14T08:00:00Z",
+        "end_ms": 1787299200000,
+        "end": "2026-08-21T08:00:00Z",
+        "start_close": 62921.0,
+        "end_close": 79317.0,
+        "best_move_pct": -30.205675077318283,
+        "worst_intraperiod_high_move_pct": 27.118806504168937,
+        "worst_intraperiod_high_start": "2026-08-14T14:00:00Z"
+      },
+      "funding": {
+        "hours_in_window": 6640,
+        "gross_funding_usd_per_10k": 463.68840300000005,
+        "gross_apr_pct": 6.117334955240965,
+        "scenarios": {
+          "drag_0pct": {
+            "spot_drag_apr_pct": 0.0,
+            "net_usd": 452.68840300000005,
+            "net_apr_pct": 5.972214473313254
+          },
+          "drag_2pct": {
+            "spot_drag_apr_pct": 2.0,
+            "net_usd": 301.0902294840183,
+            "net_apr_pct": 3.972214473313254
+          },
+          "drag_5pct": {
+            "spot_drag_apr_pct": 5.0,
+            "net_usd": 73.69296921004576,
+            "net_apr_pct": 0.9722144733132545
+          }
+        }
+      },
+      "net_apr_pct_at_gate_drag": 3.972214473313254,
+      "liquidation": {
+        "1x": {
+          "leverage": 1.0,
+          "margin_fraction_of_notional": 1.0,
+          "margin_usd_per_10k": 10000.0,
+          "liquidation_distance": 0.995,
+          "liquidation_distance_pct": 99.5,
+          "distance_over_worst_move": 3.8183944254696276,
+          "worst_move_margin_consumption": 0.2605807282147454,
+          "survives_worst_move": true
+        },
+        "2x": {
+          "leverage": 2.0,
+          "margin_fraction_of_notional": 0.5,
+          "margin_usd_per_10k": 5000.0,
+          "liquidation_distance": 0.495,
+          "liquidation_distance_pct": 49.5,
+          "distance_over_worst_move": 1.8996032568919252,
+          "worst_move_margin_consumption": 0.5211614564294909,
+          "survives_worst_move": true
+        },
+        "3x": {
+          "leverage": 3.0,
+          "margin_fraction_of_notional": 0.3333333333333333,
+          "margin_usd_per_10k": 3333.333333333333,
+          "liquidation_distance": 0.3283333333333333,
+          "liquidation_distance_pct": 32.83333333333333,
+          "distance_over_worst_move": 1.2600062006993578,
+          "worst_move_margin_consumption": 0.7817421846442363,
+          "survives_worst_move": true
+        }
+      },
+      "required_margin_fraction_of_notional": 0.5211614564294909,
+      "required_margin_pct_of_notional": 52.116145642949085,
+      "required_margin_usd_per_10k": 5211.614564294909,
+      "max_leverage_for_consumption_limit": 1.9187911685777022,
+      "return_on_margin_at_2x_pct": 7.944428946626508,
+      "return_on_total_capital_at_2x_pct": 2.648142982208836,
+      "annual_net_funding_usd_per_10k": 397.2214473313254,
+      "years_of_net_funding_to_cover_required_margin": 13.12017414796805,
+      "gate_coin_passes": false
+    },
+    "ETH": {
+      "label": "ETH",
+      "worst_7d_adverse": {
+        "horizon_h": 168,
+        "pairs": 6472,
+        "worst_move": 0.3433081747634741,
+        "worst_move_pct": 34.330817476347406,
+        "start_ms": 1786752000000,
+        "start": "2026-08-15T00:00:00Z",
+        "end_ms": 1787356800000,
+        "end": "2026-08-22T00:00:00Z",
+        "start_close": 1881.4,
+        "end_close": 2527.3,
+        "best_move_pct": -24.3171981493458,
+        "worst_intraperiod_high_move_pct": 36.041177725624074,
+        "worst_intraperiod_high_start": "2026-08-16T21:00:00Z"
+      },
+      "funding": {
+        "hours_in_window": 6640,
+        "gross_funding_usd_per_10k": 462.58588900000007,
+        "gross_apr_pct": 6.102789740421688,
+        "scenarios": {
+          "drag_0pct": {
+            "spot_drag_apr_pct": 0.0,
+            "net_usd": 451.58588900000007,
+            "net_apr_pct": 5.957669258493977
+          },
+          "drag_2pct": {
+            "spot_drag_apr_pct": 2.0,
+            "net_usd": 299.98771548401834,
+            "net_apr_pct": 3.9576692584939774
+          },
+          "drag_5pct": {
+            "spot_drag_apr_pct": 5.0,
+            "net_usd": 72.59045521004577,
+            "net_apr_pct": 0.9576692584939774
+          }
+        }
+      },
+      "net_apr_pct_at_gate_drag": 3.9576692584939774,
+      "liquidation": {
+        "1x": {
+          "leverage": 1.0,
+          "margin_fraction_of_notional": 1.0,
+          "margin_usd_per_10k": 10000.0,
+          "liquidation_distance": 0.995,
+          "liquidation_distance_pct": 99.5,
+          "distance_over_worst_move": 2.8982706301285024,
+          "worst_move_margin_consumption": 0.3433081747634741,
+          "survives_worst_move": true
+        },
+        "2x": {
+          "leverage": 2.0,
+          "margin_fraction_of_notional": 0.5,
+          "margin_usd_per_10k": 5000.0,
+          "liquidation_distance": 0.495,
+          "liquidation_distance_pct": 49.5,
+          "distance_over_worst_move": 1.441853228053878,
+          "worst_move_margin_consumption": 0.6866163495269482,
+          "survives_worst_move": true
+        },
+        "3x": {
+          "leverage": 3.0,
+          "margin_fraction_of_notional": 0.3333333333333333,
+          "margin_usd_per_10k": 3333.333333333333,
+          "liquidation_distance": 0.3283333333333333,
+          "liquidation_distance_pct": 32.83333333333333,
+          "distance_over_worst_move": 0.9563807606956698,
+          "worst_move_margin_consumption": 1.0299245242904222,
+          "survives_worst_move": false
+        }
+      },
+      "required_margin_fraction_of_notional": 0.6866163495269482,
+      "required_margin_pct_of_notional": 68.66163495269481,
+      "required_margin_usd_per_10k": 6866.163495269481,
+      "max_leverage_for_consumption_limit": 1.4564174020746243,
+      "return_on_margin_at_2x_pct": 7.915338516987955,
+      "return_on_total_capital_at_2x_pct": 2.6384461723293184,
+      "annual_net_funding_usd_per_10k": 395.76692584939775,
+      "years_of_net_funding_to_cover_required_margin": 17.349007829629205,
+      "gate_coin_passes": false
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "worst_7d_adverse": {
+        "horizon_h": 168,
+        "pairs": 6470,
+        "worst_move": 0.5016551617952731,
+        "worst_move_pct": 50.165516179527316,
+        "start_ms": 1778745600000,
+        "start": "2026-05-14T08:00:00Z",
+        "end_ms": 1779350400000,
+        "end": "2026-05-21T08:00:00Z",
+        "start_close": 38.969,
+        "end_close": 58.518,
+        "best_move_pct": -28.948877655814453,
+        "worst_intraperiod_high_move_pct": 53.46670589389036,
+        "worst_intraperiod_high_start": "2026-05-16T10:00:00Z"
+      },
+      "funding": {
+        "hours_in_window": 6640,
+        "gross_funding_usd_per_10k": 735.239988,
+        "gross_apr_pct": 9.69985285373494,
+        "scenarios": {
+          "drag_0pct": {
+            "spot_drag_apr_pct": 0.0,
+            "net_usd": 724.239988,
+            "net_apr_pct": 9.55473237180723
+          },
+          "drag_2pct": {
+            "spot_drag_apr_pct": 2.0,
+            "net_usd": 572.6418144840184,
+            "net_apr_pct": 7.554732371807231
+          },
+          "drag_5pct": {
+            "spot_drag_apr_pct": 5.0,
+            "net_usd": 345.24455421004575,
+            "net_apr_pct": 4.554732371807231
+          }
+        }
+      },
+      "net_apr_pct_at_gate_drag": 7.554732371807231,
+      "liquidation": {
+        "1x": {
+          "leverage": 1.0,
+          "margin_fraction_of_notional": 1.0,
+          "margin_usd_per_10k": 10000.0,
+          "liquidation_distance": 0.995,
+          "liquidation_distance_pct": 99.5,
+          "distance_over_worst_move": 1.9834341910072126,
+          "worst_move_margin_consumption": 0.5016551617952731,
+          "survives_worst_move": true
+        },
+        "2x": {
+          "leverage": 2.0,
+          "margin_fraction_of_notional": 0.5,
+          "margin_usd_per_10k": 5000.0,
+          "liquidation_distance": 0.495,
+          "liquidation_distance_pct": 49.5,
+          "distance_over_worst_move": 0.9867335925111259,
+          "worst_move_margin_consumption": 1.0033103235905463,
+          "survives_worst_move": false
+        },
+        "3x": {
+          "leverage": 3.0,
+          "margin_fraction_of_notional": 0.3333333333333333,
+          "margin_usd_per_10k": 3333.333333333333,
+          "liquidation_distance": 0.3283333333333333,
+          "liquidation_distance_pct": 32.83333333333333,
+          "distance_over_worst_move": 0.654500059679097,
+          "worst_move_margin_consumption": 1.5049654853858194,
+          "survives_worst_move": false
+        }
+      },
+      "required_margin_fraction_of_notional": 1.0033103235905463,
+      "required_margin_pct_of_notional": 100.33103235905463,
+      "required_margin_usd_per_10k": 10033.103235905462,
+      "max_leverage_for_consumption_limit": 0.9967005984960868,
+      "return_on_margin_at_2x_pct": 15.109464743614462,
+      "return_on_total_capital_at_2x_pct": 5.036488247871487,
+      "annual_net_funding_usd_per_10k": 755.4732371807231,
+      "years_of_net_funding_to_cover_required_margin": 13.280554150861812,
+      "gate_coin_passes": false
+    }
+  },
+  "summary": {
+    "worst_coin_by_7d_adverse_move": "HYPE",
+    "worst_move_pct_by_coin": {
+      "BTC": 26.058072821474543,
+      "ETH": 34.330817476347406,
+      "HYPE": 50.165516179527316
+    },
+    "required_margin_pct_of_notional_by_coin": {
+      "BTC": 52.116145642949085,
+      "ETH": 68.66163495269481,
+      "HYPE": 100.33103235905463
+    },
+    "net_apr_pct_at_gate_drag_by_coin": {
+      "BTC": 3.972214473313254,
+      "ETH": 3.9576692584939774,
+      "HYPE": 7.554732371807231
+    },
+    "return_on_margin_at_2x_pct_by_coin": {
+      "BTC": 7.944428946626508,
+      "ETH": 7.915338516987955,
+      "HYPE": 15.109464743614462
+    }
+  },
+  "gate": {
+    "leverage": 2.0,
+    "liquidation_distance_pct": 49.5,
+    "safety_multiple": 2.0,
+    "distance_over_worst_move_by_coin": {
+      "BTC": 1.8996032568919252,
+      "ETH": 1.441853228053878,
+      "HYPE": 0.9867335925111259
+    },
+    "worst_move_pct_by_coin": {
+      "BTC": 26.058072821474543,
+      "ETH": 34.330817476347406,
+      "HYPE": 50.165516179527316
+    },
+    "coins_passing": [],
+    "passes": false
+  },
+  "verdict": "FAIL",
+  "caveats": [
+    "Liquidation distance is the textbook approximation (1/leverage - 0.5%); venue maintenance tiers, mark-price vs last-price, funding accrual and ADL are unmodelled.",
+    "Worst observed 7d move is a sample maximum, not a bound: the next rally can exceed it, and intraperiod highs already exceed close-to-close moves.",
+    "Delta-neutral in economics, not in liquidity: the spot gain does not automatically top up perp margin.",
+    "Funding APR is an upper bound (spot basis unmodelled); return on margin ignores the spot leg's capital, return on total capital includes it."
+  ]
+}

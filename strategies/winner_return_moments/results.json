@@ -1,0 +1,378 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797429600000
+  },
+  "bars": {
+    "BTC": 6640,
+    "ETH": 6640,
+    "HYPE": 6638
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6954.535804785119,
+          "gross_pnl_usd": 8644.07914527246,
+          "total_fees_usd": 1689.5433404873424,
+          "sharpe": 2.194137783040866,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 29.720238481987685,
+          "profit_factor": 1.625175727268116,
+          "end_equity": 36954.53580478512
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8563079087784355,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 10555.771920831996,
+        "gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "sharpe": 2.7277319546395122,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 29.818564748112983,
+        "profit_factor": 1.6022590611689131,
+        "end_equity": 70555.77192083199
+      },
+      "analysis": {
+        "trades": 354,
+        "usd": {
+          "n": 354,
+          "total": 10555.771920831996,
+          "mean_expectancy": 29.818564748112983,
+          "median": -27.890530267669668,
+          "std_sample": 177.15527122319497,
+          "skew": 1.9565094042176334,
+          "excess_kurtosis": 6.105187514039072,
+          "quantiles": {
+            "q1": -134.1902078061143,
+            "q5": -126.16742877427356,
+            "q25": -109.12685894102464,
+            "q75": 112.76545104777801,
+            "q95": 366.24577812612176,
+            "q99": 586.3272003163144
+          },
+          "worst": -137.0732628860762,
+          "best": 1182.798606548182,
+          "win_rate": 0.4322033898305085,
+          "top_decile_trades": 36,
+          "top_decile_sum": 15132.475382776473,
+          "top_decile_share_of_net": 1.4335735459490437
+        },
+        "net_bp_on_notional": {
+          "n": 354,
+          "total": 16388.888142097956,
+          "mean_expectancy": 46.29629418671739,
+          "median": -39.4003272377326,
+          "std_sample": 301.17821674440876,
+          "skew": 2.658961117140468,
+          "excess_kurtosis": 15.077012968303567,
+          "quantiles": {
+            "q1": -402.72588788491413,
+            "q5": -284.4570095766399,
+            "q25": -127.36684117029691,
+            "q75": 148.2526898447154,
+            "q95": 610.6936497009744,
+            "q99": 934.099018547383
+          },
+          "worst": -494.9837152990573,
+          "best": 2597.0985607256216,
+          "win_rate": 0.4322033898305085,
+          "top_decile_trades": 36,
+          "top_decile_sum": 25487.986006119707,
+          "top_decile_share_of_net": 1.5551992170017317,
+          "trades_with_notional": 354
+        },
+        "worst_trade": {
+          "net_pnl_usd": -137.0732628860762,
+          "underlying": "hammer",
+          "coin": "ETH",
+          "side": "long",
+          "exit_reason": "stop",
+          "entry_t": 1789318800000,
+          "exit_t": 1789336800000,
+          "notional_usd": 12376.808262687104,
+          "net_bp": -110.75008998831862
+        },
+        "best_trade": {
+          "net_pnl_usd": 1182.798606548182,
+          "underlying": "hammer",
+          "coin": "ETH",
+          "side": "long",
+          "exit_reason": "stop",
+          "entry_t": 1787029200000,
+          "exit_t": 1787155200000,
+          "notional_usd": 11959.92274808227,
+          "net_bp": 988.9684335443048
+        },
+        "by_underlying_usd": {
+          "day_of_week_effect": {
+            "n": 234,
+            "total": 6954.535804785119,
+            "mean_expectancy": 29.720238481987685,
+            "median": -24.460656744646524,
+            "std_sample": 164.0523261613686,
+            "skew": 1.372412510425739,
+            "excess_kurtosis": 1.7771278870480396,
+            "quantiles": {
+              "q1": -133.76062885595184,
+              "q5": -126.16742877427356,
+              "q25": -105.21781236003348,
+              "q75": 119.98763690886265,
+              "q95": 324.46840590322955,
+              "q99": 538.0846057485359
+            },
+            "worst": -135.16455409558182,
+            "best": 690.6514362704659,
+            "win_rate": 0.44017094017094016,
+            "top_decile_trades": 24,
+            "top_decile_sum": 9246.280648088035,
+            "top_decile_share_of_net": 1.3295323954944722
+          },
+          "hammer": {
+            "n": 120,
+            "total": 3601.2361160468795,
+            "mean_expectancy": 30.01030096705733,
+            "median": -39.694629711191965,
+            "std_sample": 201.00115445023533,
+            "skew": 2.519626543515388,
+            "excess_kurtosis": 9.214318537378302,
+            "quantiles": {
+              "q1": -134.2984341242042,
+              "q5": -121.36537302940582,
+              "q25": -111.358195783065,
+              "q75": 89.32584235980461,
+              "q95": 398.8728922588497,
+              "q99": 737.4866264938767
+            },
+            "worst": -137.0732628860762,
+            "best": 1182.798606548182,
+            "win_rate": 0.4166666666666667,
+            "top_decile_trades": 12,
+            "top_decile_sum": 5876.25744796046,
+            "top_decile_share_of_net": 1.6317334544592146
+          }
+        },
+        "gate": {
+          "skew": 1.9565094042176334,
+          "min_skew": 0.0,
+          "skew_passes": true,
+          "excess_kurtosis": 6.105187514039072,
+          "max_excess_kurtosis": 10.0,
+          "kurtosis_passes": true,
+          "worst_trade_usd": -137.0732628860762,
+          "expectancy_usd": 29.818564748112983,
+          "worst_trade_floor_usd": -149.0928237405649,
+          "worst_trade_passes": true,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6543.140263195792,
+          "gross_pnl_usd": 8595.763535648042,
+          "total_fees_usd": 2052.623272452251,
+          "sharpe": 2.0752586401623314,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 27.962137876905093,
+          "profit_factor": 1.5806115912165004,
+          "end_equity": 36543.14026319579
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7528772681936997,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 9937.101719956747,
+        "gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "sharpe": 2.5771068529993,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 28.07090881343714,
+        "profit_factor": 1.5592065615720576,
+        "end_equity": 69937.10171995676
+      },
+      "analysis": {
+        "trades": 354,
+        "usd": {
+          "n": 354,
+          "total": 9937.101719956747,
+          "mean_expectancy": 28.07090881343714,
+          "median": -29.033732818571295,
+          "std_sample": 176.32201610390763,
+          "skew": 1.9562153228180008,
+          "excess_kurtosis": 6.1076936329830325,
+          "quantiles": {
+            "q1": -135.40211597207568,
+            "q5": -127.32235909826109,
+            "q25": -109.64996850108221,
+            "q75": 111.49115936517217,
+            "q95": 364.3475396891027,
+            "q99": 584.3891453454955
+          },
+          "worst": -138.87107162628607,
+          "best": 1175.7237028498494,
+          "win_rate": 0.4322033898305085,
+          "top_decile_trades": 36,
+          "top_decile_sum": 15000.66911217292,
+          "top_decile_share_of_net": 1.50956179527145
+        },
+        "net_bp_on_notional": {
+          "n": 354,
+          "total": 15681.147389802656,
+          "mean_expectancy": 44.29702652486626,
+          "median": -41.400286024160295,
+          "std_sample": 301.17318607205056,
+          "skew": 2.658646072890974,
+          "excess_kurtosis": 15.072686276285143,
+          "quantiles": {
+            "q1": -404.7279723121084,
+            "q5": -286.48454288760763,
+            "q25": -129.36089120199426,
+            "q75": 146.24464791022422,
+            "q95": 608.7555911922734,
+            "q99": 932.1932860288711
+          },
+          "worst": -497.0322918111567,
+          "best": 2594.8378335423163,
+          "win_rate": 0.4322033898305085,
+          "top_decile_trades": 36,
+          "top_decile_sum": 25415.730058018384,
+          "top_decile_share_of_net": 1.620782550296419,
+          "trades_with_notional": 354
+        },
+        "worst_trade": {
+          "net_pnl_usd": -138.87107162628607,
+          "underlying": "hammer",
+          "coin": "ETH",
+          "side": "long",
+          "exit_reason": "stop",
+          "entry_t": 1789318800000,
+          "exit_t": 1789336800000,
+          "notional_usd": 12317.827035289922,
+          "net_bp": -112.73991039850438
+        },
+        "best_trade": {
+          "net_pnl_usd": 1175.7237028498494,
+          "underlying": "hammer",
+          "coin": "ETH",
+          "side": "long",
+          "exit_reason": "stop",
+          "entry_t": 1787029200000,
+          "exit_t": 1787155200000,
+          "notional_usd": 11913.680429717224,
+          "net_bp": 986.8685917721529
+        },
+        "by_underlying_usd": {
+          "day_of_week_effect": {
+            "n": 234,
+            "total": 6543.140263195792,
+            "mean_expectancy": 27.962137876905093,
+            "median": -25.908327580287335,
+            "std_sample": 163.0687709461994,
+            "skew": 1.3678765727937505,
+            "excess_kurtosis": 1.7510613600831109,
+            "quantiles": {
+              "q1": -134.80622066765113,
+              "q5": -127.32235909826109,
+              "q25": -106.11624094651465,
+              "q75": 117.86273731249001,
+              "q95": 320.832114791571,
+              "q99": 531.0672147852048
+            },
+            "worst": -135.48173165910544,
+            "best": 679.0348433120889,
+            "win_rate": 0.44017094017094016,
+            "top_decile_trades": 24,
+            "top_decile_sum": 9148.752117268434,
+            "top_decile_share_of_net": 1.3982203879578783
+          },
+          "hammer": {
+            "n": 120,
+            "total": 3393.961456760957,
+            "mean_expectancy": 28.283012139674643,
+            "median": -43.61113835099147,
+            "std_sample": 200.39387821309148,
+            "skew": 2.51663543711429,
+            "excess_kurtosis": 9.179671144174034,
+            "quantiles": {
+              "q1": -136.05552285346064,
+              "q5": -122.11336121242945,
+              "q25": -112.0220372092814,
+              "q75": 87.68919671890747,
+              "q95": 394.5522309273952,
+              "q99": 735.970349139063
+            },
+            "worst": -138.87107162628607,
+            "best": 1175.7237028498494,
+            "win_rate": 0.4166666666666667,
+            "top_decile_trades": 12,
+            "top_decile_sum": 5840.384734657963,
+            "top_decile_share_of_net": 1.720816458602851
+          }
+        },
+        "gate": {
+          "skew": 1.9562153228180008,
+          "min_skew": 0.0,
+          "skew_passes": true,
+          "excess_kurtosis": 6.1076936329830325,
+          "max_excess_kurtosis": 10.0,
+          "kurtosis_passes": true,
+          "worst_trade_usd": -138.87107162628607,
+          "expectancy_usd": 28.07090881343714,
+          "worst_trade_floor_usd": -140.35454406718569,
+          "worst_trade_passes": true,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "skew": 1.9565094042176334,
+    "min_skew": 0.0,
+    "skew_passes": true,
+    "excess_kurtosis": 6.105187514039072,
+    "max_excess_kurtosis": 10.0,
+    "kurtosis_passes": true,
+    "worst_trade_usd": -137.0732628860762,
+    "expectancy_usd": 29.818564748112983,
+    "worst_trade_floor_usd": -149.0928237405649,
+    "worst_trade_passes": true,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
