@@ -1,0 +1,320 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1797429600000,
+    "start": "2026-03-14T22:00:00Z",
+    "end_exclusive": "2026-12-16T14:00:00Z",
+    "hours": 6640.0
+  },
+  "cost_model": {
+    "detail": "measurement only -- no trades, no costs, no PnL; mean funding APR is gross on notional before the 11bp maker round trip / spot drag of the carry deployment units"
+  },
+  "books": {
+    "BTC": {
+      "label": "BTC",
+      "hours_in_window": 6640,
+      "window_hours": 6640,
+      "coverage_share": 1.0,
+      "mean_hourly_rate": 6.983259081325302e-06,
+      "mean_funding_apr_pct": 6.117334955240965,
+      "median_hourly_rate": 1.23983e-05,
+      "positive_share": 0.817921686746988,
+      "negative_share": 0.18207831325301205,
+      "autocorrelation": {
+        "lag_1h": {
+          "lag_h": 1,
+          "autocorrelation": 0.8359403772923406,
+          "pairs": 6639
+        },
+        "lag_6h": {
+          "lag_h": 6,
+          "autocorrelation": 0.5651141317005405,
+          "pairs": 6634
+        },
+        "lag_24h": {
+          "lag_h": 24,
+          "autocorrelation": 0.4007972951843274,
+          "pairs": 6616
+        },
+        "lag_72h": {
+          "lag_h": 72,
+          "autocorrelation": 0.25016248757757475,
+          "pairs": 6568
+        },
+        "lag_168h": {
+          "lag_h": 168,
+          "autocorrelation": 0.11329495564533033,
+          "pairs": 6472
+        }
+      },
+      "sign_persistence_24h": 0.8681683899556869,
+      "sign_persistence_24h_base_cases": 5416,
+      "negative_sign_persistence_24h": 0.4025,
+      "negative_sign_persistence_24h_base_cases": 1200
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours_in_window": 6640,
+      "window_hours": 6640,
+      "coverage_share": 1.0,
+      "mean_hourly_rate": 6.966654954819279e-06,
+      "mean_funding_apr_pct": 6.102789740421688,
+      "median_hourly_rate": 1.25e-05,
+      "positive_share": 0.823644578313253,
+      "negative_share": 0.17635542168674698,
+      "autocorrelation": {
+        "lag_1h": {
+          "lag_h": 1,
+          "autocorrelation": 0.8525957445722853,
+          "pairs": 6639
+        },
+        "lag_6h": {
+          "lag_h": 6,
+          "autocorrelation": 0.5698637443235307,
+          "pairs": 6634
+        },
+        "lag_24h": {
+          "lag_h": 24,
+          "autocorrelation": 0.38620599096002683,
+          "pairs": 6616
+        },
+        "lag_72h": {
+          "lag_h": 72,
+          "autocorrelation": 0.25070397357373747,
+          "pairs": 6568
+        },
+        "lag_168h": {
+          "lag_h": 168,
+          "autocorrelation": 0.08509048142593428,
+          "pairs": 6472
+        }
+      },
+      "sign_persistence_24h": 0.8692858454194969,
+      "sign_persistence_24h_base_cases": 5447,
+      "negative_sign_persistence_24h": 0.3917878528656972,
+      "negative_sign_persistence_24h_base_cases": 1169
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours_in_window": 6640,
+      "window_hours": 6640,
+      "coverage_share": 1.0,
+      "mean_hourly_rate": 1.107289138554217e-05,
+      "mean_funding_apr_pct": 9.69985285373494,
+      "median_hourly_rate": 1.25e-05,
+      "positive_share": 0.9009036144578313,
+      "negative_share": 0.09909638554216868,
+      "autocorrelation": {
+        "lag_1h": {
+          "lag_h": 1,
+          "autocorrelation": 0.6135450431044235,
+          "pairs": 6639
+        },
+        "lag_6h": {
+          "lag_h": 6,
+          "autocorrelation": 0.23854478440143106,
+          "pairs": 6634
+        },
+        "lag_24h": {
+          "lag_h": 24,
+          "autocorrelation": 0.15114206063383026,
+          "pairs": 6616
+        },
+        "lag_72h": {
+          "lag_h": 72,
+          "autocorrelation": 0.08666132725590758,
+          "pairs": 6568
+        },
+        "lag_168h": {
+          "lag_h": 168,
+          "autocorrelation": -0.015215360180938333,
+          "pairs": 6472
+        }
+      },
+      "sign_persistence_24h": 0.9057046979865772,
+      "sign_persistence_24h_base_cases": 5960,
+      "negative_sign_persistence_24h": 0.14634146341463414,
+      "negative_sign_persistence_24h_base_cases": 656
+    }
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours_in_window": 6640,
+      "window_hours": 6640,
+      "coverage_share": 1.0,
+      "mean_hourly_rate": 6.983259081325302e-06,
+      "mean_funding_apr_pct": 6.117334955240965,
+      "median_hourly_rate": 1.23983e-05,
+      "positive_share": 0.817921686746988,
+      "negative_share": 0.18207831325301205,
+      "autocorrelation": {
+        "lag_1h": {
+          "lag_h": 1,
+          "autocorrelation": 0.8359403772923406,
+          "pairs": 6639
+        },
+        "lag_6h": {
+          "lag_h": 6,
+          "autocorrelation": 0.5651141317005405,
+          "pairs": 6634
+        },
+        "lag_24h": {
+          "lag_h": 24,
+          "autocorrelation": 0.4007972951843274,
+          "pairs": 6616
+        },
+        "lag_72h": {
+          "lag_h": 72,
+          "autocorrelation": 0.25016248757757475,
+          "pairs": 6568
+        },
+        "lag_168h": {
+          "lag_h": 168,
+          "autocorrelation": 0.11329495564533033,
+          "pairs": 6472
+        }
+      },
+      "sign_persistence_24h": 0.8681683899556869,
+      "sign_persistence_24h_base_cases": 5416,
+      "negative_sign_persistence_24h": 0.4025,
+      "negative_sign_persistence_24h_base_cases": 1200
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours_in_window": 6640,
+      "window_hours": 6640,
+      "coverage_share": 1.0,
+      "mean_hourly_rate": 6.966654954819279e-06,
+      "mean_funding_apr_pct": 6.102789740421688,
+      "median_hourly_rate": 1.25e-05,
+      "positive_share": 0.823644578313253,
+      "negative_share": 0.17635542168674698,
+      "autocorrelation": {
+        "lag_1h": {
+          "lag_h": 1,
+          "autocorrelation": 0.8525957445722853,
+          "pairs": 6639
+        },
+        "lag_6h": {
+          "lag_h": 6,
+          "autocorrelation": 0.5698637443235307,
+          "pairs": 6634
+        },
+        "lag_24h": {
+          "lag_h": 24,
+          "autocorrelation": 0.38620599096002683,
+          "pairs": 6616
+        },
+        "lag_72h": {
+          "lag_h": 72,
+          "autocorrelation": 0.25070397357373747,
+          "pairs": 6568
+        },
+        "lag_168h": {
+          "lag_h": 168,
+          "autocorrelation": 0.08509048142593428,
+          "pairs": 6472
+        }
+      },
+      "sign_persistence_24h": 0.8692858454194969,
+      "sign_persistence_24h_base_cases": 5447,
+      "negative_sign_persistence_24h": 0.3917878528656972,
+      "negative_sign_persistence_24h_base_cases": 1169
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours_in_window": 6640,
+      "window_hours": 6640,
+      "coverage_share": 1.0,
+      "mean_hourly_rate": 1.107289138554217e-05,
+      "mean_funding_apr_pct": 9.69985285373494,
+      "median_hourly_rate": 1.25e-05,
+      "positive_share": 0.9009036144578313,
+      "negative_share": 0.09909638554216868,
+      "autocorrelation": {
+        "lag_1h": {
+          "lag_h": 1,
+          "autocorrelation": 0.6135450431044235,
+          "pairs": 6639
+        },
+        "lag_6h": {
+          "lag_h": 6,
+          "autocorrelation": 0.23854478440143106,
+          "pairs": 6634
+        },
+        "lag_24h": {
+          "lag_h": 24,
+          "autocorrelation": 0.15114206063383026,
+          "pairs": 6616
+        },
+        "lag_72h": {
+          "lag_h": 72,
+          "autocorrelation": 0.08666132725590758,
+          "pairs": 6568
+        },
+        "lag_168h": {
+          "lag_h": 168,
+          "autocorrelation": -0.015215360180938333,
+          "pairs": 6472
+        }
+      },
+      "sign_persistence_24h": 0.9057046979865772,
+      "sign_persistence_24h_base_cases": 5960,
+      "negative_sign_persistence_24h": 0.14634146341463414,
+      "negative_sign_persistence_24h_base_cases": 656
+    }
+  },
+  "summary": {
+    "mean_funding_apr_pct_by_coin": {
+      "BTC": 6.117334955240965,
+      "ETH": 6.102789740421688,
+      "HYPE": 9.69985285373494
+    },
+    "lag24_autocorrelation_by_coin": {
+      "BTC": 0.4007972951843274,
+      "ETH": 0.38620599096002683,
+      "HYPE": 0.15114206063383026
+    },
+    "sign_persistence_24h_by_coin": {
+      "BTC": 0.8681683899556869,
+      "ETH": 0.8692858454194969,
+      "HYPE": 0.9057046979865772
+    }
+  },
+  "gate": {
+    "lag_h": 24,
+    "min_autocorrelation": 0.3,
+    "min_sign_persistence": 0.6,
+    "min_coins_each": 2,
+    "autocorrelation_by_coin": {
+      "BTC": 0.4007972951843274,
+      "ETH": 0.38620599096002683,
+      "HYPE": 0.15114206063383026
+    },
+    "sign_persistence_by_coin": {
+      "BTC": 0.8681683899556869,
+      "ETH": 0.8692858454194969,
+      "HYPE": 0.9057046979865772
+    },
+    "coins_passing_autocorrelation": [
+      "BTC",
+      "ETH"
+    ],
+    "coins_passing_sign_persistence": [
+      "BTC",
+      "ETH",
+      "HYPE"
+    ],
+    "autocorrelation_ok": true,
+    "sign_persistence_ok": true,
+    "passes": true
+  },
+  "verdict": "PASS",
+  "caveats": [
+    "Persistence is not profitability: a persistent but tiny or negative-mean funding rate still loses after spot drag.",
+    "Sign persistence is flattered by a high unconditional positive share; compare against positive_share, not 0.5.",
+    "Autocorrelation is regime-dependent; one window, one regime -- not forward evidence.",
+    "Overlapping lag pairs are not independent samples; no significance claim is made."
+  ]
+}
