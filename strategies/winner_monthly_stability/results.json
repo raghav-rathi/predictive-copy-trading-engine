@@ -1,0 +1,399 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797429600000
+  },
+  "bars": {
+    "BTC": 6640,
+    "ETH": 6640,
+    "HYPE": 6638
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6954.535804785119,
+          "gross_pnl_usd": 8644.07914527246,
+          "total_fees_usd": 1689.5433404873424,
+          "sharpe": 2.194137783040866,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 29.720238481987685,
+          "profit_factor": 1.625175727268116,
+          "end_equity": 36954.53580478512
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8563079087784355,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 10555.771920831996,
+        "gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "sharpe": 2.7277319546395122,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 29.818564748112983,
+        "profit_factor": 1.6022590611689131,
+        "end_equity": 70555.77192083199
+      },
+      "analysis": {
+        "trades": 354,
+        "months_total": 10,
+        "total_net_pnl_usd": 10555.771920831996,
+        "total_gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "by_month": {
+          "2026-03": {
+            "trades": 17,
+            "net_pnl_usd": 1331.8728791732647,
+            "gross_pnl_usd": 1415.7820531031748,
+            "total_fees_usd": 83.90917392991034,
+            "win_rate": 0.6470588235294118,
+            "profit_factor": 4.475395612798363,
+            "expectancy_usd": 78.34546348078027,
+            "share_of_total_net": 0.1261748443564597,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-04": {
+            "trades": 40,
+            "net_pnl_usd": 2803.457789755648,
+            "gross_pnl_usd": 3075.3923778697076,
+            "total_fees_usd": 271.93458811405986,
+            "win_rate": 0.525,
+            "profit_factor": 3.2012604234976862,
+            "expectancy_usd": 70.08644474389119,
+            "share_of_total_net": 0.26558529407242837,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-05": {
+            "trades": 41,
+            "net_pnl_usd": -492.5916376027318,
+            "gross_pnl_usd": -178.0935268165976,
+            "total_fees_usd": 314.498110786134,
+            "win_rate": 0.2926829268292683,
+            "profit_factor": 0.8026340854207165,
+            "expectancy_usd": -12.014430185432483,
+            "share_of_total_net": -0.04666561965312966,
+            "net_positive": false,
+            "qualifies": true
+          },
+          "2026-06": {
+            "trades": 37,
+            "net_pnl_usd": 2222.0280202848794,
+            "gross_pnl_usd": 2424.4360111909177,
+            "total_fees_usd": 202.4079909060381,
+            "win_rate": 0.5675675675675675,
+            "profit_factor": 2.599599918103136,
+            "expectancy_usd": 60.054811359050795,
+            "share_of_total_net": 0.2105036028582305,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-07": {
+            "trades": 42,
+            "net_pnl_usd": -32.004102048895064,
+            "gross_pnl_usd": 268.8516879412067,
+            "total_fees_usd": 300.8557899901019,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 0.9875821126701554,
+            "expectancy_usd": -0.7620024297355967,
+            "share_of_total_net": -0.003031905415248166,
+            "net_positive": false,
+            "qualifies": true
+          },
+          "2026-08": {
+            "trades": 37,
+            "net_pnl_usd": 426.65040755873235,
+            "gross_pnl_usd": 817.0574735055692,
+            "total_fees_usd": 390.4070659468369,
+            "win_rate": 0.40540540540540543,
+            "profit_factor": 1.1837858497234455,
+            "expectancy_usd": 11.531092096181956,
+            "share_of_total_net": 0.040418683802435185,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-09": {
+            "trades": 46,
+            "net_pnl_usd": 732.187312913755,
+            "gross_pnl_usd": 1080.9991769792518,
+            "total_fees_usd": 348.8118640654967,
+            "win_rate": 0.391304347826087,
+            "profit_factor": 1.3054669188955117,
+            "expectancy_usd": 15.91711549812511,
+            "share_of_total_net": 0.06936369205446462,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-10": {
+            "trades": 38,
+            "net_pnl_usd": 1131.0604265281675,
+            "gross_pnl_usd": 1474.5592567818142,
+            "total_fees_usd": 343.4988302536473,
+            "win_rate": 0.5,
+            "profit_factor": 1.63008435290811,
+            "expectancy_usd": 29.76474806653072,
+            "share_of_total_net": 0.10715089668582176,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-11": {
+            "trades": 40,
+            "net_pnl_usd": 944.6703708258343,
+            "gross_pnl_usd": 1199.1198913752926,
+            "total_fees_usd": 254.44952054945844,
+            "win_rate": 0.4,
+            "profit_factor": 1.4492790441386774,
+            "expectancy_usd": 23.616759270645858,
+            "share_of_total_net": 0.08949325335094738,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-12": {
+            "trades": 16,
+            "net_pnl_usd": 1488.440453443343,
+            "gross_pnl_usd": 1566.1114144858489,
+            "total_fees_usd": 77.67096104250561,
+            "win_rate": 0.5,
+            "profit_factor": 2.879740554086609,
+            "expectancy_usd": 93.02752834020893,
+            "share_of_total_net": 0.14100725788759041,
+            "net_positive": true,
+            "qualifies": true
+          }
+        },
+        "best_month": "2026-04",
+        "worst_month": "2026-05",
+        "partition_net_check_usd": 1.8189894035458565e-12,
+        "gate": {
+          "min_trades_per_month": 10,
+          "qualifying_months": 10,
+          "positive_qualifying_months": 8,
+          "frac_positive_qualifying": 0.8,
+          "min_frac_positive_qualifying": 0.7,
+          "max_month_share_of_total_net": 0.26558529407242837,
+          "max_month": "2026-04",
+          "max_allowed_month_share": 0.5,
+          "total_net_pnl_usd": 10555.771920831996,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6543.140263195792,
+          "gross_pnl_usd": 8595.763535648042,
+          "total_fees_usd": 2052.623272452251,
+          "sharpe": 2.0752586401623314,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 27.962137876905093,
+          "profit_factor": 1.5806115912165004,
+          "end_equity": 36543.14026319579
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7528772681936997,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 9937.101719956747,
+        "gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "sharpe": 2.5771068529993,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 28.07090881343714,
+        "profit_factor": 1.5592065615720576,
+        "end_equity": 69937.10171995676
+      },
+      "analysis": {
+        "trades": 354,
+        "months_total": 10,
+        "total_net_pnl_usd": 9937.101719956747,
+        "total_gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "by_month": {
+          "2026-03": {
+            "trades": 17,
+            "net_pnl_usd": 1312.9833015589534,
+            "gross_pnl_usd": 1415.5238682663337,
+            "total_fees_usd": 102.54056670738032,
+            "win_rate": 0.6470588235294118,
+            "profit_factor": 4.371202232490208,
+            "expectancy_usd": 77.23431185640902,
+            "share_of_total_net": 0.13212940136479437,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-04": {
+            "trades": 40,
+            "net_pnl_usd": 2741.1178415519216,
+            "gross_pnl_usd": 3073.213719672069,
+            "total_fees_usd": 332.0958781201472,
+            "win_rate": 0.525,
+            "profit_factor": 3.109756412933784,
+            "expectancy_usd": 68.52794603879804,
+            "share_of_total_net": 0.2758468131655447,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-05": {
+            "trades": 41,
+            "net_pnl_usd": -560.967516147907,
+            "gross_pnl_usd": -177.3353061360736,
+            "total_fees_usd": 383.6322100118333,
+            "win_rate": 0.2926829268292683,
+            "profit_factor": 0.7791117763275996,
+            "expectancy_usd": -13.682134540192854,
+            "share_of_total_net": -0.0564518238775107,
+            "net_positive": false,
+            "qualifies": true
+          },
+          "2026-06": {
+            "trades": 37,
+            "net_pnl_usd": 2171.736044224901,
+            "gross_pnl_usd": 2418.3336616374763,
+            "total_fees_usd": 246.59761741257498,
+            "win_rate": 0.5675675675675675,
+            "profit_factor": 2.5441242793478795,
+            "expectancy_usd": 58.69556876283516,
+            "share_of_total_net": 0.21854823523275294,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-07": {
+            "trades": 42,
+            "net_pnl_usd": -96.53851507519619,
+            "gross_pnl_usd": 269.6679116797215,
+            "total_fees_usd": 366.20642675491797,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 0.9631254068691143,
+            "expectancy_usd": -2.298536073218957,
+            "share_of_total_net": -0.009714956915588099,
+            "net_positive": false,
+            "qualifies": true
+          },
+          "2026-08": {
+            "trades": 37,
+            "net_pnl_usd": 341.37871657493497,
+            "gross_pnl_usd": 816.0326599604521,
+            "total_fees_usd": 474.65394338551744,
+            "win_rate": 0.40540540540540543,
+            "profit_factor": 1.1448938668228459,
+            "expectancy_usd": 9.226451799322566,
+            "share_of_total_net": 0.03435395210751862,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-09": {
+            "trades": 46,
+            "net_pnl_usd": 652.9089981427685,
+            "gross_pnl_usd": 1076.4287304366503,
+            "total_fees_usd": 423.5197322938817,
+            "win_rate": 0.391304347826087,
+            "profit_factor": 1.2687122764866186,
+            "expectancy_usd": 14.19367387266888,
+            "share_of_total_net": 0.06570416772845618,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-10": {
+            "trades": 38,
+            "net_pnl_usd": 1044.9095597465453,
+            "gross_pnl_usd": 1461.2419418149614,
+            "total_fees_usd": 416.3323820684161,
+            "win_rate": 0.5,
+            "profit_factor": 1.5738515513195737,
+            "expectancy_usd": 27.497619993330137,
+            "share_of_total_net": 0.10515234614616518,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-11": {
+            "trades": 40,
+            "net_pnl_usd": 878.2060102940654,
+            "gross_pnl_usd": 1186.3645143783112,
+            "total_fees_usd": 308.1585040842458,
+            "win_rate": 0.4,
+            "profit_factor": 1.4151450704551638,
+            "expectancy_usd": 21.955150257351637,
+            "share_of_total_net": 0.08837647384954896,
+            "net_positive": true,
+            "qualifies": true
+          },
+          "2026-12": {
+            "trades": 16,
+            "net_pnl_usd": 1451.3672790857604,
+            "gross_pnl_usd": 1545.3377355825291,
+            "total_fees_usd": 93.97045649676863,
+            "win_rate": 0.5,
+            "profit_factor": 2.8254361103070553,
+            "expectancy_usd": 90.71045494286003,
+            "share_of_total_net": 0.1460553911983179,
+            "net_positive": true,
+            "qualifies": true
+          }
+        },
+        "best_month": "2026-04",
+        "worst_month": "2026-05",
+        "partition_net_check_usd": 0.0,
+        "gate": {
+          "min_trades_per_month": 10,
+          "qualifying_months": 10,
+          "positive_qualifying_months": 8,
+          "frac_positive_qualifying": 0.8,
+          "min_frac_positive_qualifying": 0.7,
+          "max_month_share_of_total_net": 0.2758468131655447,
+          "max_month": "2026-04",
+          "max_allowed_month_share": 0.5,
+          "total_net_pnl_usd": 9937.101719956747,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "min_trades_per_month": 10,
+    "qualifying_months": 10,
+    "positive_qualifying_months": 8,
+    "frac_positive_qualifying": 0.8,
+    "min_frac_positive_qualifying": 0.7,
+    "max_month_share_of_total_net": 0.26558529407242837,
+    "max_month": "2026-04",
+    "max_allowed_month_share": 0.5,
+    "total_net_pnl_usd": 10555.771920831996,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
