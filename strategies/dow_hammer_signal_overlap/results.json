@@ -1,0 +1,290 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797429600000
+  },
+  "bars": {
+    "BTC": 6640,
+    "ETH": 6640,
+    "HYPE": 6638
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6954.535804785119,
+          "gross_pnl_usd": 8644.07914527246,
+          "total_fees_usd": 1689.5433404873424,
+          "sharpe": 2.194137783040866,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 29.720238481987685,
+          "profit_factor": 1.625175727268116,
+          "end_equity": 36954.53580478512
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8563079087784355,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 10555.771920831996,
+        "gross_pnl_usd": 13144.215816416185,
+        "total_fees_usd": 2588.443895584189,
+        "sharpe": 2.7277319546395122,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 29.818564748112983,
+        "profit_factor": 1.6022590611689131,
+        "end_equity": 70555.77192083199
+      },
+      "analysis": {
+        "signals": {
+          "dow_entry_signal_bars": 237,
+          "hammer_entry_signal_bars": 135,
+          "total_entry_signal_bars": 372,
+          "overlap_bars": 1,
+          "overlap_pct_of_all_entry_signals": 0.26881720430107525,
+          "same_side_overlap": 1,
+          "opposite_side_overlap": 0,
+          "jaccard": 0.0026954177897574125
+        },
+        "signals_by_coin": {
+          "BTC": {
+            "dow_entry_signal_bars": 79,
+            "hammer_entry_signal_bars": 41,
+            "total_entry_signal_bars": 120,
+            "overlap_bars": 0,
+            "overlap_pct_of_all_entry_signals": 0.0,
+            "same_side_overlap": 0,
+            "opposite_side_overlap": 0,
+            "jaccard": 0.0
+          },
+          "ETH": {
+            "dow_entry_signal_bars": 79,
+            "hammer_entry_signal_bars": 47,
+            "total_entry_signal_bars": 126,
+            "overlap_bars": 1,
+            "overlap_pct_of_all_entry_signals": 0.7936507936507936,
+            "same_side_overlap": 1,
+            "opposite_side_overlap": 0,
+            "jaccard": 0.008
+          },
+          "HYPE": {
+            "dow_entry_signal_bars": 79,
+            "hammer_entry_signal_bars": 47,
+            "total_entry_signal_bars": 126,
+            "overlap_bars": 0,
+            "overlap_pct_of_all_entry_signals": 0.0,
+            "same_side_overlap": 0,
+            "opposite_side_overlap": 0,
+            "jaccard": 0.0
+          }
+        },
+        "trades_total": 354,
+        "literal_entry_t": {
+          "overlapped": {
+            "trades": 4,
+            "net_pnl_usd": -269.23452220389845,
+            "expectancy_usd": -67.30863055097461,
+            "win_rate": 0.25,
+            "profit_factor": 0.060018449421644735
+          },
+          "non_overlapped": {
+            "trades": 350,
+            "net_pnl_usd": 10825.006443035896,
+            "expectancy_usd": 30.92858983724542,
+            "win_rate": 0.4342857142857143,
+            "profit_factor": 1.6278810454672283
+          },
+          "same_side_overlapped_trades": 0
+        },
+        "signal_bar_aligned_entry_t_minus_1h": {
+          "overlapped": {
+            "trades": 2,
+            "net_pnl_usd": 149.79095678110139,
+            "expectancy_usd": 74.89547839055069,
+            "win_rate": 1.0,
+            "profit_factor": Infinity
+          },
+          "non_overlapped": {
+            "trades": 352,
+            "net_pnl_usd": 10405.980964050894,
+            "expectancy_usd": 29.56244592059913,
+            "win_rate": 0.4289772727272727,
+            "profit_factor": 1.5937127453069209
+          },
+          "same_side_overlapped_trades": 2
+        },
+        "gate": {
+          "overlap_pct_of_all_entry_signals": 0.26881720430107525,
+          "max_overlap_pct": 10.0,
+          "overlap_passes": true,
+          "overlapped_trades": 4,
+          "overlapped_expectancy_usd": -67.30863055097461,
+          "min_overlapped_expectancy_usd": 0.0,
+          "expectancy_vacuous_pass": false,
+          "expectancy_passes": false,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 234,
+          "win_rate": 0.44017094017094016,
+          "net_pnl_usd": 6543.140263195792,
+          "gross_pnl_usd": 8595.763535648042,
+          "total_fees_usd": 2052.623272452251,
+          "sharpe": 2.0752586401623314,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 27.962137876905093,
+          "profit_factor": 1.5806115912165004,
+          "end_equity": 36543.14026319579
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7528772681936997,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 354,
+        "win_rate": 0.4322033898305085,
+        "net_pnl_usd": 9937.101719956747,
+        "gross_pnl_usd": 13084.809437292432,
+        "total_fees_usd": 3147.707717335683,
+        "sharpe": 2.5771068529993,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 28.07090881343714,
+        "profit_factor": 1.5592065615720576,
+        "end_equity": 69937.10171995676
+      },
+      "analysis": {
+        "signals": {
+          "dow_entry_signal_bars": 237,
+          "hammer_entry_signal_bars": 135,
+          "total_entry_signal_bars": 372,
+          "overlap_bars": 1,
+          "overlap_pct_of_all_entry_signals": 0.26881720430107525,
+          "same_side_overlap": 1,
+          "opposite_side_overlap": 0,
+          "jaccard": 0.0026954177897574125
+        },
+        "signals_by_coin": {
+          "BTC": {
+            "dow_entry_signal_bars": 79,
+            "hammer_entry_signal_bars": 41,
+            "total_entry_signal_bars": 120,
+            "overlap_bars": 0,
+            "overlap_pct_of_all_entry_signals": 0.0,
+            "same_side_overlap": 0,
+            "opposite_side_overlap": 0,
+            "jaccard": 0.0
+          },
+          "ETH": {
+            "dow_entry_signal_bars": 79,
+            "hammer_entry_signal_bars": 47,
+            "total_entry_signal_bars": 126,
+            "overlap_bars": 1,
+            "overlap_pct_of_all_entry_signals": 0.7936507936507936,
+            "same_side_overlap": 1,
+            "opposite_side_overlap": 0,
+            "jaccard": 0.008
+          },
+          "HYPE": {
+            "dow_entry_signal_bars": 79,
+            "hammer_entry_signal_bars": 47,
+            "total_entry_signal_bars": 126,
+            "overlap_bars": 0,
+            "overlap_pct_of_all_entry_signals": 0.0,
+            "same_side_overlap": 0,
+            "opposite_side_overlap": 0,
+            "jaccard": 0.0
+          }
+        },
+        "trades_total": 354,
+        "literal_entry_t": {
+          "overlapped": {
+            "trades": 4,
+            "net_pnl_usd": -274.426540587596,
+            "expectancy_usd": -68.606635146899,
+            "win_rate": 0.25,
+            "profit_factor": 0.056045561595288125
+          },
+          "non_overlapped": {
+            "trades": 350,
+            "net_pnl_usd": 10211.528260544344,
+            "expectancy_usd": 29.1757950301267,
+            "win_rate": 0.4342857142857143,
+            "profit_factor": 1.5842075391763126
+          },
+          "same_side_overlapped_trades": 0
+        },
+        "signal_bar_aligned_entry_t_minus_1h": {
+          "overlapped": {
+            "trades": 2,
+            "net_pnl_usd": 142.4510925786061,
+            "expectancy_usd": 71.22554628930305,
+            "win_rate": 1.0,
+            "profit_factor": Infinity
+          },
+          "non_overlapped": {
+            "trades": 352,
+            "net_pnl_usd": 9794.650627378142,
+            "expectancy_usd": 27.825712009596995,
+            "win_rate": 0.4289772727272727,
+            "profit_factor": 1.5511901813519493
+          },
+          "same_side_overlapped_trades": 2
+        },
+        "gate": {
+          "overlap_pct_of_all_entry_signals": 0.26881720430107525,
+          "max_overlap_pct": 10.0,
+          "overlap_passes": true,
+          "overlapped_trades": 4,
+          "overlapped_expectancy_usd": -68.606635146899,
+          "min_overlapped_expectancy_usd": 0.0,
+          "expectancy_vacuous_pass": false,
+          "expectancy_passes": false,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "overlap_pct_of_all_entry_signals": 0.26881720430107525,
+    "max_overlap_pct": 10.0,
+    "overlap_passes": true,
+    "overlapped_trades": 4,
+    "overlapped_expectancy_usd": -67.30863055097461,
+    "min_overlapped_expectancy_usd": 0.0,
+    "expectancy_vacuous_pass": false,
+    "expectancy_passes": false,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
