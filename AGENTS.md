@@ -724,6 +724,20 @@ winners: carry_coin_concentration PASS excl-HYPE 3.96% APR, winner_funding_cost_
 losers: winner_take_profit_overlay FAIL best -6077 vs base, winner_atr_stop_sweep FAIL, winner_equity_curve_gate FAIL, dow_hammer_allocation FAIL, winner_position_overlap FAIL max conc 5, winner_trade_size_sensitivity FAIL +6.37% superlinear
 verdict: Exit-shape audit: counted print identical to batch 65 (+10555.77/354/PF1.60), not new alpha; TP overlay destroys book, stop/equity/allocation overlays fail, funding drag negligible and carry not HYPE-load-bearing; forward OOS day8 silent cum -29.05 n=6; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=67 -->
+batch: 67
+date: 2026-12-16
+commits: 46
+strategies: 7
+trades: 354
+net_usd: 10555.77
+gross_usd: 13144.22
+fees_usd: 2588.44
+pf: 1.6
+winners: winner_monthly_stability PASS 8/10 months, winner_rolling_expectancy PASS 90% windows, winner_return_moments PASS skew 1.96, carry_funding_autocorrelation PASS lag24 0.40/0.39, forward_paper_v9 harness PASS silent
+losers: dow_hammer_signal_overlap FAIL exp -67.31 n=4, carry_leverage_buffer FAIL 0/3 at 2x
+verdict: Stability batch: counted print identical to batches 65/66 (+10555.77/354/PF1.60), not new alpha; monthly/rolling/moments gates pass but expectancy halved first-to-final window and top decile is 143% of net; carry funding persists at 24h yet 2x leverage liquidates on HYPE worst week; forward OOS day9 silent cum -29.05 n=6; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
