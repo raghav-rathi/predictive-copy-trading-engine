@@ -1,0 +1,259 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797516000000
+  },
+  "bars": {
+    "BTC": 6664,
+    "ETH": 6664,
+    "HYPE": 6662
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.079770156877296,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8529613922688513,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 10173.37793745869,
+        "gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "sharpe": 2.6287122448792735,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.496856967671402,
+        "profit_factor": 1.5680482156397355,
+        "end_equity": 70173.37793745869
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 10173.377937458688,
+        "total_gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "winning_trades": 153,
+        "gross_wins_usd": 28082.734321936434,
+        "top_k": {
+          "top_1": {
+            "trades": 1,
+            "net_usd": 1182.798606548182,
+            "share_of_net": 0.11626409770869531
+          },
+          "top_5": {
+            "trades": 5,
+            "net_usd": 3831.077656850109,
+            "share_of_net": 0.37657872148285815
+          },
+          "top_10": {
+            "trades": 10,
+            "net_usd": 6404.705102405005,
+            "share_of_net": 0.6295554084177573
+          },
+          "top_20": {
+            "trades": 20,
+            "net_usd": 10518.205535723431,
+            "share_of_net": 1.033895093683198
+          },
+          "top_35": {
+            "trades": 35,
+            "net_usd": 14879.35387124765,
+            "share_of_net": 1.462577519749995
+          },
+          "top_50": {
+            "trades": 50,
+            "net_usd": 18401.063209321386,
+            "share_of_net": 1.8087466446683464
+          }
+        },
+        "top_frac": {
+          "top_1pct": {
+            "trades": 4,
+            "share_of_net": 0.32220960419526706
+          },
+          "top_5pct": {
+            "trades": 18,
+            "share_of_net": 0.9663263480589619
+          },
+          "top_10pct": {
+            "trades": 36,
+            "share_of_net": 1.487458293184827
+          },
+          "top_25pct": {
+            "trades": 89,
+            "share_of_net": 2.4040826518765575
+          }
+        },
+        "trades_to_half_net": 8,
+        "trades_to_full_net": 19,
+        "gini_wins": 0.4584243635309275,
+        "hhi_wins": 0.01213965661823734,
+        "effective_wins": 82.37465287920134,
+        "net_ex_top": {
+          "ex_top_5": 6342.300280608579,
+          "ex_top_10": 3768.6728350536832,
+          "ex_top_20": -344.82759826474285
+        },
+        "gate": {
+          "top10_share_of_net": 0.6295554084177573,
+          "max_top10_share": 0.5,
+          "trades_to_half_net": 8,
+          "min_trades_to_half": 20,
+          "total_net_pnl_usd": 10173.377937458688,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.960777834193634,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7497173487579503,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 9556.146978471299,
+        "gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "sharpe": 2.478282867194512,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.76791870720252,
+        "profit_factor": 1.5264817228263639,
+        "end_equity": 69556.14697847131
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 9556.146978471297,
+        "total_gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "winning_trades": 153,
+        "gross_wins_usd": 27707.10372426314,
+        "top_k": {
+          "top_1": {
+            "trades": 1,
+            "net_usd": 1175.7237028498494,
+            "share_of_net": 0.1230332377158488
+          },
+          "top_5": {
+            "trades": 5,
+            "net_usd": 3807.0377320907314,
+            "share_of_net": 0.3983862680918859
+          },
+          "top_10": {
+            "trades": 10,
+            "net_usd": 6357.809536533008,
+            "share_of_net": 0.6653109826435581
+          },
+          "top_20": {
+            "trades": 20,
+            "net_usd": 10437.1054386592,
+            "share_of_net": 1.0921876214516775
+          },
+          "top_35": {
+            "trades": 35,
+            "net_usd": 14749.79701798685,
+            "share_of_net": 1.543487877615962
+          },
+          "top_50": {
+            "trades": 50,
+            "net_usd": 18232.90509979285,
+            "share_of_net": 1.9079766291654066
+          }
+        },
+        "top_frac": {
+          "top_1pct": {
+            "trades": 4,
+            "share_of_net": 0.340692377718068
+          },
+          "top_5pct": {
+            "trades": 18,
+            "share_of_net": 1.0206064105265469
+          },
+          "top_10pct": {
+            "trades": 36,
+            "share_of_net": 1.5697403091400113
+          },
+          "top_25pct": {
+            "trades": 89,
+            "share_of_net": 2.53211601591693
+          }
+        },
+        "trades_to_half_net": 7,
+        "trades_to_full_net": 18,
+        "gini_wins": 0.4623515568847334,
+        "hhi_wins": 0.012236522626883352,
+        "effective_wins": 81.72256371291493,
+        "net_ex_top": {
+          "ex_top_5": 5749.109246380565,
+          "ex_top_10": 3198.337441938289,
+          "ex_top_20": -880.9584601879033
+        },
+        "gate": {
+          "top10_share_of_net": 0.6653109826435581,
+          "max_top10_share": 0.5,
+          "trades_to_half_net": 7,
+          "min_trades_to_half": 20,
+          "total_net_pnl_usd": 9556.146978471297,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "top10_share_of_net": 0.6295554084177573,
+    "max_top10_share": 0.5,
+    "trades_to_half_net": 8,
+    "min_trades_to_half": 20,
+    "total_net_pnl_usd": 10173.377937458688,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
