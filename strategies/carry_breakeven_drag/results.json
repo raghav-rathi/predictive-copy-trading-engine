@@ -1,0 +1,217 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms_exclusive": 1797516000000,
+    "start": "2026-03-14T22:00:00Z",
+    "end_exclusive": "2026-12-17T14:00:00Z",
+    "hours": 6664.0
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours_in_window": 6664,
+      "window_hours": 6664.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 466.4856580000001,
+      "gross_apr_pct": 6.132074375870351,
+      "round_trip_apr_pct": 0.14459783913565427,
+      "breakeven_drag_zero_pct": 5.987476536734697,
+      "breakeven_drag_at_target_pct": 1.4874765367346967,
+      "target_apr_pct": 4.5,
+      "negative_share": 0.18142256902761106,
+      "sweep": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_apr_pct": 5.987476536734697
+        },
+        "drag_1pct": {
+          "spot_drag_apr_pct": 1.0,
+          "net_apr_pct": 4.987476536734697
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_apr_pct": 3.9874765367346967
+        },
+        "drag_3pct": {
+          "spot_drag_apr_pct": 3.0,
+          "net_apr_pct": 2.9874765367346967
+        },
+        "drag_4pct": {
+          "spot_drag_apr_pct": 4.0,
+          "net_apr_pct": 1.9874765367346967
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_apr_pct": 0.9874765367346967
+        },
+        "drag_6pct": {
+          "spot_drag_apr_pct": 6.0,
+          "net_apr_pct": -0.012523463265303292
+        },
+        "drag_8pct": {
+          "spot_drag_apr_pct": 8.0,
+          "net_apr_pct": -2.0125234632653033
+        }
+      }
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours_in_window": 6664,
+      "window_hours": 6664.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 465.50726300000014,
+      "gross_apr_pct": 6.119213121068429,
+      "round_trip_apr_pct": 0.14459783913565427,
+      "breakeven_drag_zero_pct": 5.974615281932775,
+      "breakeven_drag_at_target_pct": 1.474615281932775,
+      "target_apr_pct": 4.5,
+      "negative_share": 0.1757202881152461,
+      "sweep": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_apr_pct": 5.974615281932775
+        },
+        "drag_1pct": {
+          "spot_drag_apr_pct": 1.0,
+          "net_apr_pct": 4.974615281932775
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_apr_pct": 3.974615281932775
+        },
+        "drag_3pct": {
+          "spot_drag_apr_pct": 3.0,
+          "net_apr_pct": 2.974615281932775
+        },
+        "drag_4pct": {
+          "spot_drag_apr_pct": 4.0,
+          "net_apr_pct": 1.974615281932775
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_apr_pct": 0.9746152819327749
+        },
+        "drag_6pct": {
+          "spot_drag_apr_pct": 6.0,
+          "net_apr_pct": -0.025384718067225087
+        },
+        "drag_8pct": {
+          "spot_drag_apr_pct": 8.0,
+          "net_apr_pct": -2.025384718067225
+        }
+      }
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours_in_window": 6664,
+      "window_hours": 6664.0,
+      "coverage_share": 1.0,
+      "gross_funding_usd": 737.825312,
+      "gross_apr_pct": 9.698904161344538,
+      "round_trip_apr_pct": 0.14459783913565427,
+      "breakeven_drag_zero_pct": 9.554306322208884,
+      "breakeven_drag_at_target_pct": 5.054306322208884,
+      "target_apr_pct": 4.5,
+      "negative_share": 0.09888955582232893,
+      "sweep": {
+        "drag_0pct": {
+          "spot_drag_apr_pct": 0.0,
+          "net_apr_pct": 9.554306322208884
+        },
+        "drag_1pct": {
+          "spot_drag_apr_pct": 1.0,
+          "net_apr_pct": 8.554306322208884
+        },
+        "drag_2pct": {
+          "spot_drag_apr_pct": 2.0,
+          "net_apr_pct": 7.554306322208884
+        },
+        "drag_3pct": {
+          "spot_drag_apr_pct": 3.0,
+          "net_apr_pct": 6.554306322208884
+        },
+        "drag_4pct": {
+          "spot_drag_apr_pct": 4.0,
+          "net_apr_pct": 5.554306322208884
+        },
+        "drag_5pct": {
+          "spot_drag_apr_pct": 5.0,
+          "net_apr_pct": 4.554306322208884
+        },
+        "drag_6pct": {
+          "spot_drag_apr_pct": 6.0,
+          "net_apr_pct": 3.554306322208884
+        },
+        "drag_8pct": {
+          "spot_drag_apr_pct": 8.0,
+          "net_apr_pct": 1.554306322208884
+        }
+      }
+    }
+  },
+  "basket": {
+    "label": "BASKET_BTC+ETH+HYPE",
+    "hours_in_window": 6664,
+    "window_hours": 6664.0,
+    "coverage_share": 1.0,
+    "gross_funding_usd": 556.6060776666668,
+    "gross_apr_pct": 7.316730552761107,
+    "round_trip_apr_pct": 0.14459783913565427,
+    "breakeven_drag_zero_pct": 7.1721327136254525,
+    "breakeven_drag_at_target_pct": 2.6721327136254525,
+    "target_apr_pct": 4.5,
+    "negative_share": 0.09303721488595439,
+    "sweep": {
+      "drag_0pct": {
+        "spot_drag_apr_pct": 0.0,
+        "net_apr_pct": 7.1721327136254525
+      },
+      "drag_1pct": {
+        "spot_drag_apr_pct": 1.0,
+        "net_apr_pct": 6.1721327136254525
+      },
+      "drag_2pct": {
+        "spot_drag_apr_pct": 2.0,
+        "net_apr_pct": 5.1721327136254525
+      },
+      "drag_3pct": {
+        "spot_drag_apr_pct": 3.0,
+        "net_apr_pct": 4.1721327136254525
+      },
+      "drag_4pct": {
+        "spot_drag_apr_pct": 4.0,
+        "net_apr_pct": 3.1721327136254525
+      },
+      "drag_5pct": {
+        "spot_drag_apr_pct": 5.0,
+        "net_apr_pct": 2.1721327136254525
+      },
+      "drag_6pct": {
+        "spot_drag_apr_pct": 6.0,
+        "net_apr_pct": 1.1721327136254525
+      },
+      "drag_8pct": {
+        "spot_drag_apr_pct": 8.0,
+        "net_apr_pct": -0.8278672863745475
+      }
+    }
+  },
+  "gate": {
+    "basket_drag_at_target_pct": 2.6721327136254525,
+    "min_basket_drag_at_target_pct": 2.0,
+    "target_apr_pct": 4.5,
+    "per_coin_breakeven_zero_pct": {
+      "BTC": 5.987476536734697,
+      "ETH": 5.974615281932775,
+      "HYPE": 9.554306322208884
+    },
+    "all_coins_positive_breakeven": true,
+    "passes": true
+  },
+  "verdict": "PASS",
+  "caveats": [
+    "Upper bound: realised spot-leg basis PnL unmodelled.",
+    "APR on $10k notional; total capital is spot + perp margin (~half the APR at 1x; batch 67 caps HYPE ~1x).",
+    "One window, one funding regime; not forward evidence."
+  ]
+}
