@@ -1,0 +1,252 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797516000000
+  },
+  "bars": {
+    "BTC": 6664,
+    "ETH": 6664,
+    "HYPE": 6662
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.079770156877296,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8529613922688513,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 10173.37793745869,
+        "gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "sharpe": 2.6287122448792735,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.496856967671402,
+        "profit_factor": 1.5680482156397355,
+        "end_equity": 70173.37793745869
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 10173.37793745869,
+        "total_gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "trades_with_next_bar": 357,
+        "trades_excluded_no_next_bar": 0,
+        "overall": {
+          "n": 357,
+          "mean_bp": 0.010323355056547884,
+          "median_bp": 0.0,
+          "p90_bp": 0.5235723629135608,
+          "p99_bp": 2.369150161399869,
+          "share_gt_3bp": 0.0056022408963585435,
+          "share_gt_9bp": 0.0
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "n": 237,
+            "mean_bp": 0.005161810562301185,
+            "median_bp": 0.0,
+            "p90_bp": 0.5235723629135604,
+            "p99_bp": 2.450020111300776,
+            "share_gt_3bp": 0.008438818565400843,
+            "share_gt_9bp": 0.0
+          },
+          "hammer": {
+            "n": 120,
+            "mean_bp": 0.0205174054326851,
+            "median_bp": 0.0,
+            "p90_bp": 0.5137621745481276,
+            "p99_bp": 2.114298334286269,
+            "share_gt_3bp": 0.0,
+            "share_gt_9bp": 0.0
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "n": 116,
+            "mean_bp": -0.0034824642691107578,
+            "median_bp": 0.0,
+            "p90_bp": 0.15711292279896316,
+            "p99_bp": 0.37070210086631517,
+            "share_gt_3bp": 0.0,
+            "share_gt_9bp": 0.0
+          },
+          "ETH": {
+            "n": 120,
+            "mean_bp": 0.12092158416310284,
+            "median_bp": 0.0,
+            "p90_bp": 0.6230796381548891,
+            "p99_bp": 3.0210974277279297,
+            "share_gt_3bp": 0.016666666666666666,
+            "share_gt_9bp": 0.0
+          },
+          "HYPE": {
+            "n": 121,
+            "mean_bp": -0.08612550817494131,
+            "median_bp": 0.0,
+            "p90_bp": 1.0236724248258167,
+            "p99_bp": 2.390204461249823,
+            "share_gt_3bp": 0.0,
+            "share_gt_9bp": 0.0
+          }
+        },
+        "gate": {
+          "mean_adverse_bp": 0.010323355056547884,
+          "max_mean_adverse_bp": 3.0,
+          "p90_adverse_bp": 0.5235723629135608,
+          "max_p90_adverse_bp": 15.0,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.960777834193634,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7497173487579503,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 9556.146978471299,
+        "gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "sharpe": 2.478282867194512,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.76791870720252,
+        "profit_factor": 1.5264817228263639,
+        "end_equity": 69556.14697847131
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 9556.146978471299,
+        "total_gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "trades_with_next_bar": 357,
+        "trades_excluded_no_next_bar": 0,
+        "overall": {
+          "n": 357,
+          "mean_bp": 0.010323355056547884,
+          "median_bp": 0.0,
+          "p90_bp": 0.5235723629135608,
+          "p99_bp": 2.369150161399869,
+          "share_gt_3bp": 0.0056022408963585435,
+          "share_gt_9bp": 0.0
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "n": 237,
+            "mean_bp": 0.005161810562301185,
+            "median_bp": 0.0,
+            "p90_bp": 0.5235723629135604,
+            "p99_bp": 2.450020111300776,
+            "share_gt_3bp": 0.008438818565400843,
+            "share_gt_9bp": 0.0
+          },
+          "hammer": {
+            "n": 120,
+            "mean_bp": 0.0205174054326851,
+            "median_bp": 0.0,
+            "p90_bp": 0.5137621745481276,
+            "p99_bp": 2.114298334286269,
+            "share_gt_3bp": 0.0,
+            "share_gt_9bp": 0.0
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "n": 116,
+            "mean_bp": -0.0034824642691107578,
+            "median_bp": 0.0,
+            "p90_bp": 0.15711292279896316,
+            "p99_bp": 0.37070210086631517,
+            "share_gt_3bp": 0.0,
+            "share_gt_9bp": 0.0
+          },
+          "ETH": {
+            "n": 120,
+            "mean_bp": 0.12092158416310284,
+            "median_bp": 0.0,
+            "p90_bp": 0.6230796381548891,
+            "p99_bp": 3.0210974277279297,
+            "share_gt_3bp": 0.016666666666666666,
+            "share_gt_9bp": 0.0
+          },
+          "HYPE": {
+            "n": 121,
+            "mean_bp": -0.08612550817494131,
+            "median_bp": 0.0,
+            "p90_bp": 1.0236724248258167,
+            "p99_bp": 2.390204461249823,
+            "share_gt_3bp": 0.0,
+            "share_gt_9bp": 0.0
+          }
+        },
+        "gate": {
+          "mean_adverse_bp": 0.010323355056547884,
+          "max_mean_adverse_bp": 3.0,
+          "p90_adverse_bp": 0.5235723629135608,
+          "max_p90_adverse_bp": 15.0,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "mean_adverse_bp": 0.010323355056547884,
+    "max_mean_adverse_bp": 3.0,
+    "p90_adverse_bp": 0.5235723629135608,
+    "max_p90_adverse_bp": 15.0,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
