@@ -738,6 +738,20 @@ winners: winner_monthly_stability PASS 8/10 months, winner_rolling_expectancy PA
 losers: dow_hammer_signal_overlap FAIL exp -67.31 n=4, carry_leverage_buffer FAIL 0/3 at 2x
 verdict: Stability batch: counted print identical to batches 65/66 (+10555.77/354/PF1.60), not new alpha; monthly/rolling/moments gates pass but expectancy halved first-to-final window and top decile is 143% of net; carry funding persists at 24h yet 2x leverage liquidates on HYPE worst week; forward OOS day9 silent cum -29.05 n=6; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=68 -->
+batch: 68
+date: 2026-12-17
+commits: 33
+strategies: 5
+trades: 357
+net_usd: 10173.38
+gross_usd: 12774.67
+fees_usd: 2601.29
+pf: 1.57
+winners: dow_hammer_daily_correlation PASS rho+0.114, carry_breakeven_drag PASS dragAt4.5 2.67pct, winner_entry_slippage_proxy PASS near-tautological
+losers: winner_pnl_concentration FAIL top10 63pct, forward_paper_v10 OOS cum -363.11 n=9
+verdict: Concentration batch: counted print +10173.38/357/PF1.57 is dow+hammer re-run extended 1 day (3 new dow closes -382.39), not new alpha; top-10 trades 63% of net and 8 trades to half (FAIL), daily diversification is calendar non-overlap (rho +0.11, both-active +0.32), slippage proxy vacuous, carry gate HYPE-carried; forward OOS day10 cum -363.11 n=9 PF0.45; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)

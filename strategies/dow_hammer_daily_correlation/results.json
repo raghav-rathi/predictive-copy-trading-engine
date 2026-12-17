@@ -1,0 +1,164 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797516000000
+  },
+  "bars": {
+    "BTC": 6664,
+    "ETH": 6664,
+    "HYPE": 6662
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.079770156877296,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8529613922688513,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33601.23611604688
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 10173.37793745869,
+        "gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "sharpe": 2.6287122448792735,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.496856967671402,
+        "profit_factor": 1.5680482156397355,
+        "end_equity": 70173.37793745869
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 10173.37793745869,
+        "total_gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "calendar_days": 158,
+        "dow_active_days": 99,
+        "hammer_active_days": 95,
+        "both_active_days": 36,
+        "neither_active_days": 0,
+        "dow_net_usd": 6572.141821411813,
+        "hammer_net_usd": 3601.236116046879,
+        "pearson_rho_daily": 0.11402329594048084,
+        "spearman_rho_daily": -0.0293705570320023,
+        "pearson_rho_both_active": 0.3207167858694354,
+        "spearman_rho_both_active": 0.1070785070785071,
+        "daily_sd_dow_usd": 307.37943945576916,
+        "daily_sd_hammer_usd": 189.47738380079034,
+        "daily_sd_pooled_usd": 379.03240417146867,
+        "diversification_ratio": 1.3108557943552204,
+        "same_sign_both_active_share": 0.4444444444444444,
+        "gate": {
+          "pearson_rho_daily": 0.11402329594048084,
+          "max_abs_rho": 0.3,
+          "both_active_days": 36,
+          "min_both_active_days": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.960777834193634,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7497173487579503,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33393.96145676096
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 9556.146978471299,
+        "gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "sharpe": 2.478282867194512,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.76791870720252,
+        "profit_factor": 1.5264817228263639,
+        "end_equity": 69556.14697847131
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 9556.146978471299,
+        "total_gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "calendar_days": 158,
+        "dow_active_days": 99,
+        "hammer_active_days": 95,
+        "both_active_days": 36,
+        "neither_active_days": 0,
+        "dow_net_usd": 6162.185521710342,
+        "hammer_net_usd": 3393.9614567609556,
+        "pearson_rho_daily": 0.11531658351522071,
+        "spearman_rho_daily": -0.028354369530195826,
+        "pearson_rho_both_active": 0.32254564240174993,
+        "spearman_rho_both_active": 0.10501930501930504,
+        "daily_sd_dow_usd": 305.2830789319088,
+        "daily_sd_hammer_usd": 188.75474878718347,
+        "daily_sd_pooled_usd": 376.9828032627469,
+        "diversification_ratio": 1.3105049446373847,
+        "same_sign_both_active_share": 0.4444444444444444,
+        "gate": {
+          "pearson_rho_daily": 0.11531658351522071,
+          "max_abs_rho": 0.3,
+          "both_active_days": 36,
+          "min_both_active_days": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "pearson_rho_daily": 0.11402329594048084,
+    "max_abs_rho": 0.3,
+    "both_active_days": 36,
+    "min_both_active_days": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
