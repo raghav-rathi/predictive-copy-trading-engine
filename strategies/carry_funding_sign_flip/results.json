@@ -1,0 +1,61 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797602400000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6688,
+      "positive_share": 0.819078947368421,
+      "negative_share": 0.18092105263157895,
+      "flips": 629,
+      "flips_per_day": 2.2571770334928227,
+      "positive_runs": 315,
+      "negative_runs": 315,
+      "median_positive_run_h": 4.0,
+      "mean_positive_run_h": 17.39047619047619,
+      "max_positive_run_h": 468,
+      "median_negative_run_h": 2.0,
+      "max_negative_run_h": 45
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6688,
+      "positive_share": 0.8246112440191388,
+      "negative_share": 0.17538875598086123,
+      "flips": 628,
+      "flips_per_day": 2.253588516746411,
+      "positive_runs": 315,
+      "negative_runs": 314,
+      "median_positive_run_h": 4.0,
+      "mean_positive_run_h": 17.50793650793651,
+      "max_positive_run_h": 536,
+      "median_negative_run_h": 2.0,
+      "max_negative_run_h": 64
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6688,
+      "positive_share": 0.9014653110047847,
+      "negative_share": 0.09853468899521531,
+      "flips": 708,
+      "flips_per_day": 2.54066985645933,
+      "positive_runs": 355,
+      "negative_runs": 354,
+      "median_positive_run_h": 5.0,
+      "mean_positive_run_h": 16.983098591549297,
+      "max_positive_run_h": 325,
+      "median_negative_run_h": 1.0,
+      "max_negative_run_h": 13
+    }
+  },
+  "gate": {
+    "basket_positive_share": 0.8483851674641149,
+    "min_positive_share": 0.6,
+    "pooled_median_positive_run_h": 4.0,
+    "min_median_positive_run_h": 12.0,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
