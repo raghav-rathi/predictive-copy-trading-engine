@@ -1,0 +1,221 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797602400000
+  },
+  "bars": {
+    "BTC": 6688,
+    "ETH": 6688,
+    "HYPE": 6686
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0760338775725886,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3601.2361160468795,
+          "gross_pnl_usd": 4500.136671143726,
+          "total_fees_usd": 898.9005550968468,
+          "sharpe": 1.8618049783877588,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 30.01030096705733,
+          "profit_factor": 1.5624441900342585,
+          "end_equity": 33632.898731215275
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 10173.37793745869,
+        "gross_pnl_usd": 12774.670458368335,
+        "total_fees_usd": 2601.292520909644,
+        "sharpe": 2.6304311783606553,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.496856967671402,
+        "profit_factor": 1.5680482156397355,
+        "end_equity": 70205.04055262709
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 10173.37793745869,
+        "losing_trades": 204,
+        "gross_losses_usd": 17909.356384477745,
+        "worst_trade_usd": -141.85589617950876,
+        "worst_k": {
+          "worst_1": {
+            "trades": 1,
+            "loss_usd": 141.85589617950876,
+            "share_of_gross_losses": 0.007920770190404887
+          },
+          "worst_5": {
+            "trades": 5,
+            "loss_usd": 683.3578996808983,
+            "share_of_gross_losses": 0.038156474471253074
+          },
+          "worst_10": {
+            "trades": 10,
+            "loss_usd": 1352.5310158565144,
+            "share_of_gross_losses": 0.07552091693416572
+          },
+          "worst_20": {
+            "trades": 20,
+            "loss_usd": 2640.434256172241,
+            "share_of_gross_losses": 0.1474332298429628
+          },
+          "worst_35": {
+            "trades": 35,
+            "loss_usd": 4473.697025595032,
+            "share_of_gross_losses": 0.24979663867052412
+          },
+          "worst_50": {
+            "trades": 50,
+            "loss_usd": 6248.282372969405,
+            "share_of_gross_losses": 0.348883691788325
+          }
+        },
+        "trades_to_half_gross_losses": 74,
+        "trades_to_full_gross_losses": 204,
+        "gini_losses": 0.2382462026485499,
+        "hhi_losses": 0.005825626363711572,
+        "effective_losses": 171.65536159838592,
+        "net_ex_worst": {
+          "ex_worst_5": 10856.73583713959,
+          "ex_worst_10": 11525.908953315204,
+          "ex_worst_20": 12813.81219363093
+        },
+        "gate": {
+          "worst10_share": 0.07552091693416572,
+          "max_worst10_share": 0.4,
+          "trades_to_half_gross_losses": 74,
+          "min_trades_to_half": 15,
+          "gross_losses_usd": 17909.356384477745,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.957255515782686,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 120,
+          "win_rate": 0.4166666666666667,
+          "net_pnl_usd": 3393.961456760957,
+          "gross_pnl_usd": 4489.045901644388,
+          "total_fees_usd": 1095.0844448834323,
+          "sharpe": 1.7589087376357293,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 28.283012139674643,
+          "profit_factor": 1.5220990079151617,
+          "end_equity": 33425.50121941099
+        }
+      },
+      "combined": {
+        "trades": 357,
+        "win_rate": 0.42857142857142855,
+        "net_pnl_usd": 9556.146978471299,
+        "gross_pnl_usd": 12719.378034660474,
+        "total_fees_usd": 3163.2310561891754,
+        "sharpe": 2.480348468499205,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.76791870720252,
+        "profit_factor": 1.5264817228263639,
+        "end_equity": 69587.68674112135
+      },
+      "analysis": {
+        "trades": 357,
+        "total_net_pnl_usd": 9556.146978471299,
+        "losing_trades": 204,
+        "gross_losses_usd": 18150.956745791842,
+        "worst_trade_usd": -141.43851364908156,
+        "worst_k": {
+          "worst_1": {
+            "trades": 1,
+            "loss_usd": 141.43851364908156,
+            "share_of_gross_losses": 0.0077923448130012745
+          },
+          "worst_5": {
+            "trades": 5,
+            "loss_usd": 687.4472774992666,
+            "share_of_gross_losses": 0.03787388660152286
+          },
+          "worst_10": {
+            "trades": 10,
+            "loss_usd": 1362.0676895051884,
+            "share_of_gross_losses": 0.07504109610205385
+          },
+          "worst_20": {
+            "trades": 20,
+            "loss_usd": 2666.231649856621,
+            "share_of_gross_losses": 0.14689207225810652
+          },
+          "worst_35": {
+            "trades": 35,
+            "loss_usd": 4516.735101062991,
+            "share_of_gross_losses": 0.24884281111573694
+          },
+          "worst_50": {
+            "trades": 50,
+            "loss_usd": 6305.257995633298,
+            "share_of_gross_losses": 0.34737882327305547
+          }
+        },
+        "trades_to_half_gross_losses": 74,
+        "trades_to_full_gross_losses": 204,
+        "gini_losses": 0.2341250250368867,
+        "hhi_losses": 0.005792653792826985,
+        "effective_losses": 172.63244719342543,
+        "net_ex_worst": {
+          "ex_worst_5": 10243.594255970565,
+          "ex_worst_10": 10918.214667976488,
+          "ex_worst_20": 12222.37862832792
+        },
+        "gate": {
+          "worst10_share": 0.07504109610205385,
+          "max_worst10_share": 0.4,
+          "trades_to_half_gross_losses": 74,
+          "min_trades_to_half": 15,
+          "gross_losses_usd": 18150.956745791842,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "worst10_share": 0.07552091693416572,
+    "max_worst10_share": 0.4,
+    "trades_to_half_gross_losses": 74,
+    "min_trades_to_half": 15,
+    "gross_losses_usd": 17909.356384477745,
+    "passes": true
+  },
+  "verdict": "PASS"
+}

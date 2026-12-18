@@ -752,6 +752,20 @@ winners: dow_hammer_daily_correlation PASS rho+0.114, carry_breakeven_drag PASS 
 losers: winner_pnl_concentration FAIL top10 63pct, forward_paper_v10 OOS cum -363.11 n=9
 verdict: Concentration batch: counted print +10173.38/357/PF1.57 is dow+hammer re-run extended 1 day (3 new dow closes -382.39), not new alpha; top-10 trades 63% of net and 8 trades to half (FAIL), daily diversification is calendar non-overlap (rho +0.11, both-active +0.32), slippage proxy vacuous, carry gate HYPE-carried; forward OOS day10 cum -363.11 n=9 PF0.45; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=69 -->
+batch: 69
+date: 2026-12-18
+commits: 72
+strategies: 9
+trades: 357
+net_usd: 10173.38
+gross_usd: 12774.67
+fees_usd: 2601.29
+pf: 1.57
+winners: winner_loss_concentration PASS worst10 7.6pct, winner_expectancy_decay PASS last/first 0.52, winner_fee_share PASS multiple 4.91x, winner_payoff_asymmetry PASS payoff 2.09, dow_hammer_lead_lag PASS maxLagged 0.113, carry_weekend_funding PASS ratio 0.93
+losers: carry_funding_sign_flip FAIL medianPosRun 4h, winner_risk_adjusted_daily PASS flattering Sortino 6.03 discounted, forward_paper_v11 OOS cum -363.11 n=9
+verdict: Asymmetry batch: counted print identical to batch 68 (+10173.38/357/PF1.57, no new closes), not new alpha; losses diffuse vs wins concentrated, payoff 2.09, fees 8.9pct of gross wins, expectancy plateaued at half, no lead-lag; carry sign flips 2.3x/day median run 4h FAIL, weekends pay 93pct; forward OOS day11 cum -363.11 n=9 1 open; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
