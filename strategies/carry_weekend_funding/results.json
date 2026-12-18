@@ -1,0 +1,64 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797602400000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6688,
+      "weekday_hours": 4790,
+      "weekend_hours": 1898,
+      "weekday_apr_pct": 6.355935299874741,
+      "weekend_apr_pct": 5.599920276923078,
+      "all_apr_pct": 6.141384385765551,
+      "weekend_over_weekday": 0.8810536943372345,
+      "weekday_positive_share": 0.8298538622129437,
+      "weekend_positive_share": 0.791886195995785
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6688,
+      "weekday_hours": 4790,
+      "weekend_hours": 1898,
+      "weekday_apr_pct": 6.196377550897705,
+      "weekend_apr_pct": 5.927397276923078,
+      "all_apr_pct": 6.120043137021532,
+      "weekend_over_weekday": 0.9565907222784289,
+      "weekday_positive_share": 0.8329853862212944,
+      "weekend_positive_share": 0.8034773445732349
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6688,
+      "weekday_hours": 4790,
+      "weekend_hours": 1898,
+      "weekday_apr_pct": 9.868381092025055,
+      "weekend_apr_pct": 9.284122292307693,
+      "all_apr_pct": 9.702573197009572,
+      "weekend_over_weekday": 0.9407948685535138,
+      "weekday_positive_share": 0.9062630480167014,
+      "weekend_positive_share": 0.8893572181243414
+    }
+  },
+  "basket": {
+    "label": "BASKET",
+    "hours": 20064,
+    "weekday_hours": 14370,
+    "weekend_hours": 5694,
+    "weekday_apr_pct": 7.473564647599167,
+    "weekend_apr_pct": 6.937146615384616,
+    "all_apr_pct": 7.3213335732655525,
+    "weekend_over_weekday": 0.9282246080005648,
+    "weekday_positive_share": 0.8563674321503132,
+    "weekend_positive_share": 0.8282402528977871
+  },
+  "gate": {
+    "basket_weekend_apr_pct": 6.937146615384616,
+    "basket_weekday_apr_pct": 7.473564647599167,
+    "weekend_over_weekday": 0.9282246080005648,
+    "min_weekend_over_weekday": 0.5,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
