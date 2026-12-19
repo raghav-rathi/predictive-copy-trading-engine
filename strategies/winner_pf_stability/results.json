@@ -1,0 +1,368 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797688800000
+  },
+  "bars": {
+    "BTC": 6712,
+    "ETH": 6712,
+    "HYPE": 6710
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0723176627165563,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8142319121665684,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.603903380125118,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "total_net_pnl_usd": 10113.484377616582,
+        "winning_trades": 153,
+        "losing_trades": 205,
+        "overall_profit_factor": 1.5628217320675362,
+        "overall_pf_is_inf": false,
+        "window_trades": 60,
+        "step_trades": 10,
+        "dependence_note": "Rolling windows overlap (60-trade window, step 10: neighbours share 50/60 trades), so window PFs are dependent samples, not independent trials; share/median measure stream smoothness, not statistical significance.",
+        "rolling": {
+          "n_windows": 30,
+          "n_inf_windows": 0,
+          "window_starts": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80,
+            90,
+            100,
+            110,
+            120,
+            130,
+            140,
+            150,
+            160,
+            170,
+            180,
+            190,
+            200,
+            210,
+            220,
+            230,
+            240,
+            250,
+            260,
+            270,
+            280,
+            290
+          ],
+          "window_pfs": [
+            3.2974480618915747,
+            3.3311195620424376,
+            2.12801048419429,
+            1.7536099181860065,
+            0.9361980313141081,
+            0.8117477586518592,
+            1.2431236108743857,
+            0.9799490559531183,
+            1.403988217294189,
+            1.2748564501000972,
+            1.9875314675618376,
+            2.051368029375768,
+            1.2749623943943265,
+            1.2350495123359564,
+            1.1546675137217024,
+            1.4106157022210384,
+            1.1240291594184046,
+            1.1561057116173081,
+            1.620033363968276,
+            1.4621489621255341,
+            1.2633193009612884,
+            1.2142753129292139,
+            1.3724861609886854,
+            1.6544532512350398,
+            1.156553680306387,
+            1.9354159783361018,
+            1.986992783611204,
+            1.7626518134032032,
+            1.3261016397894823,
+            1.6159275463760034
+          ],
+          "median_pf": 1.3882371891414373,
+          "median_pf_is_inf": false,
+          "p10_pf": 1.1096211490718761,
+          "min_pf": 0.8117477586518592,
+          "share_pf_gt_1": 0.9
+        },
+        "quarters_exit_order": [
+          {
+            "quarter": 1,
+            "trades": 90,
+            "net_pnl_usd": 4010.431077738773,
+            "profit_factor": 2.085045073121297,
+            "pf_is_inf": false
+          },
+          {
+            "quarter": 2,
+            "trades": 90,
+            "net_pnl_usd": 1737.0413310261342,
+            "profit_factor": 1.3714970001276356,
+            "pf_is_inf": false
+          },
+          {
+            "quarter": 3,
+            "trades": 89,
+            "net_pnl_usd": 1328.7825751870964,
+            "profit_factor": 1.27027216775711,
+            "pf_is_inf": false
+          },
+          {
+            "quarter": 4,
+            "trades": 89,
+            "net_pnl_usd": 3037.2293936645774,
+            "profit_factor": 1.64885526037016,
+            "pf_is_inf": false
+          }
+        ],
+        "ex_top_wins": {
+          "removed_wins": 5,
+          "removed_usd": 3831.077656850109,
+          "net_pnl_usd": 6282.406720766472,
+          "profit_factor": 1.3496198639472077,
+          "pf_is_inf": false
+        },
+        "gate": {
+          "share_windows_pf_gt_1": 0.9,
+          "min_share_pf_gt_1": 0.7,
+          "median_window_pf": 1.3882371891414373,
+          "median_pf_is_inf": false,
+          "min_median_pf": 1.2,
+          "n_windows": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9537521117827237,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.711224697271991,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4538630733279567,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "total_net_pnl_usd": 9495.755707790579,
+        "winning_trades": 153,
+        "losing_trades": 205,
+        "overall_profit_factor": 1.5214197048566345,
+        "overall_pf_is_inf": false,
+        "window_trades": 60,
+        "step_trades": 10,
+        "dependence_note": "Rolling windows overlap (60-trade window, step 10: neighbours share 50/60 trades), so window PFs are dependent samples, not independent trials; share/median measure stream smoothness, not statistical significance.",
+        "rolling": {
+          "n_windows": 30,
+          "n_inf_windows": 0,
+          "window_starts": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80,
+            90,
+            100,
+            110,
+            120,
+            130,
+            140,
+            150,
+            160,
+            170,
+            180,
+            190,
+            200,
+            210,
+            220,
+            230,
+            240,
+            250,
+            260,
+            270,
+            280,
+            290
+          ],
+          "window_pfs": [
+            3.2049458777951387,
+            3.228455728040065,
+            2.066175981937699,
+            1.705055818269267,
+            0.906256641033739,
+            0.7881661621102664,
+            1.2130768493037376,
+            0.9563438640345953,
+            1.3726138258231846,
+            1.2455780841194457,
+            1.9438540249992897,
+            2.0026010113085975,
+            1.2420331536272953,
+            1.1984022358272266,
+            1.112676971545153,
+            1.3682933520187697,
+            1.0889192059077242,
+            1.1217955353207472,
+            1.5724685764010153,
+            1.4238263818931036,
+            1.2339323114633582,
+            1.178913464190324,
+            1.3299883902527991,
+            1.597170832873533,
+            1.1141034280561477,
+            1.867283670861132,
+            1.9216696051373032,
+            1.7127796253771654,
+            1.290995484086349,
+            1.578256542688604
+          ],
+          "median_pf": 1.3491408711357844,
+          "median_pf_is_inf": false,
+          "p10_pf": 1.0756616717204113,
+          "min_pf": 0.7881661621102664,
+          "share_pf_gt_1": 0.9
+        },
+        "quarters_exit_order": [
+          {
+            "quarter": 1,
+            "trades": 90,
+            "net_pnl_usd": 3871.3036896446893,
+            "profit_factor": 2.0282494133379716,
+            "pf_is_inf": false
+          },
+          {
+            "quarter": 2,
+            "trades": 90,
+            "net_pnl_usd": 1606.168828434727,
+            "profit_factor": 1.3385369273154473,
+            "pf_is_inf": false
+          },
+          {
+            "quarter": 3,
+            "trades": 89,
+            "net_pnl_usd": 1151.5022379091024,
+            "profit_factor": 1.2308491840929325,
+            "pf_is_inf": false
+          },
+          {
+            "quarter": 4,
+            "trades": 89,
+            "net_pnl_usd": 2866.78095180206,
+            "profit_factor": 1.6081619061888424,
+            "pf_is_inf": false
+          }
+        ],
+        "ex_top_wins": {
+          "removed_wins": 5,
+          "removed_usd": 3807.0377320907314,
+          "net_pnl_usd": 5688.717975699847,
+          "profit_factor": 1.3123721522730922,
+          "pf_is_inf": false
+        },
+        "gate": {
+          "share_windows_pf_gt_1": 0.9,
+          "min_share_pf_gt_1": 0.7,
+          "median_window_pf": 1.3491408711357844,
+          "median_pf_is_inf": false,
+          "min_median_pf": 1.2,
+          "n_windows": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "share_windows_pf_gt_1": 0.9,
+    "min_share_pf_gt_1": 0.7,
+    "median_window_pf": 1.3882371891414373,
+    "median_pf_is_inf": false,
+    "min_median_pf": 1.2,
+    "n_windows": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
