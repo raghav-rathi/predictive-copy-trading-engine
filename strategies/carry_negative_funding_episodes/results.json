@@ -1,0 +1,96 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797688800000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6712,
+      "apr_pct": 6.154299942550657,
+      "negative_hours": 1210,
+      "negative_share": 0.1802741358760429,
+      "episode_count": 315,
+      "duration_hours": {
+        "median": 2.0,
+        "p90": 9.0,
+        "max": 45,
+        "mean": 3.8412698412698414
+      },
+      "min_rate_bp_per_hr": -0.43779799999999996,
+      "min_rate_apr_pct": -38.351104799999995,
+      "mean_negative_rate_apr_pct": -6.226254269752066,
+      "cumulative_negative_apr_drag_pp": -1.1224326082240763,
+      "cumulative_negative_usd": -86.001914,
+      "worst_7d_rolling_apr_pct": -6.879748385714287
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6712,
+      "apr_pct": 6.13566377342074,
+      "negative_hours": 1174,
+      "negative_share": 0.17491060786650775,
+      "episode_count": 315,
+      "duration_hours": {
+        "median": 2.0,
+        "p90": 8.0,
+        "max": 64,
+        "mean": 3.726984126984127
+      },
+      "min_rate_bp_per_hr": -0.767115,
+      "min_rate_apr_pct": -67.199274,
+      "mean_negative_rate_apr_pct": -7.618119151277683,
+      "cumulative_negative_apr_drag_pp": -1.3324898515494636,
+      "cumulative_negative_usd": -102.096711,
+      "worst_7d_rolling_apr_pct": -12.319788164285713
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6712,
+      "apr_pct": 9.695775214719909,
+      "negative_hours": 662,
+      "negative_share": 0.09862932061978547,
+      "episode_count": 356,
+      "duration_hours": {
+        "median": 1.0,
+        "p90": 4.0,
+        "max": 13,
+        "mean": 1.8595505617977528
+      },
+      "min_rate_bp_per_hr": -0.96896,
+      "min_rate_apr_pct": -84.880896,
+      "mean_negative_rate_apr_pct": -10.142399853172206,
+      "cumulative_negative_apr_drag_pp": -1.0003380069725865,
+      "cumulative_negative_usd": -76.64690300000001,
+      "worst_7d_rolling_apr_pct": 0.520231892857263
+    }
+  },
+  "basket": {
+    "label": "BASKET",
+    "hours": 6712,
+    "apr_pct": 7.328579643563766,
+    "negative_hours": 621,
+    "negative_share": 0.09252085816448152,
+    "episode_count": 258,
+    "duration_hours": {
+      "median": 1.0,
+      "p90": 4.0,
+      "max": 29,
+      "mean": 2.4069767441860463
+    },
+    "min_rate_bp_per_hr": -0.32525533333333334,
+    "min_rate_apr_pct": -28.4923672,
+    "mean_negative_rate_apr_pct": -4.425243824798711,
+    "cumulative_negative_apr_drag_pp": -0.40942735625744936,
+    "cumulative_negative_usd": -94.112206,
+    "worst_7d_rolling_apr_pct": -5.20800632380952
+  },
+  "gate": {
+    "basket_negative_share": 0.09252085816448152,
+    "max_negative_share": 0.2,
+    "basket_worst_7d_rolling_apr_pct": -5.20800632380952,
+    "min_worst_7d_apr_pct": -2.0,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
