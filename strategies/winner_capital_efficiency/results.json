@@ -1,0 +1,222 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797688800000
+  },
+  "bars": {
+    "BTC": 6712,
+    "ETH": 6712,
+    "HYPE": 6710
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0723176627165563,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8142319121665684,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.603903380125118,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "total_net_pnl_usd": 10113.48437761658,
+        "total_gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "book_capital_usd": 60000.0,
+        "entry_notional_usd": 2893538.9762847153,
+        "exit_notional_usd": 2894440.5170336803,
+        "traded_notional_usd": 5787979.493318396,
+        "mean_entry_notional_usd": 8082.511106940546,
+        "median_entry_notional_usd": 7375.5530367841875,
+        "turnover_x_book_capital": 96.46632488863993,
+        "entry_turnover_x_book_capital": 48.22564960474526,
+        "net_bp_per_traded_notional": 17.47325537226163,
+        "gross_bp_per_traded_notional": 21.973255372261626,
+        "fees_bp_per_traded_notional": 4.5,
+        "net_bp_per_entry_notional": 34.9519548915917,
+        "return_on_book_capital_pct": 16.855807296027635,
+        "sum_hold_hours": 5741.0,
+        "mean_hold_hours": 16.036312849162012,
+        "median_hold_hours": 14.0,
+        "expectancy_usd_per_trade": 28.249956362057485,
+        "net_usd_per_position_day_deployed": 42.27898015377075,
+        "net_usd_per_union_deployed_day": 81.39625253614953,
+        "net_usd_per_calendar_day": 36.16263782222853,
+        "window_days": 279.6666666666667,
+        "mean_concurrent_notional_usd": 6393.266909612267,
+        "mean_concurrent_notional_deployed_usd": 14390.210428342567,
+        "max_concurrent_notional_usd": 67551.67585172127,
+        "mean_concurrent_positions": 0.8553337306317044,
+        "max_concurrent_positions": 5,
+        "deployed_union_hours": 2982.0,
+        "net_pct_of_mean_concurrent_notional": 158.1896160538984,
+        "mean_concurrent_notional_pct_of_book": 10.655444849353778,
+        "fees_implied_traded_notional_usd": 5787979.493318396,
+        "fees_implied_vs_qty_derived_ratio": 1.0,
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 237,
+            "net_pnl_usd": 6572.141821411811,
+            "traded_notional_usd": 3783093.2573617725,
+            "net_bp_per_traded_notional": 17.37240235519609
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3541.3425562047696,
+            "traded_notional_usd": 2004886.2359566235,
+            "net_bp_per_traded_notional": 17.66355862339008
+          }
+        },
+        "gate": {
+          "net_bp_per_traded_notional": 17.47325537226163,
+          "min_net_bp_per_notional": 15.0,
+          "turnover_x_book_capital": 96.46632488863993,
+          "max_turnover_x": 100.0,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9537521117827237,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.711224697271991,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4538630733279567,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "total_net_pnl_usd": 9495.755707790579,
+        "total_gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "book_capital_usd": 60000.0,
+        "entry_notional_usd": 2878840.7357363887,
+        "exit_notional_usd": 2879789.4655697886,
+        "traded_notional_usd": 5758630.201306177,
+        "mean_entry_notional_usd": 8041.454569096058,
+        "median_entry_notional_usd": 7342.949760915659,
+        "turnover_x_book_capital": 95.97717002176962,
+        "entry_turnover_x_book_capital": 47.98067892893981,
+        "net_bp_per_traded_notional": 16.489608423956003,
+        "gross_bp_per_traded_notional": 21.989608423956007,
+        "fees_bp_per_traded_notional": 5.500000000000001,
+        "net_bp_per_entry_notional": 32.98465104344032,
+        "return_on_book_capital_pct": 15.826259512984297,
+        "sum_hold_hours": 5741.0,
+        "mean_hold_hours": 16.036312849162012,
+        "median_hold_hours": 14.0,
+        "expectancy_usd_per_trade": 26.524457284331223,
+        "net_usd_per_position_day_deployed": 39.6965924032353,
+        "net_usd_per_union_deployed_day": 76.42459322165456,
+        "net_usd_per_calendar_day": 33.95383447362543,
+        "window_days": 279.6666666666667,
+        "mean_concurrent_notional_usd": 6365.661477668823,
+        "mean_concurrent_notional_deployed_usd": 14328.075063082879,
+        "max_concurrent_notional_usd": 67040.59602288701,
+        "mean_concurrent_positions": 0.8553337306317044,
+        "max_concurrent_positions": 5,
+        "deployed_union_hours": 2982.0,
+        "net_pct_of_mean_concurrent_notional": 149.17154707491656,
+        "mean_concurrent_notional_pct_of_book": 10.609435796114706,
+        "fees_implied_traded_notional_usd": 5758630.201306177,
+        "fees_implied_vs_qty_derived_ratio": 1.0,
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 237,
+            "net_pnl_usd": 6162.185521710342,
+            "traded_notional_usd": 3760266.5660104416,
+            "net_bp_per_traded_notional": 16.387629476620543
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3333.570186080237,
+            "traded_notional_usd": 1998363.6352957352,
+            "net_bp_per_traded_notional": 16.681499438849155
+          }
+        },
+        "gate": {
+          "net_bp_per_traded_notional": 16.489608423956003,
+          "min_net_bp_per_notional": 15.0,
+          "turnover_x_book_capital": 95.97717002176962,
+          "max_turnover_x": 100.0,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "net_bp_per_traded_notional": 17.47325537226163,
+    "min_net_bp_per_notional": 15.0,
+    "turnover_x_book_capital": 96.46632488863993,
+    "max_turnover_x": 100.0,
+    "passes": true
+  },
+  "verdict": "PASS"
+}

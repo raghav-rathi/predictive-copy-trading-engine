@@ -1,0 +1,200 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797688800000
+  },
+  "bars": {
+    "BTC": 6712,
+    "ETH": 6712,
+    "HYPE": 6710
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0723176627165563,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8142319121665684,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.603903380125118,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "book_capital_usd": 60000.0,
+        "days": 281,
+        "first_day": "2026-03-14",
+        "last_day": "2026-12-19",
+        "active_days": 159,
+        "zero_days": 122,
+        "winning_days": 69,
+        "losing_days": 90,
+        "total_net_pnl_usd": 10113.48437761658,
+        "final_equity_usd": 70113.48437761658,
+        "return_on_book_capital_pct": 16.855807296027635,
+        "best_day_usd": 2126.39370821593,
+        "best_day": "2026-04-14",
+        "worst_day_usd": -487.2301744347124,
+        "worst_day": "2026-08-24",
+        "max_drawdown_usd": -2057.2755533660675,
+        "max_drawdown_pct": -3.153029857801231,
+        "max_dd_peak_usd": 65247.57601885543,
+        "max_dd_peak_day": "2026-05-10",
+        "max_dd_trough_day": "2026-06-02",
+        "max_dd_recovery_day": "2026-06-30",
+        "days_peak_to_trough": 23,
+        "days_trough_to_recovery": 28,
+        "days_peak_to_recovery": 51,
+        "max_dd_recovered": true,
+        "days_underwater": 219,
+        "pct_days_underwater": 77.93594306049823,
+        "longest_underwater_days": 50,
+        "longest_underwater_start": "2026-05-11",
+        "longest_underwater_end": "2026-06-29",
+        "longest_losing_day_streak": 5,
+        "longest_losing_streak_start": "2026-07-27",
+        "longest_losing_streak_end": "2026-07-31",
+        "ulcer_index_pct": 1.0956648977323127,
+        "pain_index_pct": 0.7618214274515298,
+        "mean_drawdown_pct": -0.7618214274515298,
+        "currently_underwater": true,
+        "gate": {
+          "longest_underwater_days": 50,
+          "max_underwater_days": 60,
+          "pct_days_underwater": 77.93594306049823,
+          "max_pct_days_underwater": 50.0,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9537521117827237,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.711224697271991,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4538630733279567,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "book_capital_usd": 60000.0,
+        "days": 281,
+        "first_day": "2026-03-14",
+        "last_day": "2026-12-19",
+        "active_days": 159,
+        "zero_days": 122,
+        "winning_days": 69,
+        "losing_days": 90,
+        "total_net_pnl_usd": 9495.755707790579,
+        "final_equity_usd": 69495.75570779058,
+        "return_on_book_capital_pct": 15.826259512984297,
+        "best_day_usd": 2118.540681573856,
+        "best_day": "2026-04-14",
+        "worst_day_usd": -490.78202414787467,
+        "worst_day": "2026-08-24",
+        "max_drawdown_usd": -2108.2042292106926,
+        "max_drawdown_pct": -3.2363902658854693,
+        "max_dd_peak_usd": 65140.60592237916,
+        "max_dd_peak_day": "2026-05-10",
+        "max_dd_trough_day": "2026-06-02",
+        "max_dd_recovery_day": "2026-06-30",
+        "days_peak_to_trough": 23,
+        "days_trough_to_recovery": 28,
+        "days_peak_to_recovery": 51,
+        "max_dd_recovered": true,
+        "days_underwater": 219,
+        "pct_days_underwater": 77.93594306049823,
+        "longest_underwater_days": 50,
+        "longest_underwater_start": "2026-05-11",
+        "longest_underwater_end": "2026-06-29",
+        "longest_losing_day_streak": 5,
+        "longest_losing_streak_start": "2026-07-27",
+        "longest_losing_streak_end": "2026-07-31",
+        "ulcer_index_pct": 1.1316166694966363,
+        "pain_index_pct": 0.7958009599466681,
+        "mean_drawdown_pct": -0.7958009599466681,
+        "currently_underwater": true,
+        "gate": {
+          "longest_underwater_days": 50,
+          "max_underwater_days": 60,
+          "pct_days_underwater": 77.93594306049823,
+          "max_pct_days_underwater": 50.0,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "longest_underwater_days": 50,
+    "max_underwater_days": 60,
+    "pct_days_underwater": 77.93594306049823,
+    "max_pct_days_underwater": 50.0,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}

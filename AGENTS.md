@@ -766,6 +766,20 @@ winners: winner_loss_concentration PASS worst10 7.6pct, winner_expectancy_decay 
 losers: carry_funding_sign_flip FAIL medianPosRun 4h, winner_risk_adjusted_daily PASS flattering Sortino 6.03 discounted, forward_paper_v11 OOS cum -363.11 n=9
 verdict: Asymmetry batch: counted print identical to batch 68 (+10173.38/357/PF1.57, no new closes), not new alpha; losses diffuse vs wins concentrated, payoff 2.09, fees 8.9pct of gross wins, expectancy plateaued at half, no lead-lag; carry sign flips 2.3x/day median run 4h FAIL, weekends pay 93pct; forward OOS day11 cum -363.11 n=9 1 open; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=70 -->
+batch: 70
+date: 2026-12-19
+commits: 41
+strategies: 6
+trades: 358
+net_usd: 10113.48
+gross_usd: 12718.08
+fees_usd: 2604.59
+pf: 1.56
+winners: winner_capital_efficiency PASS 17.47bp, winner_pf_stability PASS medianPF1.39
+losers: winner_drawdown_duration FAIL 77.9pct underwater, carry_funding_dispersion FAIL lag24 0.162, carry_negative_funding_episodes FAIL worst7d -5.21pct, forward_paper_v12 OOS cum -425.61 n=10
+verdict: Capital/time batch: counted print +10113.48/358/PF1.56 is dow+hammer re-run extended 1 day (1 new hammer close -59.90), not new alpha; capital efficiency and rolling PF pass narrowly, but 77.9pct days underwater, carry dispersion does not persist daily and negative funding clusters into -5.21pct weeks; forward OOS day12 cum -425.61 n=10 PF0.41; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
