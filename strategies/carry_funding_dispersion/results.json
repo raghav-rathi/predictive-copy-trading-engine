@@ -1,0 +1,50 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797688800000
+  },
+  "dispersion": {
+    "hours": 6712,
+    "coins": [
+      "BTC",
+      "ETH",
+      "HYPE"
+    ],
+    "per_coin_apr_pct": {
+      "BTC": 6.154299942550657,
+      "ETH": 6.13566377342074,
+      "HYPE": 9.695775214719909
+    },
+    "spread_bp_per_hr": {
+      "mean": 0.11120328277711564,
+      "median": 0.08377899999999999,
+      "p90": 0.24960380000000004,
+      "max": 2.751708
+    },
+    "spread_apr_pp": {
+      "mean": 9.74140757127533,
+      "median": 7.339040399999999,
+      "p90": 21.865292880000002,
+      "max": 241.0496208
+    },
+    "best_coin_share": {
+      "BTC": 0.48942193087008345,
+      "ETH": 0.18295589988081049,
+      "HYPE": 0.3276221692491061
+    },
+    "equal_weight_basket_apr_pct": 7.328579643563766,
+    "always_best_coin_apr_pct": 11.934737793861743,
+    "rotation_gain_upper_bound_pp": 4.6061581502979765,
+    "rotation_gain_upper_bound_usd_per_10k_yr": 460.61581502979766,
+    "spread_lag24_autocorr": 0.16157011478457609,
+    "spread_lag1_autocorr": 0.6631208010665215
+  },
+  "gate": {
+    "rotation_gain_upper_bound_pp": 4.6061581502979765,
+    "min_rotation_gain_pp": 2.0,
+    "spread_lag24_autocorr": 0.16157011478457609,
+    "min_spread_lag24_autocorr": 0.2,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
