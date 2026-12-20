@@ -1,0 +1,190 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797775200000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6736,
+      "apr_pct": 6.1645707880047516,
+      "net_income_usd": 474.02453,
+      "gross_positive_usd": 560.0754000000001,
+      "gross_negative_usd": -86.05087,
+      "positive_hour_share": 0.8200712589073634,
+      "tails": {
+        "top_1pct": {
+          "hours": 67,
+          "share_of_net": 0.030659881673212142,
+          "share_of_gross_positive": 0.02594924897612,
+          "mean_rate_apr_pct": 19.0020560238806
+        },
+        "bottom_1pct": {
+          "hours": 67,
+          "share_of_net": -0.03195450243893497,
+          "mean_rate_apr_pct": -19.804422340298512
+        },
+        "top_5pct": {
+          "hours": 337,
+          "share_of_net": 0.1018587287033437,
+          "share_of_gross_positive": 0.0862089925749283,
+          "mean_rate_apr_pct": 12.55085386824926
+        },
+        "bottom_5pct": {
+          "hours": 337,
+          "share_of_net": -0.1060496763743429,
+          "mean_rate_apr_pct": -13.067255088427299
+        },
+        "top_10pct": {
+          "hours": 674,
+          "share_of_net": 0.19072543777428566,
+          "share_of_gross_positive": 0.1614220799556631,
+          "mean_rate_apr_pct": 11.750426934124631
+        },
+        "bottom_10pct": {
+          "hours": 674,
+          "share_of_net": -0.15617069015394625,
+          "mean_rate_apr_pct": -9.621539241543028
+        }
+      }
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6736,
+      "apr_pct": 6.150423843171023,
+      "net_income_usd": 472.9367010000001,
+      "gross_positive_usd": 575.0334120000001,
+      "gross_negative_usd": -102.096711,
+      "positive_hour_share": 0.8257125890736342,
+      "tails": {
+        "top_1pct": {
+          "hours": 67,
+          "share_of_net": 0.02753801930038835,
+          "share_of_gross_positive": 0.02264866654391901,
+          "mean_rate_apr_pct": 17.02805408955224
+        },
+        "bottom_1pct": {
+          "hours": 67,
+          "share_of_net": -0.045809735117173726,
+          "mean_rate_apr_pct": -28.3263163880597
+        },
+        "top_5pct": {
+          "hours": 337,
+          "share_of_net": 0.09890063490758776,
+          "share_of_gross_positive": 0.08134090823925898,
+          "mean_rate_apr_pct": 12.158396510385758
+        },
+        "bottom_5pct": {
+          "hours": 337,
+          "share_of_net": -0.13750191275597362,
+          "mean_rate_apr_pct": -16.903862930563797
+        },
+        "top_10pct": {
+          "hours": 674,
+          "share_of_net": 0.1879717514247218,
+          "share_of_gross_positive": 0.15459752102196106,
+          "mean_rate_apr_pct": 11.55419825519288
+        },
+        "bottom_10pct": {
+          "hours": 674,
+          "share_of_net": -0.19078790630799444,
+          "mean_rate_apr_pct": -11.727300924035609
+        }
+      }
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6736,
+      "apr_pct": 9.698268579513066,
+      "net_income_usd": 745.7481410000001,
+      "gross_positive_usd": 822.3950440000001,
+      "gross_negative_usd": -76.64690300000001,
+      "positive_hour_share": 0.9017220902612827,
+      "tails": {
+        "top_1pct": {
+          "hours": 67,
+          "share_of_net": 0.08753477670419024,
+          "share_of_gross_positive": 0.07937656905432419,
+          "mean_rate_apr_pct": 85.34972204776119
+        },
+        "bottom_1pct": {
+          "hours": 67,
+          "share_of_net": -0.03370122782511904,
+          "mean_rate_apr_pct": -32.85997332537314
+        },
+        "top_5pct": {
+          "hours": 337,
+          "share_of_net": 0.20439987392472758,
+          "share_of_gross_positive": 0.1853498839907892,
+          "mean_rate_apr_pct": 39.62296842017804
+        },
+        "bottom_5pct": {
+          "hours": 337,
+          "share_of_net": -0.08702181800007998,
+          "mean_rate_apr_pct": -16.869201924035607
+        },
+        "top_10pct": {
+          "hours": 674,
+          "share_of_net": 0.2608867730318619,
+          "share_of_gross_positive": 0.23657222574410355,
+          "mean_rate_apr_pct": 25.28648421008902
+        },
+        "bottom_10pct": {
+          "hours": 674,
+          "share_of_net": -0.10275739862689108,
+          "mean_rate_apr_pct": -9.959774148961424
+        }
+      }
+    }
+  },
+  "basket": {
+    "label": "BASKET",
+    "hours": 6736,
+    "apr_pct": 7.337754403562944,
+    "net_income_usd": 1692.709372,
+    "gross_positive_usd": 1786.8215780000003,
+    "gross_negative_usd": -94.112206,
+    "positive_hour_share": 0.9078087885985748,
+    "tails": {
+      "top_1pct": {
+        "hours": 67,
+        "share_of_net": 0.04697639613470516,
+        "share_of_gross_positive": 0.04450214110857351,
+        "mean_rate_apr_pct": 34.6553383761194
+      },
+      "bottom_1pct": {
+        "hours": 67,
+        "share_of_net": -0.019641088157217344,
+        "mean_rate_apr_pct": -14.48958651940299
+      },
+      "top_5pct": {
+        "hours": 337,
+        "share_of_net": 0.13729534192004228,
+        "share_of_gross_positive": 0.13006397217349924,
+        "mean_rate_apr_pct": 20.136832256379822
+      },
+      "bottom_5pct": {
+        "hours": 337,
+        "share_of_net": -0.0486402682952712,
+        "mean_rate_apr_pct": -7.133970532937687
+      },
+      "top_10pct": {
+        "hours": 674,
+        "share_of_net": 0.21195375764718102,
+        "share_of_gross_positive": 0.20079011604593458,
+        "mean_rate_apr_pct": 15.54341612818991
+      },
+      "bottom_10pct": {
+        "hours": 674,
+        "share_of_net": -0.055459346744846885,
+        "mean_rate_apr_pct": -4.067055541839763
+      }
+    }
+  },
+  "gate": {
+    "basket_top5pct_share_of_net": 0.13729534192004228,
+    "max_top5pct_share_of_net": 0.5,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
