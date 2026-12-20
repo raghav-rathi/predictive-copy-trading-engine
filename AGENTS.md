@@ -780,6 +780,20 @@ winners: winner_capital_efficiency PASS 17.47bp, winner_pf_stability PASS median
 losers: winner_drawdown_duration FAIL 77.9pct underwater, carry_funding_dispersion FAIL lag24 0.162, carry_negative_funding_episodes FAIL worst7d -5.21pct, forward_paper_v12 OOS cum -425.61 n=10
 verdict: Capital/time batch: counted print +10113.48/358/PF1.56 is dow+hammer re-run extended 1 day (1 new hammer close -59.90), not new alpha; capital efficiency and rolling PF pass narrowly, but 77.9pct days underwater, carry dispersion does not persist daily and negative funding clusters into -5.21pct weeks; forward OOS day12 cum -425.61 n=10 PF0.41; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=71 -->
+batch: 71
+date: 2026-12-20
+commits: 59
+strategies: 9
+trades: 358
+net_usd: 10113.48
+gross_usd: 12718.08
+fees_usd: 2604.59
+pf: 1.56
+winners: carry_funding_tail_events PASS top5pct13.7pct, forward_paper_v13 harness PASS silent
+losers: winner_pnl_autocorrelation FAIL lag1 0.381, winner_win_rate_stability FAIL min31.7pct, winner_weekend_pnl_share FAIL 7.5pct, winner_coin_drawdown FAIL BTC0.84x, winner_equity_curve_correlation FAIL 11pct, carry_funding_level_regimes FAIL 1.87pp, carry_funding_coin_leadlag FAIL 0.056, forward_paper_v13 OOS cum -425.61 n=10
+verdict: Dependence batch: counted print identical to batch 70 (+10113.48/358/PF1.56, no new closes), not new alpha; dow PnL serially correlated (lag1 +0.44, iid SEs invalid), book weekday-only (weekend exp 3.65 vs 30.26), BTC maxDD 0.84x own net unrecovered, correlation usually +0.1 but >0.5 in 11pct of months; carry income not tail-concentrated (PASS) but regime timing and coin lead-lag fail; forward OOS day13 silent cum -425.61 n=10; no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
