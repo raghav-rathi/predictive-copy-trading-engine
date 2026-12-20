@@ -1,0 +1,752 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797775200000
+  },
+  "bars": {
+    "BTC": 6736,
+    "ETH": 6736,
+    "HYPE": 6734
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0686213333672803,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8109962919164697,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.5992575634779223,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "overall": {
+          "trades": 358,
+          "win_rate": 0.4273743016759777,
+          "net_pnl_usd": 10113.484377616582,
+          "avg_win_usd": 183.54728314991132,
+          "avg_loss_usd": 87.65487777717001,
+          "payoff_ratio": 2.093976830548006,
+          "breakeven_win_rate": 0.3232086259103885
+        },
+        "rolling": {
+          "window": 60,
+          "step": 10,
+          "n_windows": 30,
+          "min_win_rate": 0.31666666666666665,
+          "median_win_rate": 0.4,
+          "max_win_rate": 0.55,
+          "first_win_rate": 0.55,
+          "last_win_rate": 0.43333333333333335,
+          "frac_below_breakeven": 0.03333333333333333,
+          "frac_below_overall": 0.5666666666666667,
+          "worst_window": {
+            "start_idx": 50,
+            "end_idx": 109,
+            "win_rate": 0.31666666666666665,
+            "net_pnl_usd": -656.978586069234
+          },
+          "windows": [
+            {
+              "start_idx": 0,
+              "end_idx": 59,
+              "win_rate": 0.55,
+              "net_pnl_usd": 4038.3849894896657
+            },
+            {
+              "start_idx": 10,
+              "end_idx": 69,
+              "win_rate": 0.5333333333333333,
+              "net_pnl_usd": 4127.646763253155
+            },
+            {
+              "start_idx": 20,
+              "end_idx": 79,
+              "win_rate": 0.45,
+              "net_pnl_usd": 2759.8684347116837
+            },
+            {
+              "start_idx": 30,
+              "end_idx": 89,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 2209.1024430098546
+            },
+            {
+              "start_idx": 40,
+              "end_idx": 99,
+              "win_rate": 0.3333333333333333,
+              "net_pnl_usd": -207.81666110247374
+            },
+            {
+              "start_idx": 50,
+              "end_idx": 109,
+              "win_rate": 0.31666666666666665,
+              "net_pnl_usd": -656.978586069234
+            },
+            {
+              "start_idx": 60,
+              "end_idx": 119,
+              "win_rate": 0.36666666666666664,
+              "net_pnl_usd": 836.4978666218714
+            },
+            {
+              "start_idx": 70,
+              "end_idx": 129,
+              "win_rate": 0.36666666666666664,
+              "net_pnl_usd": -70.99458771646637
+            },
+            {
+              "start_idx": 80,
+              "end_idx": 139,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1242.1616291129385
+            },
+            {
+              "start_idx": 90,
+              "end_idx": 149,
+              "win_rate": 0.4166666666666667,
+              "net_pnl_usd": 837.5563515295569
+            },
+            {
+              "start_idx": 100,
+              "end_idx": 159,
+              "win_rate": 0.4666666666666667,
+              "net_pnl_usd": 2723.6498195778004
+            },
+            {
+              "start_idx": 110,
+              "end_idx": 169,
+              "win_rate": 0.4666666666666667,
+              "net_pnl_usd": 2890.2433699277963
+            },
+            {
+              "start_idx": 120,
+              "end_idx": 179,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 872.5895526533699
+            },
+            {
+              "start_idx": 130,
+              "end_idx": 189,
+              "win_rate": 0.4,
+              "net_pnl_usd": 740.6975703822146
+            },
+            {
+              "start_idx": 140,
+              "end_idx": 199,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 505.40768555796797
+            },
+            {
+              "start_idx": 150,
+              "end_idx": 209,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 1433.5825917979332
+            },
+            {
+              "start_idx": 160,
+              "end_idx": 219,
+              "win_rate": 0.4,
+              "net_pnl_usd": 441.82974064115126
+            },
+            {
+              "start_idx": 170,
+              "end_idx": 229,
+              "win_rate": 0.4,
+              "net_pnl_usd": 580.9207183166546
+            },
+            {
+              "start_idx": 180,
+              "end_idx": 239,
+              "win_rate": 0.48333333333333334,
+              "net_pnl_usd": 2066.6789289586595
+            },
+            {
+              "start_idx": 190,
+              "end_idx": 249,
+              "win_rate": 0.4,
+              "net_pnl_usd": 1661.6622736859174
+            },
+            {
+              "start_idx": 200,
+              "end_idx": 259,
+              "win_rate": 0.35,
+              "net_pnl_usd": 937.0343992047381
+            },
+            {
+              "start_idx": 210,
+              "end_idx": 269,
+              "win_rate": 0.4,
+              "net_pnl_usd": 679.0994733531893
+            },
+            {
+              "start_idx": 220,
+              "end_idx": 279,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 1180.266271525731
+            },
+            {
+              "start_idx": 230,
+              "end_idx": 289,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1739.0524944640886
+            },
+            {
+              "start_idx": 240,
+              "end_idx": 299,
+              "win_rate": 0.4,
+              "net_pnl_usd": 458.3007156203535
+            },
+            {
+              "start_idx": 250,
+              "end_idx": 309,
+              "win_rate": 0.48333333333333334,
+              "net_pnl_usd": 2397.81817280662
+            },
+            {
+              "start_idx": 260,
+              "end_idx": 319,
+              "win_rate": 0.5,
+              "net_pnl_usd": 2631.2768385749964
+            },
+            {
+              "start_idx": 270,
+              "end_idx": 329,
+              "win_rate": 0.48333333333333334,
+              "net_pnl_usd": 2240.840811589867
+            },
+            {
+              "start_idx": 280,
+              "end_idx": 339,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1026.0315468486508
+            },
+            {
+              "start_idx": 290,
+              "end_idx": 349,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1992.9927141763878
+            }
+          ]
+        },
+        "quarters": [
+          {
+            "trades": 90,
+            "win_rate": 0.4666666666666667,
+            "net_pnl_usd": 4010.431077738773,
+            "avg_win_usd": 183.4887470372742,
+            "avg_loss_usd": 77.0020062047238,
+            "payoff_ratio": 2.3829086549957683,
+            "breakeven_win_rate": 0.29560360683201803,
+            "quarter": 1,
+            "start_idx": 0,
+            "end_idx": 89,
+            "start_exit_t": 1773946800000,
+            "end_exit_t": 1779573600000
+          },
+          {
+            "trades": 90,
+            "win_rate": 0.4,
+            "net_pnl_usd": 1737.0413310261342,
+            "avg_win_usd": 178.13415674222216,
+            "avg_loss_usd": 86.58867243877528,
+            "payoff_ratio": 2.0572455001914536,
+            "breakeven_win_rate": 0.3270918216863438,
+            "quarter": 2,
+            "start_idx": 90,
+            "end_idx": 179,
+            "start_exit_t": 1779753600000,
+            "end_exit_t": 1785801600000
+          },
+          {
+            "trades": 89,
+            "win_rate": 0.4044943820224719,
+            "net_pnl_usd": 1328.7825751870964,
+            "avg_win_usd": 173.47898851041967,
+            "avg_loss_usd": 92.76341530543417,
+            "payoff_ratio": 1.8701229136424122,
+            "breakeven_win_rate": 0.34841713407002534,
+            "quarter": 3,
+            "start_idx": 180,
+            "end_idx": 268,
+            "start_exit_t": 1785801600000,
+            "end_exit_t": 1791327600000
+          },
+          {
+            "trades": 89,
+            "win_rate": 0.43820224719101125,
+            "net_pnl_usd": 3037.2293936645774,
+            "avg_win_usd": 197.90086454553372,
+            "avg_loss_usd": 93.61808647222475,
+            "payoff_ratio": 2.113917000474564,
+            "breakeven_win_rate": 0.3211389384648335,
+            "quarter": 4,
+            "start_idx": 269,
+            "end_idx": 357,
+            "start_exit_t": 1791334800000,
+            "end_exit_t": 1797606000000
+          }
+        ],
+        "by_coin": {
+          "BTC": {
+            "trades": 116,
+            "win_rate": 0.3879310344827586,
+            "net_pnl_usd": 1766.567891496546,
+            "avg_win_usd": 173.61971134375224,
+            "avg_loss_usd": 85.15942421087752,
+            "payoff_ratio": 2.0387609821529957,
+            "breakeven_win_rate": 0.3290814927113777
+          },
+          "ETH": {
+            "trades": 120,
+            "win_rate": 0.49166666666666664,
+            "net_pnl_usd": 6210.794946885886,
+            "avg_win_usd": 202.94850830860483,
+            "avg_loss_usd": 94.47814825117699,
+            "payoff_ratio": 2.148099979362969,
+            "breakeven_win_rate": 0.31765191911165225
+          },
+          "HYPE": {
+            "trades": 122,
+            "win_rate": 0.4016393442622951,
+            "net_pnl_usd": 2136.1215392341473,
+            "avg_win_usd": 169.30378206652867,
+            "avg_loss_usd": 84.38032578117473,
+            "payoff_ratio": 2.0064366959851245,
+            "breakeven_win_rate": 0.33261967608878196
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 237,
+            "win_rate": 0.4345991561181435,
+            "net_pnl_usd": 6572.141821411811,
+            "avg_win_usd": 175.5210232213332,
+            "avg_loss_usd": 85.86957888347393,
+            "payoff_ratio": 2.044041970434225,
+            "breakeven_win_rate": 0.32851058221689117
+          },
+          "hammer": {
+            "trades": 121,
+            "win_rate": 0.4132231404958678,
+            "net_pnl_usd": 3541.3425562047687,
+            "avg_win_usd": 200.08137860278228,
+            "avg_loss_usd": 91.02431512583587,
+            "payoff_ratio": 2.198109135192957,
+            "breakeven_win_rate": 0.3126847639424492
+          }
+        },
+        "gate": {
+          "min_rolling_win_rate": 0.31666666666666665,
+          "breakeven_win_rate": 0.3232086259103885,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9502674535174434,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7081729130181298,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4494853327684383,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "overall": {
+          "trades": 358,
+          "win_rate": 0.4273743016759777,
+          "net_pnl_usd": 9495.755707790579,
+          "avg_win_usd": 181.09218120433425,
+          "avg_loss_usd": 88.835843982793,
+          "payoff_ratio": 2.038503526115098,
+          "breakeven_win_rate": 0.32910937617984526
+        },
+        "rolling": {
+          "window": 60,
+          "step": 10,
+          "n_windows": 30,
+          "min_win_rate": 0.31666666666666665,
+          "median_win_rate": 0.4,
+          "max_win_rate": 0.55,
+          "first_win_rate": 0.55,
+          "last_win_rate": 0.43333333333333335,
+          "frac_below_breakeven": 0.03333333333333333,
+          "frac_below_overall": 0.5666666666666667,
+          "worst_window": {
+            "start_idx": 50,
+            "end_idx": 109,
+            "win_rate": 0.31666666666666665,
+            "net_pnl_usd": -752.2646047087102
+          },
+          "windows": [
+            {
+              "start_idx": 0,
+              "end_idx": 59,
+              "win_rate": 0.55,
+              "net_pnl_usd": 3952.9907057131268
+            },
+            {
+              "start_idx": 10,
+              "end_idx": 69,
+              "win_rate": 0.5333333333333333,
+              "net_pnl_usd": 4032.4965177114577
+            },
+            {
+              "start_idx": 20,
+              "end_idx": 79,
+              "win_rate": 0.45,
+              "net_pnl_usd": 2660.9686538739684
+            },
+            {
+              "start_idx": 30,
+              "end_idx": 89,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 2106.443272954251
+            },
+            {
+              "start_idx": 40,
+              "end_idx": 99,
+              "win_rate": 0.3333333333333333,
+              "net_pnl_usd": -311.2259431814111
+            },
+            {
+              "start_idx": 50,
+              "end_idx": 109,
+              "win_rate": 0.31666666666666665,
+              "net_pnl_usd": -752.2646047087102
+            },
+            {
+              "start_idx": 60,
+              "end_idx": 119,
+              "win_rate": 0.36666666666666664,
+              "net_pnl_usd": 744.38650315375
+            },
+            {
+              "start_idx": 70,
+              "end_idx": 129,
+              "win_rate": 0.36666666666666664,
+              "net_pnl_usd": -156.74108055290787
+            },
+            {
+              "start_idx": 80,
+              "end_idx": 139,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1160.1918676059224
+            },
+            {
+              "start_idx": 90,
+              "end_idx": 149,
+              "win_rate": 0.4166666666666667,
+              "net_pnl_usd": 758.2496921971447
+            },
+            {
+              "start_idx": 100,
+              "end_idx": 159,
+              "win_rate": 0.4666666666666667,
+              "net_pnl_usd": 2638.7844864875947
+            },
+            {
+              "start_idx": 110,
+              "end_idx": 169,
+              "win_rate": 0.4666666666666667,
+              "net_pnl_usd": 2797.2921868716794
+            },
+            {
+              "start_idx": 120,
+              "end_idx": 179,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 780.0953092125399
+            },
+            {
+              "start_idx": 130,
+              "end_idx": 189,
+              "win_rate": 0.4,
+              "net_pnl_usd": 635.8557373473024
+            },
+            {
+              "start_idx": 140,
+              "end_idx": 199,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 375.83520975500505
+            },
+            {
+              "start_idx": 150,
+              "end_idx": 209,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 1307.3217772331495
+            },
+            {
+              "start_idx": 160,
+              "end_idx": 219,
+              "win_rate": 0.4,
+              "net_pnl_usd": 321.37584430164515
+            },
+            {
+              "start_idx": 170,
+              "end_idx": 229,
+              "win_rate": 0.4,
+              "net_pnl_usd": 459.30433626835475
+            },
+            {
+              "start_idx": 180,
+              "end_idx": 239,
+              "win_rate": 0.48333333333333334,
+              "net_pnl_usd": 1933.273928262296
+            },
+            {
+              "start_idx": 190,
+              "end_idx": 249,
+              "win_rate": 0.4,
+              "net_pnl_usd": 1542.618310502626
+            },
+            {
+              "start_idx": 200,
+              "end_idx": 259,
+              "win_rate": 0.35,
+              "net_pnl_usd": 841.3430412734565
+            },
+            {
+              "start_idx": 210,
+              "end_idx": 269,
+              "win_rate": 0.4,
+              "net_pnl_usd": 574.7762516159772
+            },
+            {
+              "start_idx": 220,
+              "end_idx": 279,
+              "win_rate": 0.38333333333333336,
+              "net_pnl_usd": 1061.4805860159017
+            },
+            {
+              "start_idx": 230,
+              "end_idx": 289,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1613.7994823315428
+            },
+            {
+              "start_idx": 240,
+              "end_idx": 299,
+              "win_rate": 0.4,
+              "net_pnl_usd": 339.23307681381624
+            },
+            {
+              "start_idx": 250,
+              "end_idx": 309,
+              "win_rate": 0.48333333333333334,
+              "net_pnl_usd": 2259.4767946015504
+            },
+            {
+              "start_idx": 260,
+              "end_idx": 319,
+              "win_rate": 0.5,
+              "net_pnl_usd": 2491.3005955756407
+            },
+            {
+              "start_idx": 270,
+              "end_idx": 329,
+              "win_rate": 0.48333333333333334,
+              "net_pnl_usd": 2113.3132125472707
+            },
+            {
+              "start_idx": 280,
+              "end_idx": 339,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 922.0900134876613
+            },
+            {
+              "start_idx": 290,
+              "end_idx": 349,
+              "win_rate": 0.43333333333333335,
+              "net_pnl_usd": 1882.1322289009006
+            }
+          ]
+        },
+        "quarters": [
+          {
+            "trades": 90,
+            "win_rate": 0.4666666666666667,
+            "net_pnl_usd": 3871.3036896446893,
+            "avg_win_usd": 181.81547282768446,
+            "avg_loss_usd": 78.4363785232929,
+            "payoff_ratio": 2.3179993295291106,
+            "breakeven_win_rate": 0.3013864382371409,
+            "quarter": 1,
+            "start_idx": 0,
+            "end_idx": 89,
+            "start_exit_t": 1773946800000,
+            "end_exit_t": 1779573600000
+          },
+          {
+            "trades": 90,
+            "win_rate": 0.4,
+            "net_pnl_usd": 1606.168828434727,
+            "avg_win_usd": 176.4058573241609,
+            "avg_loss_usd": 87.86003768953826,
+            "payoff_ratio": 2.007805390973171,
+            "breakeven_win_rate": 0.33246831826325424,
+            "quarter": 2,
+            "start_idx": 90,
+            "end_idx": 179,
+            "start_exit_t": 1779753600000,
+            "end_exit_t": 1785801600000
+          },
+          {
+            "trades": 89,
+            "win_rate": 0.4044943820224719,
+            "net_pnl_usd": 1151.5022379091024,
+            "avg_win_usd": 170.54491846179056,
+            "avg_loss_usd": 94.11537408896905,
+            "payoff_ratio": 1.8120835210257062,
+            "breakeven_win_rate": 0.35560821452246566,
+            "quarter": 3,
+            "start_idx": 180,
+            "end_idx": 268,
+            "start_exit_t": 1785801600000,
+            "end_exit_t": 1791327600000
+          },
+          {
+            "trades": 89,
+            "win_rate": 0.43820224719101125,
+            "net_pnl_usd": 2866.78095180206,
+            "avg_win_usd": 194.37502403092665,
+            "avg_loss_usd": 94.27689970808159,
+            "payoff_ratio": 2.0617460335754387,
+            "breakeven_win_rate": 0.3266110216307596,
+            "quarter": 4,
+            "start_idx": 269,
+            "end_idx": 357,
+            "start_exit_t": 1791334800000,
+            "end_exit_t": 1797606000000
+          }
+        ],
+        "by_coin": {
+          "BTC": {
+            "trades": 116,
+            "win_rate": 0.3879310344827586,
+            "net_pnl_usd": 1516.6398032134634,
+            "avg_win_usd": 170.44572948228767,
+            "avg_loss_usd": 86.66785948576737,
+            "payoff_ratio": 1.9666544263768087,
+            "breakeven_win_rate": 0.33708004245755896
+          },
+          "ETH": {
+            "trades": 120,
+            "win_rate": 0.49166666666666664,
+            "net_pnl_usd": 5966.836668038532,
+            "avg_win_usd": 200.23092245680215,
+            "avg_loss_usd": 95.84897962152121,
+            "payoff_ratio": 2.0890250814088356,
+            "breakeven_win_rate": 0.32372673372529637
+          },
+          "HYPE": {
+            "trades": 122,
+            "win_rate": 0.4016393442622951,
+            "net_pnl_usd": 2012.2792365385835,
+            "avg_win_usd": 167.8249280124259,
+            "avg_loss_usd": 85.0841402201409,
+            "payoff_ratio": 1.9724584109119176,
+            "breakeven_win_rate": 0.33642186424845927
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 237,
+            "win_rate": 0.4345991561181435,
+            "net_pnl_usd": 6162.185521710342,
+            "avg_win_usd": 172.93721717459934,
+            "avg_loss_usd": 86.94289438263722,
+            "payoff_ratio": 1.989089716906589,
+            "breakeven_win_rate": 0.3345500117791381
+          },
+          "hammer": {
+            "trades": 121,
+            "win_rate": 0.4132231404958678,
+            "net_pnl_usd": 3333.570186080236,
+            "avg_win_usd": 197.89140710558826,
+            "avg_loss_usd": 92.40845308731232,
+            "payoff_ratio": 2.141485984173008,
+            "breakeven_win_rate": 0.31832069442233996
+          }
+        },
+        "gate": {
+          "min_rolling_win_rate": 0.31666666666666665,
+          "breakeven_win_rate": 0.32910937617984526,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "min_rolling_win_rate": 0.31666666666666665,
+    "breakeven_win_rate": 0.3232086259103885,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
