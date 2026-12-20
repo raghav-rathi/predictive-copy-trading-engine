@@ -1,0 +1,193 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797775200000
+  },
+  "bars": {
+    "BTC": 6736,
+    "ETH": 6736,
+    "HYPE": 6734
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0686213333672803,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8109962919164697,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.5992575634779223,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "calendar_days": 275,
+        "window_days": 30,
+        "daily_net_usd": {
+          "day_of_week_effect": 6572.141821411813,
+          "hammer": 3541.3425562047687
+        },
+        "active_days": {
+          "day_of_week_effect": 99,
+          "hammer": 96,
+          "both": 36
+        },
+        "full_sample_pearson_calendar_zero_filled": 0.12025087681764399,
+        "both_active_pearson": 0.3207167858694354,
+        "union_days": 159,
+        "union_day_pearson_batch68_method": 0.11432156465989485,
+        "cumulative_curve_pearson_DO_NOT_USE": 0.7183375184857669,
+        "rolling_windows_total": 246,
+        "rolling_windows_valid": 246,
+        "rolling_windows_nan_dropped": 0,
+        "rolling": {
+          "median_rho": 0.09407845302181327,
+          "mean_rho": 0.12503551076453348,
+          "p10_rho": -0.1674790373506094,
+          "p25_rho": -0.04264672336082356,
+          "p75_rho": 0.22464503620655948,
+          "p90_rho": 0.6586048850599583,
+          "min_rho": -0.2530185906303607,
+          "max_rho": 0.75436140450981,
+          "share_rho_gt_05": 0.10975609756097561,
+          "share_rho_lt_0": 0.2926829268292683,
+          "share_abs_rho_lt_03": 0.8658536585365854
+        },
+        "gate": {
+          "median_rho": 0.09407845302181327,
+          "max_median_rho": 0.3,
+          "share_rho_gt_05": 0.10975609756097561,
+          "max_share_rho_gt_05": 0.1,
+          "rolling_windows_valid": 246,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9502674535174434,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7081729130181298,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4494853327684383,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "calendar_days": 275,
+        "window_days": 30,
+        "daily_net_usd": {
+          "day_of_week_effect": 6162.185521710344,
+          "hammer": 3333.5701860802365
+        },
+        "active_days": {
+          "day_of_week_effect": 99,
+          "hammer": 96,
+          "both": 36
+        },
+        "full_sample_pearson_calendar_zero_filled": 0.1208782706456703,
+        "both_active_pearson": 0.32254564240174993,
+        "union_days": 159,
+        "union_day_pearson_batch68_method": 0.115592536845432,
+        "cumulative_curve_pearson_DO_NOT_USE": 0.6791837907249141,
+        "rolling_windows_total": 246,
+        "rolling_windows_valid": 246,
+        "rolling_windows_nan_dropped": 0,
+        "rolling": {
+          "median_rho": 0.09325454487832051,
+          "mean_rho": 0.12455385515342582,
+          "p10_rho": -0.16599105003196846,
+          "p25_rho": -0.04182577975533489,
+          "p75_rho": 0.22102272858443145,
+          "p90_rho": 0.6569147051593327,
+          "min_rho": -0.256192956660312,
+          "max_rho": 0.753854810056955,
+          "share_rho_gt_05": 0.10975609756097561,
+          "share_rho_lt_0": 0.2926829268292683,
+          "share_abs_rho_lt_03": 0.8658536585365854
+        },
+        "gate": {
+          "median_rho": 0.09325454487832051,
+          "max_median_rho": 0.3,
+          "share_rho_gt_05": 0.10975609756097561,
+          "max_share_rho_gt_05": 0.1,
+          "rolling_windows_valid": 246,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "median_rho": 0.09407845302181327,
+    "max_median_rho": 0.3,
+    "share_rho_gt_05": 0.10975609756097561,
+    "max_share_rho_gt_05": 0.1,
+    "rolling_windows_valid": 246,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
