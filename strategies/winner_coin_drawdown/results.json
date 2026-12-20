@@ -1,0 +1,318 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797775200000
+  },
+  "bars": {
+    "BTC": 6736,
+    "ETH": 6736,
+    "HYPE": 6734
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0686213333672803,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8109962919164697,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.5992575634779223,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "pooled": {
+          "trades": 358,
+          "net_pnl_usd": 10113.484377616584,
+          "gross_pnl_usd": 12718.075149609858,
+          "fees_usd": 2604.5907719932784,
+          "expectancy_usd": 28.249956362057496,
+          "win_rate": 0.4273743016759777,
+          "profit_factor": 1.5628217320675364,
+          "capital_usd": 60000.0,
+          "max_dd_usd": 2057.275553366069,
+          "max_dd_pct_of_capital": 3.4287925889434483,
+          "max_dd_to_net": 0.20341906671841828,
+          "recovery_factor": 4.915960023473338,
+          "underwater_share_of_exits": 0.8491620111731844,
+          "longest_underwater_days": 51.416666666666664,
+          "peak_exit_t": 1778335200000,
+          "trough_exit_t": 1780380000000,
+          "peak_equity_usd": 5247.576018855425,
+          "trough_equity_usd": 3190.300465489356,
+          "end_equity_usd": 10113.48437761658,
+          "recovered": true
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 116,
+            "net_pnl_usd": 1766.5678914965465,
+            "gross_pnl_usd": 2842.3225678150793,
+            "fees_usd": 1075.7546763185335,
+            "expectancy_usd": 15.229033547384022,
+            "win_rate": 0.3879310344827586,
+            "profit_factor": 1.2921724534772507,
+            "capital_usd": 20000.0,
+            "max_dd_usd": 1480.8806039069486,
+            "max_dd_pct_of_capital": 7.404403019534743,
+            "max_dd_to_net": 0.8382811727956981,
+            "recovery_factor": 1.1929171648516974,
+            "underwater_share_of_exits": 0.896551724137931,
+            "longest_underwater_days": 217.0,
+            "peak_exit_t": 1778198400000,
+            "trough_exit_t": 1788436800000,
+            "peak_equity_usd": 1994.321459459782,
+            "trough_equity_usd": 513.4408555528333,
+            "end_equity_usd": 1766.5678914965465,
+            "recovered": true
+          },
+          "ETH": {
+            "trades": 120,
+            "net_pnl_usd": 6210.794946885887,
+            "gross_pnl_usd": 7198.030103292793,
+            "fees_usd": 987.2351564069061,
+            "expectancy_usd": 51.75662455738239,
+            "win_rate": 0.49166666666666664,
+            "profit_factor": 2.077670471842872,
+            "capital_usd": 20000.0,
+            "max_dd_usd": 954.8968722691227,
+            "max_dd_pct_of_capital": 4.774484361345613,
+            "max_dd_to_net": 0.1537479308905394,
+            "recovery_factor": 6.504152571080442,
+            "underwater_share_of_exits": 0.75,
+            "longest_underwater_days": 70.0,
+            "peak_exit_t": 1778198400000,
+            "trough_exit_t": 1781146800000,
+            "peak_equity_usd": 2828.4477142132473,
+            "trough_equity_usd": 1873.5508419441246,
+            "end_equity_usd": 6210.794946885888,
+            "recovered": true
+          },
+          "HYPE": {
+            "trades": 122,
+            "net_pnl_usd": 2136.1215392341473,
+            "gross_pnl_usd": 2677.722478501986,
+            "fees_usd": 541.6009392678384,
+            "expectancy_usd": 17.509192944542193,
+            "win_rate": 0.4016393442622951,
+            "profit_factor": 1.3467862753872755,
+            "capital_usd": 20000.0,
+            "max_dd_usd": 668.7784878962843,
+            "max_dd_pct_of_capital": 3.343892439481422,
+            "max_dd_to_net": 0.3130807286068835,
+            "recovery_factor": 3.1940643694350137,
+            "underwater_share_of_exits": 0.8688524590163934,
+            "longest_underwater_days": 45.0,
+            "peak_exit_t": 1777730400000,
+            "trough_exit_t": 1780322400000,
+            "peak_equity_usd": 516.8776984783638,
+            "trough_equity_usd": -151.90078941792063,
+            "end_equity_usd": 2136.1215392341483,
+            "recovered": true
+          }
+        },
+        "gate": {
+          "worst_coin": "BTC",
+          "worst_max_dd_to_net": 0.8382811727956981,
+          "max_dd_to_net_gate": 0.5,
+          "per_coin_net_usd": {
+            "BTC": 1766.5678914965465,
+            "ETH": 6210.794946885887,
+            "HYPE": 2136.1215392341473
+          },
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9502674535174434,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7081729130181298,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4494853327684383,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "pooled": {
+          "trades": 358,
+          "net_pnl_usd": 9495.75570779058,
+          "gross_pnl_usd": 12663.002318508974,
+          "fees_usd": 3167.2466107183973,
+          "expectancy_usd": 26.52445728433123,
+          "win_rate": 0.4273743016759777,
+          "profit_factor": 1.5214197048566342,
+          "capital_usd": 60000.0,
+          "max_dd_usd": 2108.20422921069,
+          "max_dd_pct_of_capital": 3.51367371535115,
+          "max_dd_to_net": 0.22201542395209903,
+          "recovery_factor": 4.504191565608321,
+          "underwater_share_of_exits": 0.8575418994413407,
+          "longest_underwater_days": 51.416666666666664,
+          "peak_exit_t": 1778335200000,
+          "trough_exit_t": 1780380000000,
+          "peak_equity_usd": 5140.605922379159,
+          "trough_equity_usd": 3032.401693168469,
+          "end_equity_usd": 9495.75570779058,
+          "recovered": true
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 116,
+            "net_pnl_usd": 1516.639803213464,
+            "gross_pnl_usd": 2823.2404827802197,
+            "fees_usd": 1306.6006795667572,
+            "expectancy_usd": 13.074481062185033,
+            "win_rate": 0.3879310344827586,
+            "profit_factor": 1.2464711153092451,
+            "capital_usd": 20000.0,
+            "max_dd_usd": 1590.8411596524593,
+            "max_dd_pct_of_capital": 7.954205798262296,
+            "max_dd_to_net": 1.0489248378433542,
+            "recovery_factor": 0.9533571557482171,
+            "underwater_share_of_exits": 0.9051724137931034,
+            "longest_underwater_days": 223.04166666666666,
+            "peak_exit_t": 1778198400000,
+            "trough_exit_t": 1791169200000,
+            "peak_equity_usd": 1947.272466632117,
+            "trough_equity_usd": 356.4313069796576,
+            "end_equity_usd": 1516.6398032134625,
+            "recovered": false
+          },
+          "ETH": {
+            "trades": 120,
+            "net_pnl_usd": 5966.836668038532,
+            "gross_pnl_usd": 7167.532821343555,
+            "fees_usd": 1200.6961533050226,
+            "expectancy_usd": 49.7236389003211,
+            "win_rate": 0.49166666666666664,
+            "profit_factor": 2.0205324557888735,
+            "capital_usd": 20000.0,
+            "max_dd_usd": 978.7790227962869,
+            "max_dd_pct_of_capital": 4.893895113981435,
+            "max_dd_to_net": 0.16403650330151223,
+            "recovery_factor": 6.096204075759405,
+            "underwater_share_of_exits": 0.75,
+            "longest_underwater_days": 70.0,
+            "peak_exit_t": 1778198400000,
+            "trough_exit_t": 1781146800000,
+            "peak_equity_usd": 2793.7371705540104,
+            "trough_equity_usd": 1814.9581477577235,
+            "end_equity_usd": 5966.836668038534,
+            "recovered": true
+          },
+          "HYPE": {
+            "trades": 122,
+            "net_pnl_usd": 2012.2792365385835,
+            "gross_pnl_usd": 2672.2290143852006,
+            "fees_usd": 659.9497778466177,
+            "expectancy_usd": 16.494092102775276,
+            "win_rate": 0.4016393442622951,
+            "profit_factor": 1.323978933351835,
+            "capital_usd": 20000.0,
+            "max_dd_usd": 677.9414769748828,
+            "max_dd_pct_of_capital": 3.389707384874414,
+            "max_dd_to_net": 0.33690228705089753,
+            "recovery_factor": 2.968219683973012,
+            "underwater_share_of_exits": 0.8770491803278688,
+            "longest_underwater_days": 46.333333333333336,
+            "peak_exit_t": 1777730400000,
+            "trough_exit_t": 1780322400000,
+            "peak_equity_usd": 496.9181940999071,
+            "trough_equity_usd": -181.02328287497562,
+            "end_equity_usd": 2012.2792365385826,
+            "recovered": true
+          }
+        },
+        "gate": {
+          "worst_coin": "BTC",
+          "worst_max_dd_to_net": 1.0489248378433542,
+          "max_dd_to_net_gate": 0.5,
+          "per_coin_net_usd": {
+            "BTC": 1516.639803213464,
+            "ETH": 5966.836668038532,
+            "HYPE": 2012.2792365385835
+          },
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "worst_coin": "BTC",
+    "worst_max_dd_to_net": 0.8382811727956981,
+    "max_dd_to_net_gate": 0.5,
+    "per_coin_net_usd": {
+      "BTC": 1766.5678914965465,
+      "ETH": 6210.794946885887,
+      "HYPE": 2136.1215392341473
+    },
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
