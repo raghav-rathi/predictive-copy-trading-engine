@@ -1,0 +1,219 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797775200000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "samples_total": 267,
+      "samples_assigned": 237,
+      "quintiles": [
+        {
+          "quintile": 1,
+          "samples": 5,
+          "trailing_apr_pct": -1.5784573085715454,
+          "forward_apr_pct": 4.072227828571175,
+          "forward_apr_median_pct": 3.248668421428571,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 2,
+          "samples": 23,
+          "trailing_apr_pct": 1.7593953534159625,
+          "forward_apr_pct": 6.408930782297789,
+          "forward_apr_median_pct": 7.569050885714446,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 3,
+          "samples": 40,
+          "trailing_apr_pct": 4.963780100535398,
+          "forward_apr_pct": 7.2753138767852885,
+          "forward_apr_median_pct": 7.4776689642849945,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 4,
+          "samples": 63,
+          "trailing_apr_pct": 7.027971591609473,
+          "forward_apr_pct": 6.819643819160494,
+          "forward_apr_median_pct": 6.58461616428496,
+          "forward_negative_share": 0.06349206349206349
+        },
+        {
+          "quintile": 5,
+          "samples": 106,
+          "trailing_apr_pct": 9.072333722034672,
+          "forward_apr_pct": 7.579140986050895,
+          "forward_apr_median_pct": 7.909598492856884,
+          "forward_negative_share": 0.02830188679245283
+        }
+      ],
+      "q5_minus_q1_forward_apr_pp": 3.50691315747972,
+      "monotone_nondecreasing": false,
+      "quintile_spearman": 0.8999999999999998,
+      "trail_fwd_corr": 0.5032292513545875
+    },
+    "ETH": {
+      "label": "ETH",
+      "samples_total": 267,
+      "samples_assigned": 237,
+      "quintiles": [
+        {
+          "quintile": 1,
+          "samples": 27,
+          "trailing_apr_pct": -1.9643009367725592,
+          "forward_apr_pct": 4.666163514814724,
+          "forward_apr_median_pct": 4.564892835713964,
+          "forward_negative_share": 0.14814814814814814
+        },
+        {
+          "quintile": 2,
+          "samples": 31,
+          "trailing_apr_pct": 3.9261572506909004,
+          "forward_apr_pct": 7.232285670967263,
+          "forward_apr_median_pct": 7.512112449999139,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 3,
+          "samples": 39,
+          "trailing_apr_pct": 6.049646293406223,
+          "forward_apr_pct": 6.3566235402927065,
+          "forward_apr_median_pct": 7.341289321427996,
+          "forward_negative_share": 0.05128205128205128
+        },
+        {
+          "quintile": 4,
+          "samples": 49,
+          "trailing_apr_pct": 7.8806369134105365,
+          "forward_apr_pct": 7.423806510203603,
+          "forward_apr_median_pct": 7.567826049999487,
+          "forward_negative_share": 0.02040816326530612
+        },
+        {
+          "quintile": 5,
+          "samples": 91,
+          "trailing_apr_pct": 9.870956086734305,
+          "forward_apr_pct": 7.84489890227588,
+          "forward_apr_median_pct": 8.687221607142861,
+          "forward_negative_share": 0.03296703296703297
+        }
+      ],
+      "q5_minus_q1_forward_apr_pp": 3.178735387461156,
+      "monotone_nondecreasing": false,
+      "quintile_spearman": 0.8999999999999998,
+      "trail_fwd_corr": 0.3333140032004585
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "samples_total": 267,
+      "samples_assigned": 237,
+      "quintiles": [
+        {
+          "quintile": 1,
+          "samples": 12,
+          "trailing_apr_pct": 4.624670145832999,
+          "forward_apr_pct": 10.282681493451811,
+          "forward_apr_median_pct": 10.049527010713295,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 2,
+          "samples": 61,
+          "trailing_apr_pct": 7.316956831498203,
+          "forward_apr_pct": 10.82159894941382,
+          "forward_apr_median_pct": 8.896573614284799,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 3,
+          "samples": 62,
+          "trailing_apr_pct": 8.572091726036227,
+          "forward_apr_pct": 9.046604004838098,
+          "forward_apr_median_pct": 8.44950414642847,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 4,
+          "samples": 50,
+          "trailing_apr_pct": 9.857539409284986,
+          "forward_apr_pct": 10.094243723856481,
+          "forward_apr_median_pct": 8.785497335714005,
+          "forward_negative_share": 0.0
+        },
+        {
+          "quintile": 5,
+          "samples": 52,
+          "trailing_apr_pct": 16.328160496290415,
+          "forward_apr_pct": 10.569141241345239,
+          "forward_apr_median_pct": 9.695664203570427,
+          "forward_negative_share": 0.0
+        }
+      ],
+      "q5_minus_q1_forward_apr_pp": 0.2864597478934279,
+      "monotone_nondecreasing": false,
+      "quintile_spearman": -0.09999999999999999,
+      "trail_fwd_corr": 0.1084496690188923
+    }
+  },
+  "basket": {
+    "label": "BASKET",
+    "samples_total": 267,
+    "samples_assigned": 237,
+    "quintiles": [
+      {
+        "quintile": 1,
+        "samples": 14,
+        "trailing_apr_pct": 1.19056538010206,
+        "forward_apr_pct": 6.390714656802474,
+        "forward_apr_median_pct": 7.08888243571394,
+        "forward_negative_share": 0.0
+      },
+      {
+        "quintile": 2,
+        "samples": 22,
+        "trailing_apr_pct": 5.238831640367847,
+        "forward_apr_pct": 7.270366519047455,
+        "forward_apr_median_pct": 6.940916476190422,
+        "forward_negative_share": 0.0
+      },
+      {
+        "quintile": 3,
+        "samples": 40,
+        "trailing_apr_pct": 6.29477576065461,
+        "forward_apr_pct": 8.358550539464018,
+        "forward_apr_median_pct": 8.297389788094934,
+        "forward_negative_share": 0.0
+      },
+      {
+        "quintile": 4,
+        "samples": 79,
+        "trailing_apr_pct": 8.100900620765197,
+        "forward_apr_pct": 8.36232764433371,
+        "forward_apr_median_pct": 7.246847657142923,
+        "forward_negative_share": 0.0
+      },
+      {
+        "quintile": 5,
+        "samples": 82,
+        "trailing_apr_pct": 10.279520333797537,
+        "forward_apr_pct": 8.264667828483963,
+        "forward_apr_median_pct": 8.918422948808882,
+        "forward_negative_share": 0.0
+      }
+    ],
+    "q5_minus_q1_forward_apr_pp": 1.8739531716814897,
+    "monotone_nondecreasing": false,
+    "quintile_spearman": 0.7,
+    "trail_fwd_corr": 0.4320610769265337
+  },
+  "gate": {
+    "basket_q5_minus_q1_forward_apr_pp": 1.8739531716814897,
+    "min_q5_minus_q1_pp": 2.0,
+    "basket_q5_gt_q3_gt_q1": false,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}

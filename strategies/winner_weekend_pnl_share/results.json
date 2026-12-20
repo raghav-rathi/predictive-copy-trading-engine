@@ -1,0 +1,590 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797775200000
+  },
+  "bars": {
+    "BTC": 6736,
+    "ETH": 6736,
+    "HYPE": 6734
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6572.141821411811,
+          "gross_pnl_usd": 8274.53378722461,
+          "total_fees_usd": 1702.3919658127977,
+          "sharpe": 2.0686213333672803,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 27.730556208488654,
+          "profit_factor": 1.5711665892143667,
+          "end_equity": 36572.14182141182
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8109962919164697,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 10113.48437761658,
+        "gross_pnl_usd": 12718.075149609856,
+        "total_fees_usd": 2604.590771993278,
+        "sharpe": 2.5992575634779223,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 28.249956362057485,
+        "profit_factor": 1.5628217320675362,
+        "end_equity": 70113.48437761658
+      },
+      "analysis": {
+        "trades": 358,
+        "total_net_pnl_usd": 10113.48437761658,
+        "weekend": {
+          "trades": 27,
+          "trade_share": 0.07541899441340782,
+          "net_pnl_usd": 98.57008928695608,
+          "net_share": 0.009746402486675501,
+          "gross_pnl_usd": 385.1139242990489,
+          "fees_usd": 286.54383501209315,
+          "expectancy_usd": 3.65074404766504,
+          "win_rate": 0.4074074074074074,
+          "profit_factor": 1.0671378603450556
+        },
+        "weekday": {
+          "trades": 331,
+          "trade_share": 0.9245810055865922,
+          "net_pnl_usd": 10014.914288329626,
+          "net_share": 0.9902535975133248,
+          "gross_pnl_usd": 12332.961225310808,
+          "fees_usd": 2318.0469369811844,
+          "expectancy_usd": 30.256538635436936,
+          "win_rate": 0.42900302114803623,
+          "profit_factor": 1.60692494102019
+        },
+        "by_weekday": {
+          "Mon": {
+            "trades": 118,
+            "trade_share": 0.329608938547486,
+            "net_pnl_usd": -1146.4628363270522,
+            "net_share": -0.11335982669478709,
+            "gross_pnl_usd": -125.15058559584566,
+            "fees_usd": 1021.3122507312069,
+            "expectancy_usd": -9.71578674853434,
+            "win_rate": 0.3474576271186441,
+            "profit_factor": 0.8287422315681512
+          },
+          "Tue": {
+            "trades": 36,
+            "trade_share": 0.1005586592178771,
+            "net_pnl_usd": 4232.49184059676,
+            "net_share": 0.4184998643953234,
+            "gross_pnl_usd": 4455.657553603302,
+            "fees_usd": 223.1657130065405,
+            "expectancy_usd": 117.56921779435444,
+            "win_rate": 0.5833333333333334,
+            "profit_factor": 4.900153804297511
+          },
+          "Wed": {
+            "trades": 24,
+            "trade_share": 0.0670391061452514,
+            "net_pnl_usd": 751.4255737241637,
+            "net_share": 0.07429937553344501,
+            "gross_pnl_usd": 914.7856288037906,
+            "fees_usd": 163.36005507962744,
+            "expectancy_usd": 31.309398905173484,
+            "win_rate": 0.2916666666666667,
+            "profit_factor": 1.4509914360047977
+          },
+          "Thu": {
+            "trades": 89,
+            "trade_share": 0.24860335195530725,
+            "net_pnl_usd": -1747.07830625705,
+            "net_share": -0.17274741731185425,
+            "gross_pnl_usd": -1194.409258813877,
+            "fees_usd": 552.669047443173,
+            "expectancy_usd": -19.630093328730897,
+            "win_rate": 0.3146067415730337,
+            "profit_factor": 0.6970026995787258
+          },
+          "Fri": {
+            "trades": 64,
+            "trade_share": 0.1787709497206704,
+            "net_pnl_usd": 7924.538016592804,
+            "net_share": 0.7835616015911976,
+            "gross_pnl_usd": 8282.07788731344,
+            "fees_usd": 357.53987072063717,
+            "expectancy_usd": 123.82090650926256,
+            "win_rate": 0.703125,
+            "profit_factor": 7.146177865692922
+          },
+          "Sat": {
+            "trades": 7,
+            "trade_share": 0.019553072625698324,
+            "net_pnl_usd": 456.5465751129073,
+            "net_share": 0.045142362223186676,
+            "gross_pnl_usd": 509.8331561051009,
+            "fees_usd": 53.28658099219359,
+            "expectancy_usd": 65.2209393018439,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 2.3018581989833176
+          },
+          "Sun": {
+            "trades": 20,
+            "trade_share": 0.055865921787709494,
+            "net_pnl_usd": -357.9764858259514,
+            "net_share": -0.03539595973651119,
+            "gross_pnl_usd": -124.71923180605185,
+            "fees_usd": 233.25725401989953,
+            "expectancy_usd": -17.89882429129757,
+            "win_rate": 0.35,
+            "profit_factor": 0.6796590915521785
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "weekend": {
+              "trades": 0,
+              "trade_share": 0.0,
+              "net_pnl_usd": 0.0,
+              "net_share": 0.0,
+              "gross_pnl_usd": 0.0,
+              "fees_usd": 0.0,
+              "expectancy_usd": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0
+            },
+            "weekday": {
+              "trades": 237,
+              "trade_share": 1.0,
+              "net_pnl_usd": 6572.141821411811,
+              "net_share": 1.0,
+              "gross_pnl_usd": 8274.53378722461,
+              "fees_usd": 1702.3919658127977,
+              "expectancy_usd": 27.730556208488654,
+              "win_rate": 0.4345991561181435,
+              "profit_factor": 1.5711665892143667
+            }
+          },
+          "hammer": {
+            "weekend": {
+              "trades": 27,
+              "trade_share": 0.2231404958677686,
+              "net_pnl_usd": 98.57008928695608,
+              "net_share": 0.027834101819450334,
+              "gross_pnl_usd": 385.1139242990489,
+              "fees_usd": 286.54383501209315,
+              "expectancy_usd": 3.65074404766504,
+              "win_rate": 0.4074074074074074,
+              "profit_factor": 1.0671378603450556
+            },
+            "weekday": {
+              "trades": 94,
+              "trade_share": 0.7768595041322314,
+              "net_pnl_usd": 3442.7724669178133,
+              "net_share": 0.9721658981805495,
+              "gross_pnl_usd": 4058.4274380862003,
+              "fees_usd": 615.6549711683873,
+              "expectancy_usd": 36.62523900976397,
+              "win_rate": 0.4148936170212766,
+              "profit_factor": 1.6893055673161304
+            }
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "weekend": {
+              "trades": 7,
+              "trade_share": 0.0603448275862069,
+              "net_pnl_usd": 116.4534359595078,
+              "net_share": 0.06592072488131456,
+              "gross_pnl_usd": 219.3027369269689,
+              "fees_usd": 102.84930096746115,
+              "expectancy_usd": 16.636205137072544,
+              "win_rate": 0.42857142857142855,
+              "profit_factor": 1.3730070452591665
+            },
+            "weekday": {
+              "trades": 109,
+              "trade_share": 0.9396551724137931,
+              "net_pnl_usd": 1650.1144555370383,
+              "net_share": 0.9340792751186853,
+              "gross_pnl_usd": 2623.019830888111,
+              "fees_usd": 972.9053753510724,
+              "expectancy_usd": 15.138664729697599,
+              "win_rate": 0.3853211009174312,
+              "profit_factor": 1.2877713058099185
+            }
+          },
+          "ETH": {
+            "weekend": {
+              "trades": 14,
+              "trade_share": 0.11666666666666667,
+              "net_pnl_usd": -308.76316609210414,
+              "net_share": -0.04971395267958718,
+              "gross_pnl_usd": -154.2286334186319,
+              "fees_usd": 154.53453267347226,
+              "expectancy_usd": -22.054511863721725,
+              "win_rate": 0.2857142857142857,
+              "profit_factor": 0.6938736337752536
+            },
+            "weekday": {
+              "trades": 106,
+              "trade_share": 0.8833333333333333,
+              "net_pnl_usd": 6519.558112977992,
+              "net_share": 1.0497139526795873,
+              "gross_pnl_usd": 7352.258736711426,
+              "fees_usd": 832.7006237334339,
+              "expectancy_usd": 61.50526521677351,
+              "win_rate": 0.5188679245283019,
+              "profit_factor": 2.371224020475013
+            }
+          },
+          "HYPE": {
+            "weekend": {
+              "trades": 6,
+              "trade_share": 0.04918032786885246,
+              "net_pnl_usd": 290.8798194195523,
+              "net_share": 0.13617194250278472,
+              "gross_pnl_usd": 320.03982079071204,
+              "fees_usd": 29.160001371159733,
+              "expectancy_usd": 48.47996990325871,
+              "win_rate": 0.6666666666666666,
+              "profit_factor": 2.9739497942612454
+            },
+            "weekday": {
+              "trades": 116,
+              "trade_share": 0.9508196721311475,
+              "net_pnl_usd": 1845.2417198145956,
+              "net_share": 0.8638280574972156,
+              "gross_pnl_usd": 2357.682657711274,
+              "fees_usd": 512.4409378966786,
+              "expectancy_usd": 15.907256205298237,
+              "win_rate": 0.3879310344827586,
+              "profit_factor": 1.3069057843720358
+            }
+          }
+        },
+        "gate": {
+          "weekend_trades": 27,
+          "weekend_expectancy_usd": 3.65074404766504,
+          "min_weekend_expectancy_usd": 0.0,
+          "weekend_trade_share": 0.07541899441340782,
+          "weekend_trade_share_band": [
+            0.15,
+            0.4
+          ],
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 237,
+          "win_rate": 0.4345991561181435,
+          "net_pnl_usd": 6162.185521710342,
+          "gross_pnl_usd": 8230.332133016085,
+          "total_fees_usd": 2068.146611305743,
+          "sharpe": 1.9502674535174434,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 26.00078279202676,
+          "profit_factor": 1.5289271704580498,
+          "end_equity": 36162.185521710344
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7081729130181298,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 358,
+        "win_rate": 0.4273743016759777,
+        "net_pnl_usd": 9495.755707790579,
+        "gross_pnl_usd": 12663.002318508978,
+        "total_fees_usd": 3167.2466107183977,
+        "sharpe": 2.4494853327684383,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 26.524457284331223,
+        "profit_factor": 1.5214197048566345,
+        "end_equity": 69495.75570779058
+      },
+      "analysis": {
+        "trades": 358,
+        "total_net_pnl_usd": 9495.755707790579,
+        "weekend": {
+          "trades": 27,
+          "trade_share": 0.07541899441340782,
+          "net_pnl_usd": 35.52952729683252,
+          "net_share": 0.0037416218772017397,
+          "gross_pnl_usd": 384.680969540243,
+          "fees_usd": 349.15144224341043,
+          "expectancy_usd": 1.3159084184012044,
+          "win_rate": 0.4074074074074074,
+          "profit_factor": 1.0235959778536843
+        },
+        "weekday": {
+          "trades": 331,
+          "trade_share": 0.9245810055865922,
+          "net_pnl_usd": 9460.226180493746,
+          "net_share": 0.9962583781227983,
+          "gross_pnl_usd": 12278.321348968733,
+          "fees_usd": 2818.095168474987,
+          "expectancy_usd": 28.580743747715246,
+          "win_rate": 0.42900302114803623,
+          "profit_factor": 1.5662906157969563
+        },
+        "by_weekday": {
+          "Mon": {
+            "trades": 118,
+            "trade_share": 0.329608938547486,
+            "net_pnl_usd": -1353.221112714421,
+            "net_share": -0.14250799560947017,
+            "gross_pnl_usd": -112.39486325078872,
+            "fees_usd": 1240.826249463632,
+            "expectancy_usd": -11.467975531478144,
+            "win_rate": 0.3474576271186441,
+            "profit_factor": 0.8006790596572418
+          },
+          "Tue": {
+            "trades": 36,
+            "trade_share": 0.1005586592178771,
+            "net_pnl_usd": 4175.980576573788,
+            "net_share": 0.43977337929488847,
+            "gross_pnl_usd": 4447.996101754935,
+            "fees_usd": 272.01552518114727,
+            "expectancy_usd": 115.999460460383,
+            "win_rate": 0.5833333333333334,
+            "profit_factor": 4.781826363823295
+          },
+          "Wed": {
+            "trades": 24,
+            "trade_share": 0.0670391061452514,
+            "net_pnl_usd": 713.7040406103473,
+            "net_share": 0.07516032031287462,
+            "gross_pnl_usd": 912.5554125901299,
+            "fees_usd": 198.8513719797821,
+            "expectancy_usd": 29.73766835876447,
+            "win_rate": 0.2916666666666667,
+            "profit_factor": 1.423735726993845
+          },
+          "Thu": {
+            "trades": 89,
+            "trade_share": 0.24860335195530725,
+            "net_pnl_usd": -1872.2023316703896,
+            "net_share": -0.19716201525007468,
+            "gross_pnl_usd": -1200.5356884612393,
+            "fees_usd": 671.6666432091504,
+            "expectancy_usd": -21.035981254723477,
+            "win_rate": 0.3146067415730337,
+            "profit_factor": 0.6782716377659052
+          },
+          "Fri": {
+            "trades": 64,
+            "trade_share": 0.1787709497206704,
+            "net_pnl_usd": 7795.96500769442,
+            "net_share": 0.8209946893745799,
+            "gross_pnl_usd": 8230.700386335697,
+            "fees_usd": 434.7353786412753,
+            "expectancy_usd": 121.81195324522531,
+            "win_rate": 0.703125,
+            "profit_factor": 6.956998638836181
+          },
+          "Sat": {
+            "trades": 7,
+            "trade_share": 0.019553072625698324,
+            "net_pnl_usd": 444.58581176378055,
+            "net_share": 0.04681942390314761,
+            "gross_pnl_usd": 509.57788361213653,
+            "fees_usd": 64.9920718483559,
+            "expectancy_usd": 63.512258823397225,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 2.251884324729774
+          },
+          "Sun": {
+            "trades": 20,
+            "trade_share": 0.055865921787709494,
+            "net_pnl_usd": -409.0562844669481,
+            "net_share": -0.043077802025945876,
+            "gross_pnl_usd": -124.89691407189355,
+            "fees_usd": 284.1593703950545,
+            "expectancy_usd": -20.452814223347406,
+            "win_rate": 0.35,
+            "profit_factor": 0.6444880057345928
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "weekend": {
+              "trades": 0,
+              "trade_share": 0.0,
+              "net_pnl_usd": 0.0,
+              "net_share": 0.0,
+              "gross_pnl_usd": 0.0,
+              "fees_usd": 0.0,
+              "expectancy_usd": 0.0,
+              "win_rate": 0.0,
+              "profit_factor": 0.0
+            },
+            "weekday": {
+              "trades": 237,
+              "trade_share": 1.0,
+              "net_pnl_usd": 6162.185521710342,
+              "net_share": 1.0,
+              "gross_pnl_usd": 8230.332133016085,
+              "fees_usd": 2068.146611305743,
+              "expectancy_usd": 26.00078279202676,
+              "win_rate": 0.4345991561181435,
+              "profit_factor": 1.5289271704580498
+            }
+          },
+          "hammer": {
+            "weekend": {
+              "trades": 27,
+              "trade_share": 0.2231404958677686,
+              "net_pnl_usd": 35.52952729683252,
+              "net_share": 0.010658100868909483,
+              "gross_pnl_usd": 384.680969540243,
+              "fees_usd": 349.15144224341043,
+              "expectancy_usd": 1.3159084184012044,
+              "win_rate": 0.4074074074074074,
+              "profit_factor": 1.0235959778536843
+            },
+            "weekday": {
+              "trades": 94,
+              "trade_share": 0.7768595041322314,
+              "net_pnl_usd": 3298.0406587834036,
+              "net_share": 0.9893418991310903,
+              "gross_pnl_usd": 4047.9892159526476,
+              "fees_usd": 749.948557169244,
+              "expectancy_usd": 35.085538923227695,
+              "win_rate": 0.4148936170212766,
+              "profit_factor": 1.652398463240097
+            }
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "weekend": {
+              "trades": 7,
+              "trade_share": 0.0603448275862069,
+              "net_pnl_usd": 93.55585081141265,
+              "net_share": 0.061686268956667296,
+              "gross_pnl_usd": 218.85404093765243,
+              "fees_usd": 125.29819012623977,
+              "expectancy_usd": 13.365121544487522,
+              "win_rate": 0.42857142857142855,
+              "profit_factor": 1.2869139894387134
+            },
+            "weekday": {
+              "trades": 109,
+              "trade_share": 0.9396551724137931,
+              "net_pnl_usd": 1423.08395240205,
+              "net_share": 0.9383137310433324,
+              "gross_pnl_usd": 2604.386441842568,
+              "fees_usd": 1181.3024894405169,
+              "expectancy_usd": 13.055816077083028,
+              "win_rate": 0.3853211009174312,
+              "profit_factor": 1.2442080830052746
+            }
+          },
+          "ETH": {
+            "weekend": {
+              "trades": 14,
+              "trade_share": 0.11666666666666667,
+              "net_pnl_usd": -342.60336425209044,
+              "net_share": -0.05741792231170857,
+              "gross_pnl_usd": -154.33998719575317,
+              "fees_usd": 188.26337705633722,
+              "expectancy_usd": -24.471668875149316,
+              "win_rate": 0.2857142857142857,
+              "profit_factor": 0.6674662456021001
+            },
+            "weekday": {
+              "trades": 106,
+              "trade_share": 0.8833333333333333,
+              "net_pnl_usd": 6309.440032290623,
+              "net_share": 1.0574179223117088,
+              "gross_pnl_usd": 7321.872808539309,
+              "fees_usd": 1012.4327762486855,
+              "expectancy_usd": 59.52301917255305,
+              "win_rate": 0.5188679245283019,
+              "profit_factor": 2.3099619625295404
+            }
+          },
+          "HYPE": {
+            "weekend": {
+              "trades": 6,
+              "trade_share": 0.04918032786885246,
+              "net_pnl_usd": 284.57704073751023,
+              "net_share": 0.1414202539936876,
+              "gross_pnl_usd": 320.16691579834367,
+              "fees_usd": 35.58987506083341,
+              "expectancy_usd": 47.42950678958504,
+              "win_rate": 0.6666666666666666,
+              "profit_factor": 2.9049613217360304
+            },
+            "weekday": {
+              "trades": 116,
+              "trade_share": 0.9508196721311475,
+              "net_pnl_usd": 1727.7021958010728,
+              "net_share": 0.8585797460063122,
+              "gross_pnl_usd": 2352.0620985868572,
+              "fees_usd": 624.3599027857845,
+              "expectancy_usd": 14.893984446560973,
+              "win_rate": 0.3879310344827586,
+              "profit_factor": 1.2850168335505592
+            }
+          }
+        },
+        "gate": {
+          "weekend_trades": 27,
+          "weekend_expectancy_usd": 1.3159084184012044,
+          "min_weekend_expectancy_usd": 0.0,
+          "weekend_trade_share": 0.07541899441340782,
+          "weekend_trade_share_band": [
+            0.15,
+            0.4
+          ],
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "weekend_trades": 27,
+    "weekend_expectancy_usd": 3.65074404766504,
+    "min_weekend_expectancy_usd": 0.0,
+    "weekend_trade_share": 0.07541899441340782,
+    "weekend_trade_share_band": [
+      0.15,
+      0.4
+    ],
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
