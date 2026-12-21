@@ -1,0 +1,397 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797861600000
+  },
+  "bars": {
+    "BTC": 6760,
+    "ETH": 6760,
+    "HYPE": 6758
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9626902544647056,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.807777921997976,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.507919315595055,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834065,
+        "n_resamples": 4000,
+        "seed": 72,
+        "pooled": {
+          "mean_usd": 27.0225903679614,
+          "std_usd": 176.58913709845518,
+          "blocks": {
+            "1": {
+              "block_length": 1,
+              "ci95_lo_usd": 9.861171528798325,
+              "ci95_hi_usd": 46.061483532507424,
+              "ci95_width_usd": 36.2003120037091,
+              "bootstrap_se_usd": 9.27030033703949,
+              "frac_means_le_zero": 0.0015,
+              "width_ratio_vs_iid": 1.0
+            },
+            "5": {
+              "block_length": 5,
+              "ci95_lo_usd": 4.650425068594588,
+              "ci95_hi_usd": 51.84796300242306,
+              "ci95_width_usd": 47.19753793382847,
+              "bootstrap_se_usd": 11.996964723896763,
+              "frac_means_le_zero": 0.00875,
+              "width_ratio_vs_iid": 1.3037881532344966
+            },
+            "10": {
+              "block_length": 10,
+              "ci95_lo_usd": 7.020409566522259,
+              "ci95_hi_usd": 50.92085502578343,
+              "ci95_width_usd": 43.90044545926117,
+              "bootstrap_se_usd": 11.125167263023231,
+              "frac_means_le_zero": 0.00575,
+              "width_ratio_vs_iid": 1.2127090356227623
+            },
+            "20": {
+              "block_length": 20,
+              "ci95_lo_usd": 7.594920446395485,
+              "ci95_hi_usd": 47.89887591582583,
+              "ci95_width_usd": 40.30395546943035,
+              "bootstrap_se_usd": 10.251295554760533,
+              "frac_means_le_zero": 0.00475,
+              "width_ratio_vs_iid": 1.1133593397012929
+            }
+          },
+          "trades": 361
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "mean_usd": 25.890885694288727,
+            "std_usd": 163.76114364126522,
+            "blocks": {
+              "1": {
+                "block_length": 1,
+                "ci95_lo_usd": 5.29197781121582,
+                "ci95_hi_usd": 46.86579229341029,
+                "ci95_width_usd": 41.573814482194464,
+                "bootstrap_se_usd": 10.535108571433373,
+                "frac_means_le_zero": 0.004,
+                "width_ratio_vs_iid": 1.0
+              },
+              "5": {
+                "block_length": 5,
+                "ci95_lo_usd": 0.45489128894258757,
+                "ci95_hi_usd": 53.93944922084352,
+                "ci95_width_usd": 53.48455793190093,
+                "bootstrap_se_usd": 13.542113034549816,
+                "frac_means_le_zero": 0.02225,
+                "width_ratio_vs_iid": 1.2864962861372196
+              },
+              "10": {
+                "block_length": 10,
+                "ci95_lo_usd": 0.7399588576856262,
+                "ci95_hi_usd": 53.581813169727134,
+                "ci95_width_usd": 52.841854312041505,
+                "bootstrap_se_usd": 13.5901916203031,
+                "frac_means_le_zero": 0.02325,
+                "width_ratio_vs_iid": 1.2710369488629194
+              },
+              "20": {
+                "block_length": 20,
+                "ci95_lo_usd": -0.3629386224074572,
+                "ci95_hi_usd": 49.791677959111624,
+                "ci95_width_usd": 50.15461658151908,
+                "bootstrap_se_usd": 12.655138570164613,
+                "frac_means_le_zero": 0.02675,
+                "width_ratio_vs_iid": 1.2063992011846703
+              }
+            },
+            "trades": 240
+          },
+          "hammer": {
+            "mean_usd": 29.267293852931974,
+            "std_usd": 200.32869098328501,
+            "blocks": {
+              "1": {
+                "block_length": 1,
+                "ci95_lo_usd": -3.176445229152311,
+                "ci95_hi_usd": 68.06754906039679,
+                "ci95_width_usd": 71.2439942895491,
+                "bootstrap_se_usd": 17.85852624732359,
+                "frac_means_le_zero": 0.0395,
+                "width_ratio_vs_iid": 1.0
+              },
+              "5": {
+                "block_length": 5,
+                "ci95_lo_usd": -0.39985035106040656,
+                "ci95_hi_usd": 63.763811511706606,
+                "ci95_width_usd": 64.16366186276701,
+                "bootstrap_se_usd": 16.30376385246433,
+                "frac_means_le_zero": 0.0265,
+                "width_ratio_vs_iid": 0.9006185363778697
+              },
+              "10": {
+                "block_length": 10,
+                "ci95_lo_usd": 5.399420585687643,
+                "ci95_hi_usd": 65.67554144546004,
+                "ci95_width_usd": 60.2761208597724,
+                "bootstrap_se_usd": 15.618287490384938,
+                "frac_means_le_zero": 0.0125,
+                "width_ratio_vs_iid": 0.8460519579348517
+              },
+              "20": {
+                "block_length": 20,
+                "ci95_lo_usd": 6.725558847446786,
+                "ci95_hi_usd": 61.78320830699156,
+                "ci95_width_usd": 55.05764945954478,
+                "bootstrap_se_usd": 13.991858208209857,
+                "frac_means_le_zero": 0.00475,
+                "width_ratio_vs_iid": 0.7728040799590777
+              }
+            },
+            "trades": 121
+          }
+        },
+        "gate": {
+          "gate_block_length": 10,
+          "pooled_ci95_lo_usd": 7.020409566522259,
+          "pooled_ci95_hi_usd": 50.92085502578343,
+          "pooled_iid_ci95_lo_usd": 9.861171528798325,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8439871866326718,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.705137398325351,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.35812603221489,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "n_resamples": 4000,
+        "seed": 72,
+        "pooled": {
+          "mean_usd": 25.313067944344084,
+          "std_usd": 175.7379787371974,
+          "blocks": {
+            "1": {
+              "block_length": 1,
+              "ci95_lo_usd": 8.271516471956225,
+              "ci95_hi_usd": 44.31682756119388,
+              "ci95_width_usd": 36.04531108923766,
+              "bootstrap_se_usd": 9.225865765786645,
+              "frac_means_le_zero": 0.00225,
+              "width_ratio_vs_iid": 1.0
+            },
+            "5": {
+              "block_length": 5,
+              "ci95_lo_usd": 3.1131705105257863,
+              "ci95_hi_usd": 49.987793278881234,
+              "ci95_width_usd": 46.87462276835545,
+              "bootstrap_se_usd": 11.934266211401436,
+              "frac_means_le_zero": 0.01275,
+              "width_ratio_vs_iid": 1.3004360720402046
+            },
+            "10": {
+              "block_length": 10,
+              "ci95_lo_usd": 5.280522530448944,
+              "ci95_hi_usd": 49.1111252303762,
+              "ci95_width_usd": 43.83060269992726,
+              "bootstrap_se_usd": 11.077788782841479,
+              "frac_means_le_zero": 0.00775,
+              "width_ratio_vs_iid": 1.215986251066484
+            },
+            "20": {
+              "block_length": 20,
+              "ci95_lo_usd": 5.96295210390745,
+              "ci95_hi_usd": 46.01628855383648,
+              "ci95_width_usd": 40.053336449929034,
+              "bootstrap_se_usd": 10.223930571783049,
+              "frac_means_le_zero": 0.007,
+              "width_ratio_vs_iid": 1.1111940843226094
+            }
+          },
+          "trades": 361
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "mean_usd": 24.185197257616572,
+            "std_usd": 162.7522864603545,
+            "blocks": {
+              "1": {
+                "block_length": 1,
+                "ci95_lo_usd": 3.75533263480018,
+                "ci95_hi_usd": 44.97391322246228,
+                "ci95_width_usd": 41.218580587662096,
+                "bootstrap_se_usd": 10.472266743173224,
+                "frac_means_le_zero": 0.01,
+                "width_ratio_vs_iid": 1.0
+              },
+              "5": {
+                "block_length": 5,
+                "ci95_lo_usd": -1.1525890212553536,
+                "ci95_hi_usd": 52.010972322252805,
+                "ci95_width_usd": 53.16356134350816,
+                "bootstrap_se_usd": 13.460595324324494,
+                "frac_means_le_zero": 0.03075,
+                "width_ratio_vs_iid": 1.2897960236753407
+              },
+              "10": {
+                "block_length": 10,
+                "ci95_lo_usd": -0.8813590448830463,
+                "ci95_hi_usd": 51.75892687357593,
+                "ci95_width_usd": 52.64028591845898,
+                "bootstrap_se_usd": 13.525664471119388,
+                "frac_means_le_zero": 0.03075,
+                "width_ratio_vs_iid": 1.2771008891610336
+              },
+              "20": {
+                "block_length": 20,
+                "ci95_lo_usd": -2.0244030527815804,
+                "ci95_hi_usd": 48.1001909896031,
+                "ci95_width_usd": 50.12459404238468,
+                "bootstrap_se_usd": 12.632808500333372,
+                "frac_means_le_zero": 0.03525,
+                "width_ratio_vs_iid": 1.216067931688759
+              }
+            },
+            "trades": 240
+          },
+          "hammer": {
+            "mean_usd": 27.55016682710939,
+            "std_usd": 199.71991238794723,
+            "blocks": {
+              "1": {
+                "block_length": 1,
+                "ci95_lo_usd": -4.850917748480087,
+                "ci95_hi_usd": 66.26748607579718,
+                "ci95_width_usd": 71.11840382427727,
+                "bootstrap_se_usd": 17.803211240961932,
+                "frac_means_le_zero": 0.05175,
+                "width_ratio_vs_iid": 1.0
+              },
+              "5": {
+                "block_length": 5,
+                "ci95_lo_usd": -2.033286204313771,
+                "ci95_hi_usd": 61.95764175049367,
+                "ci95_width_usd": 63.99092795480744,
+                "bootstrap_se_usd": 16.23095801111975,
+                "frac_means_le_zero": 0.0335,
+                "width_ratio_vs_iid": 0.8997801485100716
+              },
+              "10": {
+                "block_length": 10,
+                "ci95_lo_usd": 3.827911683474641,
+                "ci95_hi_usd": 63.64038903983473,
+                "ci95_width_usd": 59.81247735636009,
+                "bootstrap_se_usd": 15.549930543690534,
+                "frac_means_le_zero": 0.015,
+                "width_ratio_vs_iid": 0.8410267123563065
+              },
+              "20": {
+                "block_length": 20,
+                "ci95_lo_usd": 4.97512735732926,
+                "ci95_hi_usd": 59.82541935839825,
+                "ci95_width_usd": 54.85029200106899,
+                "bootstrap_se_usd": 13.92609555491396,
+                "frac_means_le_zero": 0.00825,
+                "width_ratio_vs_iid": 0.7712531363414131
+              }
+            },
+            "trades": 121
+          }
+        },
+        "gate": {
+          "gate_block_length": 10,
+          "pooled_ci95_lo_usd": 5.280522530448944,
+          "pooled_ci95_hi_usd": 49.1111252303762,
+          "pooled_iid_ci95_lo_usd": 8.271516471956225,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "gate_block_length": 10,
+    "pooled_ci95_lo_usd": 7.020409566522259,
+    "pooled_ci95_hi_usd": 50.92085502578343,
+    "pooled_iid_ci95_lo_usd": 9.861171528798325,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
