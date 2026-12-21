@@ -1,0 +1,997 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797861600000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6760,
+      "apr_pct": 6.1611379629585805,
+      "net_income_usd": 475.4485460000001,
+      "slots": {
+        "0": {
+          "hours": 282,
+          "mean_rate": 6.57561205673759e-06,
+          "slot_apr_pct": 5.760236161702129,
+          "apr_contribution_pct": 0.24000984007092205,
+          "net_income_usd": 18.543226000000004,
+          "share_of_net": 0.03900154108369069,
+          "positive_hour_share": 0.7801418439716312
+        },
+        "1": {
+          "hours": 282,
+          "mean_rate": 7.118124113475179e-06,
+          "slot_apr_pct": 6.235476723404257,
+          "apr_contribution_pct": 0.25981153014184405,
+          "net_income_usd": 20.073110000000003,
+          "share_of_net": 0.04221931094095722,
+          "positive_hour_share": 0.8297872340425532
+        },
+        "2": {
+          "hours": 282,
+          "mean_rate": 7.410583333333334e-06,
+          "slot_apr_pct": 6.491671,
+          "apr_contribution_pct": 0.27048629166666666,
+          "net_income_usd": 20.897845,
+          "share_of_net": 0.043953957112322306,
+          "positive_hour_share": 0.8439716312056738
+        },
+        "3": {
+          "hours": 282,
+          "mean_rate": 6.9689099290780145e-06,
+          "slot_apr_pct": 6.104765097872341,
+          "apr_contribution_pct": 0.2543652124113475,
+          "net_income_usd": 19.652326000000002,
+          "share_of_net": 0.04133428562425344,
+          "positive_hour_share": 0.8262411347517731
+        },
+        "4": {
+          "hours": 282,
+          "mean_rate": 7.388286524822695e-06,
+          "slot_apr_pct": 6.472138995744681,
+          "apr_contribution_pct": 0.26967245815602836,
+          "net_income_usd": 20.834968,
+          "share_of_net": 0.04382170936326725,
+          "positive_hour_share": 0.8262411347517731
+        },
+        "5": {
+          "hours": 282,
+          "mean_rate": 7.7550890070922e-06,
+          "slot_apr_pct": 6.793457970212767,
+          "apr_contribution_pct": 0.2830607487588653,
+          "net_income_usd": 21.869351,
+          "share_of_net": 0.045997303354882904,
+          "positive_hour_share": 0.851063829787234
+        },
+        "6": {
+          "hours": 282,
+          "mean_rate": 7.24608120567376e-06,
+          "slot_apr_pct": 6.3475671361702135,
+          "apr_contribution_pct": 0.26448196400709223,
+          "net_income_usd": 20.433949000000002,
+          "share_of_net": 0.04297825531682244,
+          "positive_hour_share": 0.8439716312056738
+        },
+        "7": {
+          "hours": 282,
+          "mean_rate": 7.343559219858157e-06,
+          "slot_apr_pct": 6.4329578765957445,
+          "apr_contribution_pct": 0.2680399115248227,
+          "net_income_usd": 20.708837000000003,
+          "share_of_net": 0.04355642092972138,
+          "positive_hour_share": 0.8581560283687943
+        },
+        "8": {
+          "hours": 282,
+          "mean_rate": 6.866218794326242e-06,
+          "slot_apr_pct": 6.014807663829788,
+          "apr_contribution_pct": 0.2506169859929078,
+          "net_income_usd": 19.362737000000003,
+          "share_of_net": 0.04072519973591422,
+          "positive_hour_share": 0.8262411347517731
+        },
+        "9": {
+          "hours": 282,
+          "mean_rate": 6.7061890070921986e-06,
+          "slot_apr_pct": 5.874621570212766,
+          "apr_contribution_pct": 0.24477589875886524,
+          "net_income_usd": 18.911453,
+          "share_of_net": 0.03977602447016422,
+          "positive_hour_share": 0.8262411347517731
+        },
+        "10": {
+          "hours": 282,
+          "mean_rate": 6.954809574468086e-06,
+          "slot_apr_pct": 6.092413187234043,
+          "apr_contribution_pct": 0.2538505494680851,
+          "net_income_usd": 19.612563,
+          "share_of_net": 0.04125065302019033,
+          "positive_hour_share": 0.7978723404255319
+        },
+        "11": {
+          "hours": 282,
+          "mean_rate": 6.525767730496455e-06,
+          "slot_apr_pct": 5.7165725319148954,
+          "apr_contribution_pct": 0.23819052216312062,
+          "net_income_usd": 18.402665000000002,
+          "share_of_net": 0.03870590236277639,
+          "positive_hour_share": 0.7836879432624113
+        },
+        "12": {
+          "hours": 282,
+          "mean_rate": 6.818148226950354e-06,
+          "slot_apr_pct": 5.972697846808511,
+          "apr_contribution_pct": 0.2488624102836879,
+          "net_income_usd": 19.227178,
+          "share_of_net": 0.0404400816066435,
+          "positive_hour_share": 0.8085106382978723
+        },
+        "13": {
+          "hours": 282,
+          "mean_rate": 7.1482326241134755e-06,
+          "slot_apr_pct": 6.261851778723404,
+          "apr_contribution_pct": 0.26091049078014183,
+          "net_income_usd": 20.158016,
+          "share_of_net": 0.042397891779439784,
+          "positive_hour_share": 0.8014184397163121
+        },
+        "14": {
+          "hours": 281,
+          "mean_rate": 7.362195373665481e-06,
+          "slot_apr_pct": 6.449283147330961,
+          "apr_contribution_pct": 0.26872013113879006,
+          "net_income_usd": 20.687769000000003,
+          "share_of_net": 0.04351210908950808,
+          "positive_hour_share": 0.8149466192170819
+        },
+        "15": {
+          "hours": 281,
+          "mean_rate": 7.5923341637010685e-06,
+          "slot_apr_pct": 6.650884727402135,
+          "apr_contribution_pct": 0.277120196975089,
+          "net_income_usd": 21.334459000000003,
+          "share_of_net": 0.04487227730421958,
+          "positive_hour_share": 0.8505338078291815
+        },
+        "16": {
+          "hours": 281,
+          "mean_rate": 7.429461209964413e-06,
+          "slot_apr_pct": 6.5082080199288255,
+          "apr_contribution_pct": 0.27117533416370104,
+          "net_income_usd": 20.876786000000003,
+          "share_of_net": 0.04390966420160216,
+          "positive_hour_share": 0.8291814946619217
+        },
+        "17": {
+          "hours": 281,
+          "mean_rate": 7.063353736654805e-06,
+          "slot_apr_pct": 6.187497873309609,
+          "apr_contribution_pct": 0.25781241138790034,
+          "net_income_usd": 19.848024000000002,
+          "share_of_net": 0.04174589273010417,
+          "positive_hour_share": 0.8185053380782918
+        },
+        "18": {
+          "hours": 281,
+          "mean_rate": 7.252255516014235e-06,
+          "slot_apr_pct": 6.352975832028471,
+          "apr_contribution_pct": 0.26470732633451954,
+          "net_income_usd": 20.378838000000002,
+          "share_of_net": 0.04286234161708846,
+          "positive_hour_share": 0.8256227758007118
+        },
+        "19": {
+          "hours": 281,
+          "mean_rate": 6.865495017793596e-06,
+          "slot_apr_pct": 6.01417363558719,
+          "apr_contribution_pct": 0.25059056814946623,
+          "net_income_usd": 19.292041000000005,
+          "share_of_net": 0.04057650646385614,
+          "positive_hour_share": 0.8185053380782918
+        },
+        "20": {
+          "hours": 281,
+          "mean_rate": 6.885325978647688e-06,
+          "slot_apr_pct": 6.031545557295375,
+          "apr_contribution_pct": 0.2513143982206406,
+          "net_income_usd": 19.347766000000004,
+          "share_of_net": 0.04069371157567911,
+          "positive_hour_share": 0.8149466192170819
+        },
+        "21": {
+          "hours": 281,
+          "mean_rate": 6.438098932384342e-06,
+          "slot_apr_pct": 5.639774664768684,
+          "apr_contribution_pct": 0.23499061103202848,
+          "net_income_usd": 18.091058,
+          "share_of_net": 0.038050506521056855,
+          "positive_hour_share": 0.800711743772242
+        },
+        "22": {
+          "hours": 282,
+          "mean_rate": 6.632459574468085e-06,
+          "slot_apr_pct": 5.810034587234043,
+          "apr_contribution_pct": 0.2420847744680851,
+          "net_income_usd": 18.703536000000003,
+          "share_of_net": 0.039338717422431654,
+          "positive_hour_share": 0.8014184397163121
+        },
+        "23": {
+          "hours": 282,
+          "mean_rate": 6.453916666666667e-06,
+          "slot_apr_pct": 5.653631,
+          "apr_contribution_pct": 0.23556795833333333,
+          "net_income_usd": 18.200045,
+          "share_of_net": 0.03827973637340769,
+          "positive_hour_share": 0.7907801418439716
+        }
+      },
+      "best_hours": [
+        5,
+        15,
+        2,
+        16
+      ],
+      "worst_hours": [
+        0,
+        11,
+        23,
+        21
+      ],
+      "best4_share_of_net": 0.17873320197302695,
+      "worst4_share_of_net": 0.15403768634093162,
+      "kruskal_wallis": {
+        "H": 15.902147675806832,
+        "df": 23,
+        "p": 0.8594255306082839,
+        "groups": 24
+      }
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6760,
+      "apr_pct": 6.157887627159765,
+      "net_income_usd": 475.1977210000001,
+      "slots": {
+        "0": {
+          "hours": 282,
+          "mean_rate": 6.269224468085107e-06,
+          "slot_apr_pct": 5.491840634042553,
+          "apr_contribution_pct": 0.2288266930851064,
+          "net_income_usd": 17.679213,
+          "share_of_net": 0.037203909485921116,
+          "positive_hour_share": 0.8120567375886525
+        },
+        "1": {
+          "hours": 282,
+          "mean_rate": 6.55603120567376e-06,
+          "slot_apr_pct": 5.743083336170214,
+          "apr_contribution_pct": 0.2392951390070922,
+          "net_income_usd": 18.488008000000004,
+          "share_of_net": 0.03890592732872134,
+          "positive_hour_share": 0.8333333333333334
+        },
+        "2": {
+          "hours": 282,
+          "mean_rate": 7.030987234042553e-06,
+          "slot_apr_pct": 6.159144817021277,
+          "apr_contribution_pct": 0.2566310340425532,
+          "net_income_usd": 19.827384000000002,
+          "share_of_net": 0.04172449303476351,
+          "positive_hour_share": 0.8156028368794326
+        },
+        "3": {
+          "hours": 282,
+          "mean_rate": 6.442407092198582e-06,
+          "slot_apr_pct": 5.643548612765958,
+          "apr_contribution_pct": 0.23514785886524825,
+          "net_income_usd": 18.167588000000002,
+          "share_of_net": 0.0382316395831368,
+          "positive_hour_share": 0.8085106382978723
+        },
+        "4": {
+          "hours": 282,
+          "mean_rate": 6.492606382978724e-06,
+          "slot_apr_pct": 5.687523191489362,
+          "apr_contribution_pct": 0.23698013297872345,
+          "net_income_usd": 18.30915,
+          "share_of_net": 0.038529540843483964,
+          "positive_hour_share": 0.8368794326241135
+        },
+        "5": {
+          "hours": 282,
+          "mean_rate": 7.073689361702127e-06,
+          "slot_apr_pct": 6.196551880851064,
+          "apr_contribution_pct": 0.25818966170212765,
+          "net_income_usd": 19.947803999999998,
+          "share_of_net": 0.04197790334099687,
+          "positive_hour_share": 0.8333333333333334
+        },
+        "6": {
+          "hours": 282,
+          "mean_rate": 6.962848581560286e-06,
+          "slot_apr_pct": 6.099455357446811,
+          "apr_contribution_pct": 0.2541439732269504,
+          "net_income_usd": 19.635233000000007,
+          "share_of_net": 0.04132013293051968,
+          "positive_hour_share": 0.8156028368794326
+        },
+        "7": {
+          "hours": 282,
+          "mean_rate": 7.384675886524823e-06,
+          "slot_apr_pct": 6.4689760765957445,
+          "apr_contribution_pct": 0.269540669858156,
+          "net_income_usd": 20.824786000000003,
+          "share_of_net": 0.04382341303358228,
+          "positive_hour_share": 0.8439716312056738
+        },
+        "8": {
+          "hours": 282,
+          "mean_rate": 7.532579787234043e-06,
+          "slot_apr_pct": 6.598539893617021,
+          "apr_contribution_pct": 0.2749391622340426,
+          "net_income_usd": 21.241875000000004,
+          "share_of_net": 0.04470112978509002,
+          "positive_hour_share": 0.8368794326241135
+        },
+        "9": {
+          "hours": 282,
+          "mean_rate": 7.298829432624115e-06,
+          "slot_apr_pct": 6.393774582978725,
+          "apr_contribution_pct": 0.2664072742907802,
+          "net_income_usd": 20.582699000000005,
+          "share_of_net": 0.043313968250281235,
+          "positive_hour_share": 0.8404255319148937
+        },
+        "10": {
+          "hours": 282,
+          "mean_rate": 7.801131205673759e-06,
+          "slot_apr_pct": 6.833790936170213,
+          "apr_contribution_pct": 0.2847412890070922,
+          "net_income_usd": 21.999190000000002,
+          "share_of_net": 0.04629481377500124,
+          "positive_hour_share": 0.851063829787234
+        },
+        "11": {
+          "hours": 282,
+          "mean_rate": 7.058354609929079e-06,
+          "slot_apr_pct": 6.183118638297874,
+          "apr_contribution_pct": 0.2576299432624114,
+          "net_income_usd": 19.904560000000004,
+          "share_of_net": 0.041886901221060355,
+          "positive_hour_share": 0.8156028368794326
+        },
+        "12": {
+          "hours": 282,
+          "mean_rate": 7.647794326241137e-06,
+          "slot_apr_pct": 6.699467829787236,
+          "apr_contribution_pct": 0.27914449290780147,
+          "net_income_usd": 21.566780000000005,
+          "share_of_net": 0.045384855707252016,
+          "positive_hour_share": 0.8439716312056738
+        },
+        "13": {
+          "hours": 282,
+          "mean_rate": 7.420128368794327e-06,
+          "slot_apr_pct": 6.500032451063831,
+          "apr_contribution_pct": 0.27083468546099293,
+          "net_income_usd": 20.924762000000005,
+          "share_of_net": 0.04403380124796516,
+          "positive_hour_share": 0.8262411347517731
+        },
+        "14": {
+          "hours": 281,
+          "mean_rate": 7.314569039145907e-06,
+          "slot_apr_pct": 6.407562478291815,
+          "apr_contribution_pct": 0.2669817699288256,
+          "net_income_usd": 20.553939,
+          "share_of_net": 0.04325344607450252,
+          "positive_hour_share": 0.8256227758007118
+        },
+        "15": {
+          "hours": 281,
+          "mean_rate": 7.859216725978649e-06,
+          "slot_apr_pct": 6.884673851957296,
+          "apr_contribution_pct": 0.28686141049822067,
+          "net_income_usd": 22.084399,
+          "share_of_net": 0.04647412650364962,
+          "positive_hour_share": 0.8612099644128114
+        },
+        "16": {
+          "hours": 281,
+          "mean_rate": 7.334641992882562e-06,
+          "slot_apr_pct": 6.425146385765124,
+          "apr_contribution_pct": 0.2677144327402135,
+          "net_income_usd": 20.610343999999998,
+          "share_of_net": 0.04337214403433554,
+          "positive_hour_share": 0.8113879003558719
+        },
+        "17": {
+          "hours": 281,
+          "mean_rate": 7.1924982206405704e-06,
+          "slot_apr_pct": 6.300628441281139,
+          "apr_contribution_pct": 0.2625261850533808,
+          "net_income_usd": 20.210920000000005,
+          "share_of_net": 0.04253160128265851,
+          "positive_hour_share": 0.8149466192170819
+        },
+        "18": {
+          "hours": 281,
+          "mean_rate": 7.2687348754448405e-06,
+          "slot_apr_pct": 6.36741175088968,
+          "apr_contribution_pct": 0.26530882295373664,
+          "net_income_usd": 20.425145,
+          "share_of_net": 0.042982413629883545,
+          "positive_hour_share": 0.8291814946619217
+        },
+        "19": {
+          "hours": 281,
+          "mean_rate": 6.8100903914590756e-06,
+          "slot_apr_pct": 5.96563918291815,
+          "apr_contribution_pct": 0.24856829928825624,
+          "net_income_usd": 19.136354000000004,
+          "share_of_net": 0.04027029835018926,
+          "positive_hour_share": 0.8149466192170819
+        },
+        "20": {
+          "hours": 281,
+          "mean_rate": 6.840769750889681e-06,
+          "slot_apr_pct": 5.99251430177936,
+          "apr_contribution_pct": 0.24968809590747337,
+          "net_income_usd": 19.222563000000005,
+          "share_of_net": 0.0404517154660344,
+          "positive_hour_share": 0.8220640569395018
+        },
+        "21": {
+          "hours": 281,
+          "mean_rate": 6.824287544483986e-06,
+          "slot_apr_pct": 5.978075888967972,
+          "apr_contribution_pct": 0.2490864953736655,
+          "net_income_usd": 19.176248,
+          "share_of_net": 0.04035425077301664,
+          "positive_hour_share": 0.8327402135231317
+        },
+        "22": {
+          "hours": 282,
+          "mean_rate": 6.438432269503546e-06,
+          "slot_apr_pct": 5.640066668085106,
+          "apr_contribution_pct": 0.2350027778368794,
+          "net_income_usd": 18.156379,
+          "share_of_net": 0.03820805150704836,
+          "positive_hour_share": 0.8156028368794326
+        },
+        "23": {
+          "hours": 282,
+          "mean_rate": 5.8590063829787235e-06,
+          "slot_apr_pct": 5.132489591489361,
+          "apr_contribution_pct": 0.21385373297872343,
+          "net_income_usd": 16.522398,
+          "share_of_net": 0.0347695228109059,
+          "positive_hour_share": 0.7872340425531915
+        }
+      },
+      "best_hours": [
+        15,
+        10,
+        12,
+        8
+      ],
+      "worst_hours": [
+        3,
+        22,
+        0,
+        23
+      ],
+      "best4_share_of_net": 0.18285492577099288,
+      "worst4_share_of_net": 0.14841312338701218,
+      "kruskal_wallis": {
+        "H": 16.379376704752488,
+        "df": 23,
+        "p": 0.8385535469159313,
+        "groups": 24
+      }
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6760,
+      "apr_pct": 9.70104756142012,
+      "net_income_usd": 748.6196520000002,
+      "slots": {
+        "0": {
+          "hours": 282,
+          "mean_rate": 1.1128455319148937e-05,
+          "slot_apr_pct": 9.748526859574469,
+          "apr_contribution_pct": 0.4061886191489362,
+          "net_income_usd": 31.382244000000004,
+          "share_of_net": 0.04192014451685807,
+          "positive_hour_share": 0.900709219858156
+        },
+        "1": {
+          "hours": 282,
+          "mean_rate": 1.1824025531914896e-05,
+          "slot_apr_pct": 10.35784636595745,
+          "apr_contribution_pct": 0.4315769319148937,
+          "net_income_usd": 33.34375200000001,
+          "share_of_net": 0.04454031083864734,
+          "positive_hour_share": 0.9148936170212766
+        },
+        "2": {
+          "hours": 282,
+          "mean_rate": 1.206124255319149e-05,
+          "slot_apr_pct": 10.565648476595745,
+          "apr_contribution_pct": 0.44023535319148943,
+          "net_income_usd": 34.012704,
+          "share_of_net": 0.045433891441578125,
+          "positive_hour_share": 0.8936170212765957
+        },
+        "3": {
+          "hours": 282,
+          "mean_rate": 1.1994128723404256e-05,
+          "slot_apr_pct": 10.506856761702128,
+          "apr_contribution_pct": 0.43778569840425535,
+          "net_income_usd": 33.823443000000005,
+          "share_of_net": 0.04518107814781223,
+          "positive_hour_share": 0.8936170212765957
+        },
+        "4": {
+          "hours": 282,
+          "mean_rate": 1.1539458865248227e-05,
+          "slot_apr_pct": 10.108565965957448,
+          "apr_contribution_pct": 0.4211902485815603,
+          "net_income_usd": 32.541274,
+          "share_of_net": 0.04346836729848496,
+          "positive_hour_share": 0.9042553191489362
+        },
+        "5": {
+          "hours": 282,
+          "mean_rate": 1.1543994680851065e-05,
+          "slot_apr_pct": 10.112539340425533,
+          "apr_contribution_pct": 0.4213558058510639,
+          "net_income_usd": 32.554065,
+          "share_of_net": 0.04348545341152759,
+          "positive_hour_share": 0.9290780141843972
+        },
+        "6": {
+          "hours": 282,
+          "mean_rate": 1.0755555319148937e-05,
+          "slot_apr_pct": 9.42186645957447,
+          "apr_contribution_pct": 0.3925777691489362,
+          "net_income_usd": 30.330666000000004,
+          "share_of_net": 0.04051545523680695,
+          "positive_hour_share": 0.900709219858156
+        },
+        "7": {
+          "hours": 282,
+          "mean_rate": 1.1024102836879435e-05,
+          "slot_apr_pct": 9.657114085106386,
+          "apr_contribution_pct": 0.4023797535460994,
+          "net_income_usd": 31.08797000000001,
+          "share_of_net": 0.041527055717741165,
+          "positive_hour_share": 0.9326241134751773
+        },
+        "8": {
+          "hours": 282,
+          "mean_rate": 1.1033506737588655e-05,
+          "slot_apr_pct": 9.665351902127663,
+          "apr_contribution_pct": 0.4027229959219859,
+          "net_income_usd": 31.11448900000001,
+          "share_of_net": 0.041562479580752446,
+          "positive_hour_share": 0.9397163120567376
+        },
+        "9": {
+          "hours": 282,
+          "mean_rate": 1.05622780141844e-05,
+          "slot_apr_pct": 9.252555540425535,
+          "apr_contribution_pct": 0.3855231475177306,
+          "net_income_usd": 29.785624000000006,
+          "share_of_net": 0.03978739259706209,
+          "positive_hour_share": 0.9113475177304965
+        },
+        "10": {
+          "hours": 282,
+          "mean_rate": 1.0612228014184398e-05,
+          "slot_apr_pct": 9.296311740425532,
+          "apr_contribution_pct": 0.38734632251773055,
+          "net_income_usd": 29.926483,
+          "share_of_net": 0.03997555089563691,
+          "positive_hour_share": 0.9148936170212766
+        },
+        "11": {
+          "hours": 282,
+          "mean_rate": 1.057791595744681e-05,
+          "slot_apr_pct": 9.266254378723405,
+          "apr_contribution_pct": 0.38609393244680856,
+          "net_income_usd": 29.829723,
+          "share_of_net": 0.03984629968009441,
+          "positive_hour_share": 0.9042553191489362
+        },
+        "12": {
+          "hours": 282,
+          "mean_rate": 1.0711467375886526e-05,
+          "slot_apr_pct": 9.383245421276596,
+          "apr_contribution_pct": 0.39096855921985824,
+          "net_income_usd": 30.206338000000002,
+          "share_of_net": 0.04034937891264441,
+          "positive_hour_share": 0.8936170212765957
+        },
+        "13": {
+          "hours": 282,
+          "mean_rate": 1.0275121985815603e-05,
+          "slot_apr_pct": 9.001006859574467,
+          "apr_contribution_pct": 0.3750419524822695,
+          "net_income_usd": 28.975844000000002,
+          "share_of_net": 0.03870569510510258,
+          "positive_hour_share": 0.8829787234042553
+        },
+        "14": {
+          "hours": 281,
+          "mean_rate": 1.157435231316726e-05,
+          "slot_apr_pct": 10.13913262633452,
+          "apr_contribution_pct": 0.422463859430605,
+          "net_income_usd": 32.52393,
+          "share_of_net": 0.043445199325331085,
+          "positive_hour_share": 0.9323843416370107
+        },
+        "15": {
+          "hours": 281,
+          "mean_rate": 1.032561779359431e-05,
+          "slot_apr_pct": 9.045241187188614,
+          "apr_contribution_pct": 0.3768850494661923,
+          "net_income_usd": 29.014986000000007,
+          "share_of_net": 0.038757980668132394,
+          "positive_hour_share": 0.9110320284697508
+        },
+        "16": {
+          "hours": 281,
+          "mean_rate": 1.1534114234875445e-05,
+          "slot_apr_pct": 10.10388406975089,
+          "apr_contribution_pct": 0.42099516957295374,
+          "net_income_usd": 32.410861000000004,
+          "share_of_net": 0.04329416268115814,
+          "positive_hour_share": 0.896797153024911
+        },
+        "17": {
+          "hours": 281,
+          "mean_rate": 1.0924856227758009e-05,
+          "slot_apr_pct": 9.570174055516016,
+          "apr_contribution_pct": 0.39875725231316733,
+          "net_income_usd": 30.698846000000003,
+          "share_of_net": 0.04100726706543899,
+          "positive_hour_share": 0.8754448398576512
+        },
+        "18": {
+          "hours": 281,
+          "mean_rate": 1.0683264056939503e-05,
+          "slot_apr_pct": 9.358539313879003,
+          "apr_contribution_pct": 0.38993913807829184,
+          "net_income_usd": 30.019972000000003,
+          "share_of_net": 0.040100432736168666,
+          "positive_hour_share": 0.8861209964412812
+        },
+        "19": {
+          "hours": 281,
+          "mean_rate": 1.0628897508896798e-05,
+          "slot_apr_pct": 9.310914217793595,
+          "apr_contribution_pct": 0.3879547590747331,
+          "net_income_usd": 29.867202,
+          "share_of_net": 0.03989636382134408,
+          "positive_hour_share": 0.8754448398576512
+        },
+        "20": {
+          "hours": 281,
+          "mean_rate": 1.0614444483985768e-05,
+          "slot_apr_pct": 9.298253367971533,
+          "apr_contribution_pct": 0.38742722366548055,
+          "net_income_usd": 29.82658900000001,
+          "share_of_net": 0.03984211330856166,
+          "positive_hour_share": 0.8540925266903915
+        },
+        "21": {
+          "hours": 281,
+          "mean_rate": 1.065827722419929e-05,
+          "slot_apr_pct": 9.336650848398579,
+          "apr_contribution_pct": 0.3890271186832741,
+          "net_income_usd": 29.949759000000007,
+          "share_of_net": 0.040006642785808136,
+          "positive_hour_share": 0.9074733096085409
+        },
+        "22": {
+          "hours": 282,
+          "mean_rate": 1.1146559219858158e-05,
+          "slot_apr_pct": 9.764385876595746,
+          "apr_contribution_pct": 0.40684941152482273,
+          "net_income_usd": 31.433297000000007,
+          "share_of_net": 0.04198834069613764,
+          "positive_hour_share": 0.8723404255319149
+        },
+        "23": {
+          "hours": 282,
+          "mean_rate": 1.204240815602837e-05,
+          "slot_apr_pct": 10.549149544680853,
+          "apr_contribution_pct": 0.43954789769503555,
+          "net_income_usd": 33.959591,
+          "share_of_net": 0.04536294353116981,
+          "positive_hour_share": 0.9219858156028369
+        }
+      },
+      "best_hours": [
+        2,
+        23,
+        3,
+        1
+      ],
+      "worst_hours": [
+        20,
+        9,
+        15,
+        13
+      ],
+      "best4_share_of_net": 0.1805182239592075,
+      "worst4_share_of_net": 0.15709318167885872,
+      "kruskal_wallis": {
+        "H": 11.376615479805567,
+        "df": 23,
+        "p": 0.9790069468196464,
+        "groups": 24
+      }
+    }
+  },
+  "basket": {
+    "label": "BASKET",
+    "hours": 6760,
+    "apr_pct": 7.340024383846154,
+    "net_income_usd": 1699.2659190000002,
+    "slots": {
+      "0": {
+        "hours": 282,
+        "mean_rate": 7.991097281323878e-06,
+        "slot_apr_pct": 7.000201218439717,
+        "apr_contribution_pct": 0.29167505076832156,
+        "net_income_usd": 67.60468300000001,
+        "share_of_net": 0.0397846400872823,
+        "positive_hour_share": 0.9078014184397163
+      },
+      "1": {
+        "hours": 282,
+        "mean_rate": 8.499393617021277e-06,
+        "slot_apr_pct": 7.445468808510639,
+        "apr_contribution_pct": 0.3102278670212766,
+        "net_income_usd": 71.90487,
+        "share_of_net": 0.04231525460259643,
+        "positive_hour_share": 0.8971631205673759
+      },
+      "2": {
+        "hours": 282,
+        "mean_rate": 8.834271040189127e-06,
+        "slot_apr_pct": 7.738821431205675,
+        "apr_contribution_pct": 0.3224508929669031,
+        "net_income_usd": 74.73793300000001,
+        "share_of_net": 0.04398248217911796,
+        "positive_hour_share": 0.9042553191489362
+      },
+      "3": {
+        "hours": 282,
+        "mean_rate": 8.468481914893617e-06,
+        "slot_apr_pct": 7.418390157446808,
+        "apr_contribution_pct": 0.309099589893617,
+        "net_income_usd": 71.643357,
+        "share_of_net": 0.042161356971227526,
+        "positive_hour_share": 0.8936170212765957
+      },
+      "4": {
+        "hours": 282,
+        "mean_rate": 8.473450591016549e-06,
+        "slot_apr_pct": 7.422742717730496,
+        "apr_contribution_pct": 0.30928094657210403,
+        "net_income_usd": 71.68539200000001,
+        "share_of_net": 0.042186094123623744,
+        "positive_hour_share": 0.9184397163120568
+      },
+      "5": {
+        "hours": 282,
+        "mean_rate": 8.790924349881795e-06,
+        "slot_apr_pct": 7.7008497304964525,
+        "apr_contribution_pct": 0.32086873877068556,
+        "net_income_usd": 74.37122,
+        "share_of_net": 0.04376667546169976,
+        "positive_hour_share": 0.9326241134751773
+      },
+      "6": {
+        "hours": 282,
+        "mean_rate": 8.321495035460993e-06,
+        "slot_apr_pct": 7.289629651063829,
+        "apr_contribution_pct": 0.30373456879432625,
+        "net_income_usd": 70.399848,
+        "share_of_net": 0.0414295650921014,
+        "positive_hour_share": 0.9326241134751773
+      },
+      "7": {
+        "hours": 282,
+        "mean_rate": 8.584112647754138e-06,
+        "slot_apr_pct": 7.5196826794326235,
+        "apr_contribution_pct": 0.31332011164302603,
+        "net_income_usd": 72.621593,
+        "share_of_net": 0.042737038498798965,
+        "positive_hour_share": 0.925531914893617
+      },
+      "8": {
+        "hours": 282,
+        "mean_rate": 8.47743510638298e-06,
+        "slot_apr_pct": 7.4262331531914905,
+        "apr_contribution_pct": 0.3094263813829788,
+        "net_income_usd": 71.71910100000001,
+        "share_of_net": 0.042205931513183026,
+        "positive_hour_share": 0.9290780141843972
+      },
+      "9": {
+        "hours": 282,
+        "mean_rate": 8.189098817966902e-06,
+        "slot_apr_pct": 7.173650564539007,
+        "apr_contribution_pct": 0.2989021068557919,
+        "net_income_usd": 69.279776,
+        "share_of_net": 0.040770414580415054,
+        "positive_hour_share": 0.9042553191489362
+      },
+      "10": {
+        "hours": 282,
+        "mean_rate": 8.456056264775415e-06,
+        "slot_apr_pct": 7.407505287943263,
+        "apr_contribution_pct": 0.30864605366430264,
+        "net_income_usd": 71.538236,
+        "share_of_net": 0.04209949437584171,
+        "positive_hour_share": 0.9078014184397163
+      },
+      "11": {
+        "hours": 282,
+        "mean_rate": 8.054012765957448e-06,
+        "slot_apr_pct": 7.055315182978725,
+        "apr_contribution_pct": 0.29397146595744683,
+        "net_income_usd": 68.136948,
+        "share_of_net": 0.040097872403689394,
+        "positive_hour_share": 0.9042553191489362
+      },
+      "12": {
+        "hours": 282,
+        "mean_rate": 8.392469976359339e-06,
+        "slot_apr_pct": 7.35180369929078,
+        "apr_contribution_pct": 0.30632515413711586,
+        "net_income_usd": 71.000296,
+        "share_of_net": 0.04178292238202654,
+        "positive_hour_share": 0.9078014184397163
+      },
+      "13": {
+        "hours": 282,
+        "mean_rate": 8.281160992907803e-06,
+        "slot_apr_pct": 7.254297029787235,
+        "apr_contribution_pct": 0.3022623762411348,
+        "net_income_usd": 70.05862200000001,
+        "share_of_net": 0.041228757204304294,
+        "positive_hour_share": 0.9184397163120568
+      },
+      "14": {
+        "hours": 281,
+        "mean_rate": 8.750372241992883e-06,
+        "slot_apr_pct": 7.665326083985765,
+        "apr_contribution_pct": 0.31938858683274024,
+        "net_income_usd": 73.76563800000001,
+        "share_of_net": 0.04341029686713796,
+        "positive_hour_share": 0.9359430604982206
+      },
+      "15": {
+        "hours": 281,
+        "mean_rate": 8.59238956109134e-06,
+        "slot_apr_pct": 7.526933255516015,
+        "apr_contribution_pct": 0.3136222189798339,
+        "net_income_usd": 72.43384400000001,
+        "share_of_net": 0.04262655020035155,
+        "positive_hour_share": 0.9217081850533808
+      },
+      "16": {
+        "hours": 281,
+        "mean_rate": 8.766072479240809e-06,
+        "slot_apr_pct": 7.6790794918149485,
+        "apr_contribution_pct": 0.3199616454922895,
+        "net_income_usd": 73.89799100000002,
+        "share_of_net": 0.043488185206167256,
+        "positive_hour_share": 0.9145907473309609
+      },
+      "17": {
+        "hours": 281,
+        "mean_rate": 8.393569395017793e-06,
+        "slot_apr_pct": 7.352766790035586,
+        "apr_contribution_pct": 0.30636528291814946,
+        "net_income_usd": 70.75779,
+        "share_of_net": 0.0416402101688947,
+        "positive_hour_share": 0.8932384341637011
+      },
+      "18": {
+        "hours": 281,
+        "mean_rate": 8.401418149466192e-06,
+        "slot_apr_pct": 7.359642298932384,
+        "apr_contribution_pct": 0.306651762455516,
+        "net_income_usd": 70.823955,
+        "share_of_net": 0.041679147570781123,
+        "positive_hour_share": 0.896797153024911
+      },
+      "19": {
+        "hours": 281,
+        "mean_rate": 8.101494306049823e-06,
+        "slot_apr_pct": 7.096909012099645,
+        "apr_contribution_pct": 0.29570454217081854,
+        "net_income_usd": 68.295597,
+        "share_of_net": 0.04019123566027337,
+        "positive_hour_share": 0.896797153024911
+      },
+      "20": {
+        "hours": 281,
+        "mean_rate": 8.113513404507711e-06,
+        "slot_apr_pct": 7.107437742348754,
+        "apr_contribution_pct": 0.29614323926453145,
+        "net_income_usd": 68.39691800000001,
+        "share_of_net": 0.040250861995896954,
+        "positive_hour_share": 0.896797153024911
+      },
+      "21": {
+        "hours": 281,
+        "mean_rate": 7.973554567022539e-06,
+        "slot_apr_pct": 6.984833800711744,
+        "apr_contribution_pct": 0.29103474169632265,
+        "net_income_usd": 67.217065,
+        "share_of_net": 0.03955653099872475,
+        "positive_hour_share": 0.8861209964412812
+      },
+      "22": {
+        "hours": 282,
+        "mean_rate": 8.072483687943264e-06,
+        "slot_apr_pct": 7.0714957106383,
+        "apr_contribution_pct": 0.29464565460992914,
+        "net_income_usd": 68.29321200000001,
+        "share_of_net": 0.04018983211302787,
+        "positive_hour_share": 0.8794326241134752
+      },
+      "23": {
+        "hours": 282,
+        "mean_rate": 8.118443735224586e-06,
+        "slot_apr_pct": 7.111756712056737,
+        "apr_contribution_pct": 0.29632319633569737,
+        "net_income_usd": 68.68203399999999,
+        "share_of_net": 0.04041864974283639,
+        "positive_hour_share": 0.8900709219858156
+      }
+    },
+    "best_hours": [
+      2,
+      5,
+      16,
+      14
+    ],
+    "worst_hours": [
+      22,
+      11,
+      0,
+      21
+    ],
+    "best4_share_of_net": 0.17464763971412295,
+    "worst4_share_of_net": 0.15962887560272432,
+    "kruskal_wallis": {
+      "H": 16.997190852189416,
+      "df": 23,
+      "p": 0.8093893700018717,
+      "groups": 24
+    }
+  },
+  "gate": {
+    "basket_best4_share_of_net": 0.17464763971412295,
+    "basket_best_hours_utc": [
+      2,
+      5,
+      16,
+      14
+    ],
+    "max_best4_share_of_net": 0.3,
+    "uniform_share": 0.16666666666666666,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
