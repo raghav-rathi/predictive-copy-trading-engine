@@ -1,0 +1,467 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797861600000
+  },
+  "bars": {
+    "BTC": 6760,
+    "ETH": 6760,
+    "HYPE": 6758
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9626902544647056,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.807777921997976,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.507919315595055,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834065,
+        "pooled": {
+          "trades": 361,
+          "gaps": {
+            "gaps": 360,
+            "median_hours": 7.5,
+            "p90_hours": 60.10000000000002,
+            "mean_hours": 18.43611111111111,
+            "min_hours": 0.0,
+            "max_hours": 109.0,
+            "share_within_1h": 0.34444444444444444,
+            "share_within_6h": 0.4777777777777778,
+            "share_within_24h": 0.7277777777777777
+          },
+          "daily": {
+            "active_days": 160,
+            "calendar_days": 278,
+            "active_day_share": 0.5755395683453237,
+            "total_net_pnl_usd": 9755.155122834065,
+            "trades_per_active_day": {
+              "mean": 2.25625,
+              "median": 2.0,
+              "p90": 4.0,
+              "max": 6
+            },
+            "count_histogram": {
+              "1": 60,
+              "2": 31,
+              "3": 44,
+              "4": 19,
+              "5": 5,
+              "6": 1
+            },
+            "burstiness_calendar_days": 0.05154271603261942,
+            "burstiness_active_days": -0.30551357787062233,
+            "top_decile_days": {
+              "days": 16,
+              "min_trades_on_day": 4,
+              "trades": 71,
+              "share_of_trades": 0.19667590027700832,
+              "net_pnl_usd": 3537.525803925525,
+              "share_of_net_pnl": 0.3626314250652125,
+              "dates": [
+                "2026-03-23",
+                "2026-03-27",
+                "2026-04-06",
+                "2026-04-14",
+                "2026-04-27",
+                "2026-05-04",
+                "2026-05-14",
+                "2026-05-21",
+                "2026-06-01",
+                "2026-06-19",
+                "2026-06-22",
+                "2026-07-20",
+                "2026-08-24",
+                "2026-09-11",
+                "2026-10-05",
+                "2026-11-02"
+              ]
+            }
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "gaps": {
+              "gaps": 239,
+              "median_hours": 5.0,
+              "p90_hours": 83.20000000000002,
+              "mean_hours": 27.769874476987447,
+              "min_hours": 0.0,
+              "max_hours": 109.0,
+              "share_within_1h": 0.40585774058577406,
+              "share_within_6h": 0.5313807531380753,
+              "share_within_24h": 0.6694560669456067
+            },
+            "daily": {
+              "active_days": 100,
+              "calendar_days": 278,
+              "active_day_share": 0.3597122302158273,
+              "total_net_pnl_usd": 6213.812566629294,
+              "trades_per_active_day": {
+                "mean": 2.4,
+                "median": 3.0,
+                "p90": 3.0,
+                "max": 3
+              },
+              "count_histogram": {
+                "1": 20,
+                "2": 20,
+                "3": 60
+              },
+              "burstiness_calendar_days": 0.1821040748556572,
+              "burstiness_active_days": -0.49999999999999994,
+              "top_decile_days": {
+                "days": 10,
+                "min_trades_on_day": 3,
+                "trades": 30,
+                "share_of_trades": 0.125,
+                "net_pnl_usd": 2419.0937861067423,
+                "share_of_net_pnl": 0.38930910132343893,
+                "dates": [
+                  "2026-03-23",
+                  "2026-03-27",
+                  "2026-03-30",
+                  "2026-04-06",
+                  "2026-04-09",
+                  "2026-04-14",
+                  "2026-04-16",
+                  "2026-04-27",
+                  "2026-05-01",
+                  "2026-05-04"
+                ]
+              }
+            }
+          },
+          "hammer": {
+            "trades": 121,
+            "gaps": {
+              "gaps": 120,
+              "median_hours": 38.0,
+              "p90_hours": 114.10000000000001,
+              "mean_hours": 54.56666666666667,
+              "min_hours": 0.0,
+              "max_hours": 344.0,
+              "share_within_1h": 0.10833333333333334,
+              "share_within_6h": 0.175,
+              "share_within_24h": 0.35
+            },
+            "daily": {
+              "active_days": 96,
+              "calendar_days": 274,
+              "active_day_share": 0.35036496350364965,
+              "total_net_pnl_usd": 3541.3425562047687,
+              "trades_per_active_day": {
+                "mean": 1.2604166666666667,
+                "median": 1.0,
+                "p90": 2.0,
+                "max": 4
+              },
+              "count_histogram": {
+                "1": 75,
+                "2": 18,
+                "3": 2,
+                "4": 1
+              },
+              "burstiness_calendar_days": 0.21417655207215675,
+              "burstiness_active_days": -0.39644472994178487,
+              "top_decile_days": {
+                "days": 10,
+                "min_trades_on_day": 2,
+                "trades": 24,
+                "share_of_trades": 0.19834710743801653,
+                "net_pnl_usd": 1424.5849717458057,
+                "share_of_net_pnl": 0.40227257011604184,
+                "dates": [
+                  "2026-04-05",
+                  "2026-05-04",
+                  "2026-05-17",
+                  "2026-05-23",
+                  "2026-06-24",
+                  "2026-07-10",
+                  "2026-07-15",
+                  "2026-08-04",
+                  "2026-09-11",
+                  "2026-09-16"
+                ]
+              }
+            }
+          }
+        },
+        "gate": {
+          "top_decile_share_of_net_pnl": 0.3626314250652125,
+          "gate_max_share": 0.5,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8439871866326718,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.705137398325351,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.35812603221489,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "pooled": {
+          "trades": 361,
+          "gaps": {
+            "gaps": 360,
+            "median_hours": 7.5,
+            "p90_hours": 60.10000000000002,
+            "mean_hours": 18.43611111111111,
+            "min_hours": 0.0,
+            "max_hours": 109.0,
+            "share_within_1h": 0.34444444444444444,
+            "share_within_6h": 0.4777777777777778,
+            "share_within_24h": 0.7277777777777777
+          },
+          "daily": {
+            "active_days": 160,
+            "calendar_days": 278,
+            "active_day_share": 0.5755395683453237,
+            "total_net_pnl_usd": 9138.017527908214,
+            "trades_per_active_day": {
+              "mean": 2.25625,
+              "median": 2.0,
+              "p90": 4.0,
+              "max": 6
+            },
+            "count_histogram": {
+              "1": 60,
+              "2": 31,
+              "3": 44,
+              "4": 19,
+              "5": 5,
+              "6": 1
+            },
+            "burstiness_calendar_days": 0.05154271603261942,
+            "burstiness_active_days": -0.30551357787062233,
+            "top_decile_days": {
+              "days": 16,
+              "min_trades_on_day": 4,
+              "trades": 71,
+              "share_of_trades": 0.19667590027700832,
+              "net_pnl_usd": 3411.834492718669,
+              "share_of_net_pnl": 0.3733670330899084,
+              "dates": [
+                "2026-03-23",
+                "2026-03-27",
+                "2026-04-06",
+                "2026-04-14",
+                "2026-04-27",
+                "2026-05-04",
+                "2026-05-14",
+                "2026-05-21",
+                "2026-06-01",
+                "2026-06-19",
+                "2026-06-22",
+                "2026-07-20",
+                "2026-08-24",
+                "2026-09-11",
+                "2026-10-05",
+                "2026-11-02"
+              ]
+            }
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "gaps": {
+              "gaps": 239,
+              "median_hours": 5.0,
+              "p90_hours": 83.20000000000002,
+              "mean_hours": 27.769874476987447,
+              "min_hours": 0.0,
+              "max_hours": 109.0,
+              "share_within_1h": 0.40585774058577406,
+              "share_within_6h": 0.5313807531380753,
+              "share_within_24h": 0.6694560669456067
+            },
+            "daily": {
+              "active_days": 100,
+              "calendar_days": 278,
+              "active_day_share": 0.3597122302158273,
+              "total_net_pnl_usd": 5804.447341827978,
+              "trades_per_active_day": {
+                "mean": 2.4,
+                "median": 3.0,
+                "p90": 3.0,
+                "max": 3
+              },
+              "count_histogram": {
+                "1": 20,
+                "2": 20,
+                "3": 60
+              },
+              "burstiness_calendar_days": 0.1821040748556572,
+              "burstiness_active_days": -0.49999999999999994,
+              "top_decile_days": {
+                "days": 10,
+                "min_trades_on_day": 3,
+                "trades": 30,
+                "share_of_trades": 0.125,
+                "net_pnl_usd": 2372.4033861878565,
+                "share_of_net_pnl": 0.4087216657289413,
+                "dates": [
+                  "2026-03-23",
+                  "2026-03-27",
+                  "2026-03-30",
+                  "2026-04-06",
+                  "2026-04-09",
+                  "2026-04-14",
+                  "2026-04-16",
+                  "2026-04-27",
+                  "2026-05-01",
+                  "2026-05-04"
+                ]
+              }
+            }
+          },
+          "hammer": {
+            "trades": 121,
+            "gaps": {
+              "gaps": 120,
+              "median_hours": 38.0,
+              "p90_hours": 114.10000000000001,
+              "mean_hours": 54.56666666666667,
+              "min_hours": 0.0,
+              "max_hours": 344.0,
+              "share_within_1h": 0.10833333333333334,
+              "share_within_6h": 0.175,
+              "share_within_24h": 0.35
+            },
+            "daily": {
+              "active_days": 96,
+              "calendar_days": 274,
+              "active_day_share": 0.35036496350364965,
+              "total_net_pnl_usd": 3333.570186080236,
+              "trades_per_active_day": {
+                "mean": 1.2604166666666667,
+                "median": 1.0,
+                "p90": 2.0,
+                "max": 4
+              },
+              "count_histogram": {
+                "1": 75,
+                "2": 18,
+                "3": 2,
+                "4": 1
+              },
+              "burstiness_calendar_days": 0.21417655207215675,
+              "burstiness_active_days": -0.39644472994178487,
+              "top_decile_days": {
+                "days": 10,
+                "min_trades_on_day": 2,
+                "trades": 24,
+                "share_of_trades": 0.19834710743801653,
+                "net_pnl_usd": 1383.8621200781763,
+                "share_of_net_pnl": 0.4151291386804081,
+                "dates": [
+                  "2026-04-05",
+                  "2026-05-04",
+                  "2026-05-17",
+                  "2026-05-23",
+                  "2026-06-24",
+                  "2026-07-10",
+                  "2026-07-15",
+                  "2026-08-04",
+                  "2026-09-11",
+                  "2026-09-16"
+                ]
+              }
+            }
+          }
+        },
+        "gate": {
+          "top_decile_share_of_net_pnl": 0.3733670330899084,
+          "gate_max_share": 0.5,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "top_decile_share_of_net_pnl": 0.3626314250652125,
+    "gate_max_share": 0.5,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
