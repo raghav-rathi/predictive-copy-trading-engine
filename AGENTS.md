@@ -794,6 +794,20 @@ winners: carry_funding_tail_events PASS top5pct13.7pct, forward_paper_v13 harnes
 losers: winner_pnl_autocorrelation FAIL lag1 0.381, winner_win_rate_stability FAIL min31.7pct, winner_weekend_pnl_share FAIL 7.5pct, winner_coin_drawdown FAIL BTC0.84x, winner_equity_curve_correlation FAIL 11pct, carry_funding_level_regimes FAIL 1.87pp, carry_funding_coin_leadlag FAIL 0.056, forward_paper_v13 OOS cum -425.61 n=10
 verdict: Dependence batch: counted print identical to batch 70 (+10113.48/358/PF1.56, no new closes), not new alpha; dow PnL serially correlated (lag1 +0.44, iid SEs invalid), book weekday-only (weekend exp 3.65 vs 30.26), BTC maxDD 0.84x own net unrecovered, correlation usually +0.1 but >0.5 in 11pct of months; carry income not tail-concentrated (PASS) but regime timing and coin lead-lag fail; forward OOS day13 silent cum -425.61 n=10; no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=72 -->
+batch: 72
+date: 2026-12-21
+commits: 29
+strategies: 5
+trades: 361
+net_usd: 9755.16
+gross_usd: 12375.81
+fees_usd: 2620.65
+pf: 1.53
+winners: winner_newey_west_significance PASS HACt2.24, winner_block_bootstrap PASS CIlo7.02, winner_trade_clustering PASS topdec36.3pct, carry_funding_hour_of_day PASS best4 17.5pct
+losers: forward_paper_v14 OOS cum -765.78 n=13 PF0.28, dow HAC t1.92 below 2 alone
+verdict: Dependence follow-up: counted print +9755.16/361/PF1.53 is dow+hammer re-run extended 1 day (3 new dow closes -358.32), not new alpha; pooled expectancy survives HAC (t 2.24 vs iid 2.91) and block-bootstrap (CI lo 7.02) corrections but dow alone is marginal under both; clustering and funding hour-of-day pass; forward OOS day14 cum -765.78 n=13 PF0.28; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
