@@ -1,0 +1,436 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797948000000
+  },
+  "bars": {
+    "BTC": 6784,
+    "ETH": 6784,
+    "HYPE": 6782
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9592144272010754,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8045766496736528,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.503476682281287,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834063,
+        "pooled": {
+          "trades": 361,
+          "mean_h": 15.936288088642659,
+          "median_h": 14.0,
+          "p10_h": 2.0,
+          "p90_h": 30.0,
+          "max_h": 109.0,
+          "min_h": 1.0,
+          "std_h": 14.274251743965698,
+          "pearson_duration_net": 0.4659500205030655,
+          "spearman_duration_net": 0.6269433926936475,
+          "expectancy_usd": 27.022590367961392
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "mean_h": 12.858333333333333,
+            "median_h": 13.0,
+            "p10_h": 2.0,
+            "p90_h": 24.0,
+            "max_h": 24.0,
+            "min_h": 1.0,
+            "std_h": 8.249555163190076,
+            "pearson_duration_net": 0.5866843836126259,
+            "spearman_duration_net": 0.6732723539165468,
+            "net_pnl_usd": 6213.812566629296,
+            "expectancy_usd": 25.890885694288734
+          },
+          "hammer": {
+            "trades": 121,
+            "mean_h": 22.041322314049587,
+            "median_h": 15.0,
+            "p10_h": 3.0,
+            "p90_h": 48.0,
+            "max_h": 109.0,
+            "min_h": 1.0,
+            "std_h": 20.474128672634187,
+            "pearson_duration_net": 0.469134066513431,
+            "spearman_duration_net": 0.5990243310250544,
+            "net_pnl_usd": 3541.3425562047696,
+            "expectancy_usd": 29.26729385293198
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 117,
+            "mean_h": 15.837606837606838,
+            "median_h": 13.0,
+            "p10_h": 2.0,
+            "p90_h": 24.400000000000006,
+            "max_h": 109.0,
+            "min_h": 1.0,
+            "std_h": 17.031389511903008,
+            "pearson_duration_net": 0.41958075711386156,
+            "spearman_duration_net": 0.6063724465748255,
+            "net_pnl_usd": 1645.6103143363548,
+            "expectancy_usd": 14.065045421678246
+          },
+          "ETH": {
+            "trades": 121,
+            "mean_h": 15.867768595041323,
+            "median_h": 14.0,
+            "p10_h": 3.0,
+            "p90_h": 31.0,
+            "max_h": 64.0,
+            "min_h": 1.0,
+            "std_h": 12.821168790169073,
+            "pearson_duration_net": 0.4103892611154739,
+            "spearman_duration_net": 0.5634469341657186,
+            "net_pnl_usd": 6069.746844651184,
+            "expectancy_usd": 50.16319706323292
+          },
+          "HYPE": {
+            "trades": 123,
+            "mean_h": 16.097560975609756,
+            "median_h": 14.0,
+            "p10_h": 3.0,
+            "p90_h": 26.799999999999997,
+            "max_h": 79.0,
+            "min_h": 1.0,
+            "std_h": 12.794987898152716,
+            "pearson_duration_net": 0.6549350602624081,
+            "spearman_duration_net": 0.752841269575672,
+            "net_pnl_usd": 2039.7979638465265,
+            "expectancy_usd": 16.583723283305094
+          }
+        },
+        "by_side": {
+          "long": {
+            "trades": 218,
+            "mean_h": 16.155963302752294,
+            "median_h": 12.0,
+            "p10_h": 2.0,
+            "p90_h": 35.0,
+            "max_h": 109.0,
+            "min_h": 1.0,
+            "std_h": 16.692488065699848,
+            "pearson_duration_net": 0.46223452045451885,
+            "spearman_duration_net": 0.6073677873512902,
+            "net_pnl_usd": 4745.4796561470175,
+            "expectancy_usd": 21.768255303426685
+          },
+          "short": {
+            "trades": 143,
+            "mean_h": 15.601398601398602,
+            "median_h": 15.0,
+            "p10_h": 3.0,
+            "p90_h": 24.0,
+            "max_h": 75.0,
+            "min_h": 1.0,
+            "std_h": 9.516582902639737,
+            "pearson_duration_net": 0.5202597933116823,
+            "spearman_duration_net": 0.6889381276296647,
+            "net_pnl_usd": 5009.675466687047,
+            "expectancy_usd": 35.032695571238094
+          }
+        },
+        "buckets": {
+          "<=4h": {
+            "trades": 74,
+            "net_pnl_usd": -5818.72266329561,
+            "expectancy_usd": -78.63138734183256,
+            "win_rate": 0.17567567567567569,
+            "mean_duration_h": 2.3378378378378377
+          },
+          "4-12h": {
+            "trades": 94,
+            "net_pnl_usd": -4444.123488423018,
+            "expectancy_usd": -47.2779094513087,
+            "win_rate": 0.19148936170212766,
+            "mean_duration_h": 8.117021276595745
+          },
+          "12-24h": {
+            "trades": 149,
+            "net_pnl_usd": 13191.633497091485,
+            "expectancy_usd": 88.534453000614,
+            "win_rate": 0.610738255033557,
+            "mean_duration_h": 19.38255033557047
+          },
+          "24-72h": {
+            "trades": 39,
+            "net_pnl_usd": 5247.043623915666,
+            "expectancy_usd": 134.5395801004017,
+            "win_rate": 0.6923076923076923,
+            "mean_duration_h": 38.94871794871795
+          },
+          ">72h": {
+            "trades": 5,
+            "net_pnl_usd": 1579.3241535455404,
+            "expectancy_usd": 315.8648307091081,
+            "win_rate": 0.8,
+            "mean_duration_h": 82.0
+          }
+        },
+        "gate": {
+          "pooled_pearson_duration_net": 0.4659500205030655,
+          "pooled_spearman_duration_net": 0.6269433926936475,
+          "gate_max_abs_pearson": 0.2,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8407217446024058,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7021180091460477,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.353949095510433,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "pooled": {
+          "trades": 361,
+          "mean_h": 15.936288088642659,
+          "median_h": 14.0,
+          "p10_h": 2.0,
+          "p90_h": 30.0,
+          "max_h": 109.0,
+          "min_h": 1.0,
+          "std_h": 14.274251743965698,
+          "pearson_duration_net": 0.46724142412283626,
+          "spearman_duration_net": 0.6276036031964917,
+          "expectancy_usd": 25.313067944344084
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "mean_h": 12.858333333333333,
+            "median_h": 13.0,
+            "p10_h": 2.0,
+            "p90_h": 24.0,
+            "max_h": 24.0,
+            "min_h": 1.0,
+            "std_h": 8.249555163190076,
+            "pearson_duration_net": 0.5887808195021174,
+            "spearman_duration_net": 0.6756067840762825,
+            "net_pnl_usd": 5804.447341827979,
+            "expectancy_usd": 24.185197257616576
+          },
+          "hammer": {
+            "trades": 121,
+            "mean_h": 22.041322314049587,
+            "median_h": 15.0,
+            "p10_h": 3.0,
+            "p90_h": 48.0,
+            "max_h": 109.0,
+            "min_h": 1.0,
+            "std_h": 20.474128672634187,
+            "pearson_duration_net": 0.4698119093653146,
+            "spearman_duration_net": 0.5962246767569074,
+            "net_pnl_usd": 3333.570186080237,
+            "expectancy_usd": 27.550166827109397
+          }
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 117,
+            "mean_h": 15.837606837606838,
+            "median_h": 13.0,
+            "p10_h": 2.0,
+            "p90_h": 24.400000000000006,
+            "max_h": 109.0,
+            "min_h": 1.0,
+            "std_h": 17.031389511903008,
+            "pearson_duration_net": 0.4217214758934104,
+            "spearman_duration_net": 0.6052753886898725,
+            "net_pnl_usd": 1396.2582381609507,
+            "expectancy_usd": 11.93383109539274
+          },
+          "ETH": {
+            "trades": 121,
+            "mean_h": 15.867768595041323,
+            "median_h": 14.0,
+            "p10_h": 3.0,
+            "p90_h": 31.0,
+            "max_h": 64.0,
+            "min_h": 1.0,
+            "std_h": 12.821168790169073,
+            "pearson_duration_net": 0.4112196811860267,
+            "spearman_duration_net": 0.5642658236510971,
+            "net_pnl_usd": 5826.074972745429,
+            "expectancy_usd": 48.14937994004487
+          },
+          "HYPE": {
+            "trades": 123,
+            "mean_h": 16.097560975609756,
+            "median_h": 14.0,
+            "p10_h": 3.0,
+            "p90_h": 26.799999999999997,
+            "max_h": 79.0,
+            "min_h": 1.0,
+            "std_h": 12.794987898152716,
+            "pearson_duration_net": 0.655631473018771,
+            "spearman_duration_net": 0.7546556962545141,
+            "net_pnl_usd": 1915.684317001835,
+            "expectancy_usd": 15.57466924391736
+          }
+        },
+        "by_side": {
+          "long": {
+            "trades": 218,
+            "mean_h": 16.155963302752294,
+            "median_h": 12.0,
+            "p10_h": 2.0,
+            "p90_h": 35.0,
+            "max_h": 109.0,
+            "min_h": 1.0,
+            "std_h": 16.692488065699848,
+            "pearson_duration_net": 0.4633437420145803,
+            "spearman_duration_net": 0.6077221415798135,
+            "net_pnl_usd": 4373.25707306203,
+            "expectancy_usd": 20.06081226175243
+          },
+          "short": {
+            "trades": 143,
+            "mean_h": 15.601398601398602,
+            "median_h": 15.0,
+            "p10_h": 3.0,
+            "p90_h": 24.0,
+            "max_h": 75.0,
+            "min_h": 1.0,
+            "std_h": 9.516582902639737,
+            "pearson_duration_net": 0.5216872938476365,
+            "spearman_duration_net": 0.688442037316019,
+            "net_pnl_usd": 4764.760454846186,
+            "expectancy_usd": 33.32000318074256
+          }
+        },
+        "buckets": {
+          "<=4h": {
+            "trades": 74,
+            "net_pnl_usd": -5922.990938532448,
+            "expectancy_usd": -80.04041808827633,
+            "win_rate": 0.17567567567567569,
+            "mean_duration_h": 2.3378378378378377
+          },
+          "4-12h": {
+            "trades": 94,
+            "net_pnl_usd": -4581.185871851786,
+            "expectancy_usd": -48.73601991331687,
+            "win_rate": 0.19148936170212766,
+            "mean_duration_h": 8.117021276595745
+          },
+          "12-24h": {
+            "trades": 149,
+            "net_pnl_usd": 12902.265953498598,
+            "expectancy_usd": 86.59238894965502,
+            "win_rate": 0.610738255033557,
+            "mean_duration_h": 19.38255033557047
+          },
+          "24-72h": {
+            "trades": 39,
+            "net_pnl_usd": 5169.8159017408925,
+            "expectancy_usd": 132.5593820959203,
+            "win_rate": 0.6923076923076923,
+            "mean_duration_h": 38.94871794871795
+          },
+          ">72h": {
+            "trades": 5,
+            "net_pnl_usd": 1570.1124830529566,
+            "expectancy_usd": 314.0224966105913,
+            "win_rate": 0.8,
+            "mean_duration_h": 82.0
+          }
+        },
+        "gate": {
+          "pooled_pearson_duration_net": 0.46724142412283626,
+          "pooled_spearman_duration_net": 0.6276036031964917,
+          "gate_max_abs_pearson": 0.2,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "pooled_pearson_duration_net": 0.4659500205030655,
+    "pooled_spearman_duration_net": 0.6269433926936475,
+    "gate_max_abs_pearson": 0.2,
+    "min_trades": 30,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}

@@ -808,6 +808,20 @@ winners: winner_newey_west_significance PASS HACt2.24, winner_block_bootstrap PA
 losers: forward_paper_v14 OOS cum -765.78 n=13 PF0.28, dow HAC t1.92 below 2 alone
 verdict: Dependence follow-up: counted print +9755.16/361/PF1.53 is dow+hammer re-run extended 1 day (3 new dow closes -358.32), not new alpha; pooled expectancy survives HAC (t 2.24 vs iid 2.91) and block-bootstrap (CI lo 7.02) corrections but dow alone is marginal under both; clustering and funding hour-of-day pass; forward OOS day14 cum -765.78 n=13 PF0.28; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=73 -->
+batch: 73
+date: 2026-12-22
+commits: 68
+strategies: 9
+trades: 361
+net_usd: 9755.16
+gross_usd: 12375.81
+fees_usd: 2620.65
+pf: 1.53
+winners: winner_heteroskedasticity PASS ratio3.37 BFp0.913, winner_winsorization PASS exp18.14 PF1.36, winner_var_es PASS ES95 133.10, carry_funding_drawdown PASS DD0.141pct, carry_funding_sharpe PASS Sharpe32.8 flattered, forward_paper_v15 harness PASS silent
+losers: winner_trade_duration FAIL corr0.466, winner_max_consecutive_losses FAIL 17/-1700.28, carry_funding_monthly_seasonality FAIL spread8.30pp, forward_paper_v15 OOS cum -765.78 n=13 PF0.28
+verdict: Risk-shape batch: counted print identical to batch 72 (+9755.16/361/PF1.53, no new closes), not new alpha; variance stable and edge survives 5pct winsorization with stop-capped tail, but expectancy is duration-loaded (corr +0.47) and losing streaks run 17 trades/-1700; carry seasonal (Apr 1.28pct vs Aug 9.57pct APR) yet income-curve DD tiny; forward OOS day15 silent cum -765.78 n=13 PF0.28; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)

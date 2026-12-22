@@ -1,0 +1,345 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797948000000
+  },
+  "bars": {
+    "BTC": 6784,
+    "ETH": 6784,
+    "HYPE": 6782
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9592144272010754,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8045766496736528,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.503476682281287,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834063,
+        "convention": "loss-positive: loss=-net_pnl, VaR/ES in positive dollar loss amounts",
+        "pooled_per_trade": {
+          "trades": 361,
+          "mean_usd": 27.022590367961392,
+          "std_usd": 176.58913709845515,
+          "worst_usd": -141.85589617950876,
+          "best_usd": 1182.798606548182,
+          "var95": {
+            "var_usd": 127.1491061059143,
+            "es_usd": 133.096167907892,
+            "tail_obs": 19
+          },
+          "var99": {
+            "var_usd": 135.00898542771898,
+            "es_usd": 138.78545384896773,
+            "tail_obs": 4
+          }
+        },
+        "daily": {
+          "days": 278,
+          "mean_usd": 35.090486053359946,
+          "std_usd": 288.1549399808624,
+          "worst_usd": -487.23017443471235,
+          "best_usd": 2126.39370821593,
+          "var95": {
+            "var_usd": 334.2249545309643,
+            "es_usd": 375.3820832568044,
+            "tail_obs": 14
+          },
+          "var99": {
+            "var_usd": 384.70156140681803,
+            "es_usd": 432.8926103341855,
+            "tail_obs": 3
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "mean_usd": 25.890885694288734,
+            "std_usd": 163.76114364126525,
+            "worst_usd": -141.85589617950876,
+            "best_usd": 690.6514362704659,
+            "var95": {
+              "var_usd": 127.15647266527327,
+              "es_usd": 133.50229658547102,
+              "tail_obs": 12
+            },
+            "var99": {
+              "var_usd": 135.06343446147096,
+              "es_usd": 139.35618416993157,
+              "tail_obs": 3
+            }
+          },
+          "hammer": {
+            "trades": 121,
+            "mean_usd": 29.26729385293198,
+            "std_usd": 200.32869098328501,
+            "worst_usd": -137.0732628860762,
+            "best_usd": 1182.798606548182,
+            "var95": {
+              "var_usd": 120.95065167635144,
+              "es_usd": 131.51445382781893,
+              "tail_obs": 7
+            },
+            "var99": {
+              "var_usd": 134.29525099720155,
+              "es_usd": 135.7160882116653,
+              "tail_obs": 2
+            }
+          }
+        },
+        "daily_by_underlying": {
+          "day_of_week_effect": {
+            "days": 278,
+            "mean_usd": 22.351843764853584,
+            "std_usd": 233.4529399161002,
+            "worst_usd": -382.3939833733056,
+            "best_usd": 1573.2761299232468,
+            "var95": {
+              "var_usd": 308.1980144292335,
+              "es_usd": 355.43094827658814,
+              "tail_obs": 14
+            },
+            "var99": {
+              "var_usd": 369.5746693836549,
+              "es_usd": 375.16170125928215,
+              "tail_obs": 3
+            }
+          },
+          "hammer": {
+            "days": 274,
+            "mean_usd": 12.924607869360473,
+            "std_usd": 144.1974382714922,
+            "worst_usd": -252.4916258447953,
+            "best_usd": 1182.798606548182,
+            "var95": {
+              "var_usd": 116.2788462919605,
+              "es_usd": 176.8444846268911,
+              "tail_obs": 14
+            },
+            "var99": {
+              "var_usd": 234.07263382825673,
+              "es_usd": 243.3498731133469,
+              "tail_obs": 3
+            }
+          }
+        },
+        "gate": {
+          "per_trade_es95_usd": 133.096167907892,
+          "daily_var99_usd": 384.70156140681803,
+          "gate_max_per_trade_es95_usd": 300.0,
+          "gate_max_daily_var99_usd": 600.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8407217446024058,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7021180091460477,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.353949095510433,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "convention": "loss-positive: loss=-net_pnl, VaR/ES in positive dollar loss amounts",
+        "pooled_per_trade": {
+          "trades": 361,
+          "mean_usd": 25.313067944344084,
+          "std_usd": 175.7379787371974,
+          "worst_usd": -141.43851364908156,
+          "best_usd": 1175.7237028498494,
+          "var95": {
+            "var_usd": 127.50836042359214,
+            "es_usd": 134.33041550523146,
+            "tail_obs": 19
+          },
+          "var99": {
+            "var_usd": 135.76703276717285,
+            "es_usd": 139.31656624943625,
+            "tail_obs": 4
+          }
+        },
+        "daily": {
+          "days": 278,
+          "mean_usd": 32.87056664715185,
+          "std_usd": 286.403338093692,
+          "worst_usd": -490.7820241478747,
+          "best_usd": 2118.5406815738556,
+          "var95": {
+            "var_usd": 334.9430408501181,
+            "es_usd": 378.2351822138743,
+            "tail_obs": 14
+          },
+          "var99": {
+            "var_usd": 390.85650791135015,
+            "es_usd": 438.67675238597775,
+            "tail_obs": 3
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "mean_usd": 24.185197257616576,
+            "std_usd": 162.75228646035453,
+            "worst_usd": -141.43851364908156,
+            "best_usd": 679.0348433120889,
+            "var95": {
+              "var_usd": 127.5153696146674,
+              "es_usd": 134.23319708246967,
+              "tail_obs": 12
+            },
+            "var99": {
+              "var_usd": 135.3943369676942,
+              "es_usd": 139.22731353376346,
+              "tail_obs": 3
+            }
+          },
+          "hammer": {
+            "trades": 121,
+            "mean_usd": 27.550166827109397,
+            "std_usd": 199.71991238794723,
+            "worst_usd": -138.87107162628607,
+            "best_usd": 1175.7237028498494,
+            "var95": {
+              "var_usd": 121.50307972453797,
+              "es_usd": 133.63917841581545,
+              "tail_obs": 7
+            },
+            "var99": {
+              "var_usd": 136.0481827705231,
+              "es_usd": 137.53302802778003,
+              "tail_obs": 2
+            }
+          }
+        },
+        "daily_by_underlying": {
+          "day_of_week_effect": {
+            "days": 278,
+            "mean_usd": 20.879306984992727,
+            "std_usd": 231.7658183248217,
+            "worst_usd": -380.9547414854493,
+            "best_usd": 1567.2093854018412,
+            "var95": {
+              "var_usd": 311.6982172431096,
+              "es_usd": 357.1456919713583,
+              "tail_obs": 14
+            },
+            "var99": {
+              "var_usd": 371.87286257194813,
+              "es_usd": 376.07675217537644,
+              "tail_obs": 3
+            }
+          },
+          "hammer": {
+            "days": 274,
+            "mean_usd": 12.16631454773809,
+            "std_usd": 143.6015869695123,
+            "worst_usd": -255.2469378147303,
+            "best_usd": 1175.7237028498494,
+            "var95": {
+              "var_usd": 118.22337023589144,
+              "es_usd": 179.7782405427457,
+              "tail_obs": 14
+            },
+            "var99": {
+              "var_usd": 236.12666701950425,
+              "es_usd": 245.60576865704948,
+              "tail_obs": 3
+            }
+          }
+        },
+        "gate": {
+          "per_trade_es95_usd": 134.33041550523146,
+          "daily_var99_usd": 390.85650791135015,
+          "gate_max_per_trade_es95_usd": 300.0,
+          "gate_max_daily_var99_usd": 600.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "per_trade_es95_usd": 133.096167907892,
+    "daily_var99_usd": 384.70156140681803,
+    "gate_max_per_trade_es95_usd": 300.0,
+    "gate_max_daily_var99_usd": 600.0,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
