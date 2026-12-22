@@ -1,0 +1,463 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797948000000
+  },
+  "bars": {
+    "BTC": 6784,
+    "ETH": 6784,
+    "HYPE": 6782
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9592144272010754,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.8045766496736528,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.503476682281287,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834063,
+        "by_month": {
+          "2026-03": {
+            "trades": 17,
+            "mean_usd": 78.34546348078027,
+            "variance_usd2": 16031.059738900503,
+            "std_usd": 126.61382127911827,
+            "net_pnl_usd": 1331.8728791732647
+          },
+          "2026-04": {
+            "trades": 40,
+            "mean_usd": 70.08644474389119,
+            "variance_usd2": 35859.12263023481,
+            "std_usd": 189.36505123764206,
+            "net_pnl_usd": 2803.457789755648
+          },
+          "2026-05": {
+            "trades": 41,
+            "mean_usd": -12.014430185432483,
+            "variance_usd2": 17629.51167012075,
+            "std_usd": 132.776171318956,
+            "net_pnl_usd": -492.5916376027318
+          },
+          "2026-06": {
+            "trades": 37,
+            "mean_usd": 60.054811359050795,
+            "variance_usd2": 34791.21508011101,
+            "std_usd": 186.52403351876941,
+            "net_pnl_usd": 2222.0280202848794
+          },
+          "2026-07": {
+            "trades": 42,
+            "mean_usd": -0.7620024297355967,
+            "variance_usd2": 25430.055657779696,
+            "std_usd": 159.46803961226743,
+            "net_pnl_usd": -32.004102048895064
+          },
+          "2026-08": {
+            "trades": 37,
+            "mean_usd": 11.531092096181956,
+            "variance_usd2": 54080.0445926591,
+            "std_usd": 232.55116553709013,
+            "net_pnl_usd": 426.65040755873235
+          },
+          "2026-09": {
+            "trades": 46,
+            "mean_usd": 15.91711549812511,
+            "variance_usd2": 24715.143017662984,
+            "std_usd": 157.21050543034008,
+            "net_pnl_usd": 732.187312913755
+          },
+          "2026-10": {
+            "trades": 38,
+            "mean_usd": 29.76474806653072,
+            "variance_usd2": 24708.130428039807,
+            "std_usd": 157.18820066417138,
+            "net_pnl_usd": 1131.0604265281675
+          },
+          "2026-11": {
+            "trades": 40,
+            "mean_usd": 23.616759270645858,
+            "variance_usd2": 29923.64154195479,
+            "std_usd": 172.98451243378636,
+            "net_pnl_usd": 944.6703708258343
+          },
+          "2026-12": {
+            "trades": 23,
+            "mean_usd": 29.905376323713476,
+            "variance_usd2": 52764.942208364024,
+            "std_usd": 229.7062084671723,
+            "net_pnl_usd": 687.8236554454099
+          }
+        },
+        "gate_months": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11",
+          "2026-12"
+        ],
+        "month_variance_ratio_all": {
+          "ratio": 3.373454124272897,
+          "max_group": "2026-08",
+          "min_group": "2026-03",
+          "groups": 10
+        },
+        "month_variance_ratio_gate": {
+          "ratio": 3.373454124272897,
+          "max_group": "2026-08",
+          "min_group": "2026-03",
+          "groups": 10
+        },
+        "brown_forsythe": {
+          "f_stat": 0.440552673112161,
+          "df1": 9,
+          "df2": 351,
+          "p_value": 0.9125982502960549,
+          "groups": 10,
+          "n": 361
+        },
+        "levene": {
+          "f_stat": 0.8147892969703205,
+          "df1": 9,
+          "df2": 351,
+          "p_value": 0.6028438779800349,
+          "groups": 10,
+          "n": 361
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 117,
+            "mean_usd": 14.065045421678246,
+            "variance_usd2": 24526.954257791836,
+            "std_usd": 156.6108369743034,
+            "net_pnl_usd": 1645.6103143363548
+          },
+          "ETH": {
+            "trades": 121,
+            "mean_usd": 50.16319706323292,
+            "variance_usd2": 43759.353015958804,
+            "std_usd": 209.18736342322114,
+            "net_pnl_usd": 6069.746844651184
+          },
+          "HYPE": {
+            "trades": 123,
+            "mean_usd": 16.583723283305094,
+            "variance_usd2": 24852.868622697526,
+            "std_usd": 157.64792616047166,
+            "net_pnl_usd": 2039.7979638465265
+          }
+        },
+        "by_coin_variance_ratio": {
+          "ratio": 1.7841331849044049,
+          "max_group": "ETH",
+          "min_group": "BTC",
+          "groups": 3
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "mean_usd": 25.890885694288734,
+            "variance_usd2": 26817.712166695106,
+            "std_usd": 163.76114364126525,
+            "net_pnl_usd": 6213.812566629296
+          },
+          "hammer": {
+            "trades": 121,
+            "mean_usd": 29.26729385293198,
+            "variance_usd2": 40131.5844310765,
+            "std_usd": 200.32869098328501,
+            "net_pnl_usd": 3541.3425562047696
+          }
+        },
+        "by_underlying_variance_ratio": {
+          "ratio": 1.496458168453157,
+          "max_group": "hammer",
+          "min_group": "day_of_week_effect",
+          "groups": 2
+        },
+        "gate": {
+          "monthly_variance_ratio": 3.373454124272897,
+          "brown_forsythe_p": 0.9125982502960549,
+          "gate_months": 10,
+          "min_month_trades": 15,
+          "gate_max_variance_ratio": 4.0,
+          "gate_min_bf_p": 0.01,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8407217446024058,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.7021180091460477,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.353949095510433,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "by_month": {
+          "2026-03": {
+            "trades": 17,
+            "mean_usd": 77.23431185640902,
+            "variance_usd2": 16005.329186008248,
+            "std_usd": 126.5121701102635,
+            "net_pnl_usd": 1312.9833015589534
+          },
+          "2026-04": {
+            "trades": 40,
+            "mean_usd": 68.52794603879804,
+            "variance_usd2": 35767.07989888019,
+            "std_usd": 189.12186520569267,
+            "net_pnl_usd": 2741.1178415519216
+          },
+          "2026-05": {
+            "trades": 41,
+            "mean_usd": -13.682134540192854,
+            "variance_usd2": 17554.38515789558,
+            "std_usd": 132.4929626731004,
+            "net_pnl_usd": -560.967516147907
+          },
+          "2026-06": {
+            "trades": 37,
+            "mean_usd": 58.69556876283516,
+            "variance_usd2": 34701.23446400915,
+            "std_usd": 186.2826735475126,
+            "net_pnl_usd": 2171.736044224901
+          },
+          "2026-07": {
+            "trades": 42,
+            "mean_usd": -2.298536073218957,
+            "variance_usd2": 25310.636177451514,
+            "std_usd": 159.09316822997621,
+            "net_pnl_usd": -96.53851507519619
+          },
+          "2026-08": {
+            "trades": 37,
+            "mean_usd": 9.226451799322566,
+            "variance_usd2": 53548.251861727884,
+            "std_usd": 231.4049521115049,
+            "net_pnl_usd": 341.37871657493497
+          },
+          "2026-09": {
+            "trades": 46,
+            "mean_usd": 14.19367387266888,
+            "variance_usd2": 24471.095948386886,
+            "std_usd": 156.43240057093954,
+            "net_pnl_usd": 652.9089981427685
+          },
+          "2026-10": {
+            "trades": 38,
+            "mean_usd": 27.497619993330137,
+            "variance_usd2": 24312.15513434305,
+            "std_usd": 155.92355541849042,
+            "net_pnl_usd": 1044.9095597465453
+          },
+          "2026-11": {
+            "trades": 40,
+            "mean_usd": 21.955150257351637,
+            "variance_usd2": 29337.946818944747,
+            "std_usd": 171.28323566229344,
+            "net_pnl_usd": 878.2060102940654
+          },
+          "2026-12": {
+            "trades": 23,
+            "mean_usd": 28.36013421900985,
+            "variance_usd2": 51505.496712069835,
+            "std_usd": 226.94822473874925,
+            "net_pnl_usd": 652.2830870372266
+          }
+        },
+        "gate_months": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11",
+          "2026-12"
+        ],
+        "month_variance_ratio_all": {
+          "ratio": 3.345651391446507,
+          "max_group": "2026-08",
+          "min_group": "2026-03",
+          "groups": 10
+        },
+        "month_variance_ratio_gate": {
+          "ratio": 3.345651391446507,
+          "max_group": "2026-08",
+          "min_group": "2026-03",
+          "groups": 10
+        },
+        "brown_forsythe": {
+          "f_stat": 0.42994459840116017,
+          "df1": 9,
+          "df2": 351,
+          "p_value": 0.9187184028019724,
+          "groups": 10,
+          "n": 361
+        },
+        "levene": {
+          "f_stat": 0.7893775627389006,
+          "df1": 9,
+          "df2": 351,
+          "p_value": 0.626366092867691,
+          "groups": 10,
+          "n": 361
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 117,
+            "mean_usd": 11.93383109539274,
+            "variance_usd2": 24175.19904455796,
+            "std_usd": 155.48375813749152,
+            "net_pnl_usd": 1396.2582381609507
+          },
+          "ETH": {
+            "trades": 121,
+            "mean_usd": 48.14937994004487,
+            "variance_usd2": 43356.478886123004,
+            "std_usd": 208.22218634459443,
+            "net_pnl_usd": 5826.074972745429
+          },
+          "HYPE": {
+            "trades": 123,
+            "mean_usd": 15.57466924391736,
+            "variance_usd2": 24716.158421894794,
+            "std_usd": 157.21373483857826,
+            "net_pnl_usd": 1915.684317001835
+          }
+        },
+        "by_coin_variance_ratio": {
+          "ratio": 1.7934280005807401,
+          "max_group": "ETH",
+          "min_group": "BTC",
+          "groups": 3
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "mean_usd": 24.185197257616576,
+            "variance_usd2": 26488.306748073297,
+            "std_usd": 162.75228646035453,
+            "net_pnl_usd": 5804.447341827979
+          },
+          "hammer": {
+            "trades": 121,
+            "mean_usd": 27.550166827109397,
+            "variance_usd2": 39888.04340424932,
+            "std_usd": 199.71991238794723,
+            "net_pnl_usd": 3333.570186080237
+          }
+        },
+        "by_underlying_variance_ratio": {
+          "ratio": 1.5058736590307227,
+          "max_group": "hammer",
+          "min_group": "day_of_week_effect",
+          "groups": 2
+        },
+        "gate": {
+          "monthly_variance_ratio": 3.345651391446507,
+          "brown_forsythe_p": 0.9187184028019724,
+          "gate_months": 10,
+          "min_month_trades": 15,
+          "gate_max_variance_ratio": 4.0,
+          "gate_min_bf_p": 0.01,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "monthly_variance_ratio": 3.373454124272897,
+    "brown_forsythe_p": 0.9125982502960549,
+    "gate_months": 10,
+    "min_month_trades": 15,
+    "gate_max_variance_ratio": 4.0,
+    "gate_min_bf_p": 0.01,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
