@@ -1,0 +1,117 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1797948000000
+  },
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6784,
+      "notional_usd": 10000.0,
+      "apr_pct": 6.166745847877359,
+      "net_income_usd": 477.5708200000001,
+      "complete_days": 282,
+      "partial_days_excluded": [
+        "2026-03-14",
+        "2026-12-22"
+      ],
+      "daily_mean_usd": 1.688819035460993,
+      "daily_std_usd": 1.4454434892082642,
+      "daily_median_usd": 2.083182,
+      "daily_min_usd": -4.125072,
+      "daily_max_usd": 4.996301999999999,
+      "best_day": "2026-09-21",
+      "worst_day": "2026-04-05",
+      "positive_day_share": 0.8581560283687943,
+      "negative_days": 40,
+      "downside_deviation_usd": 0.5350157681123762,
+      "sharpe_annualized": 22.3217597990029,
+      "sortino_annualized": 60.30633916262917,
+      "sortino_note": null
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6784,
+      "notional_usd": 10000.0,
+      "apr_pct": 6.1610511247641515,
+      "net_income_usd": 477.1298040000001,
+      "complete_days": 282,
+      "partial_days_excluded": [
+        "2026-03-14",
+        "2026-12-22"
+      ],
+      "daily_mean_usd": 1.6876698900709222,
+      "daily_std_usd": 1.5833468035982459,
+      "daily_median_usd": 2.1940359999999997,
+      "daily_min_usd": -4.4867170000000005,
+      "daily_max_usd": 4.668627,
+      "best_day": "2026-09-21",
+      "worst_day": "2026-04-16",
+      "positive_day_share": 0.851063829787234,
+      "negative_days": 42,
+      "downside_deviation_usd": 0.7135411501052414,
+      "sharpe_annualized": 20.36375600343195,
+      "sortino_annualized": 45.187145790446706,
+      "sortino_note": null
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6784,
+      "notional_usd": 10000.0,
+      "apr_pct": 9.702985462853773,
+      "net_income_usd": 751.4275500000001,
+      "complete_days": 282,
+      "partial_days_excluded": [
+        "2026-03-14",
+        "2026-12-22"
+      ],
+      "daily_mean_usd": 2.658225716312057,
+      "daily_std_usd": 1.754683171870602,
+      "daily_median_usd": 2.7062100000000004,
+      "daily_min_usd": -1.919067,
+      "daily_max_usd": 13.757545,
+      "best_day": "2026-10-30",
+      "worst_day": "2026-05-20",
+      "positive_day_share": 0.9645390070921985,
+      "negative_days": 10,
+      "downside_deviation_usd": 0.15152232812304015,
+      "sharpe_annualized": 28.942735541186806,
+      "sortino_annualized": 335.16730920859817,
+      "sortino_note": null
+    }
+  },
+  "basket": {
+    "label": "BASKET",
+    "hours": 6784,
+    "notional_usd": 30000.0,
+    "apr_pct": 7.3435941451650955,
+    "net_income_usd": 1706.1281740000002,
+    "complete_days": 282,
+    "partial_days_excluded": [
+      "2026-03-14",
+      "2026-12-22"
+    ],
+    "daily_mean_usd": 6.034714641843972,
+    "daily_std_usd": 3.5147648495473014,
+    "daily_median_usd": 6.37899,
+    "daily_min_usd": -7.078495,
+    "daily_max_usd": 17.873013,
+    "best_day": "2026-09-21",
+    "worst_day": "2026-04-19",
+    "positive_day_share": 0.9645390070921985,
+    "negative_days": 10,
+    "downside_deviation_usd": 0.8044556074678922,
+    "sharpe_annualized": 32.80249640692161,
+    "sortino_annualized": 143.3181151056261,
+    "sortino_note": null
+  },
+  "basket_apr_pct": 7.3435941451650955,
+  "gate": {
+    "basket_daily_sharpe_annualized": 32.80249640692161,
+    "basket_daily_sortino_annualized": 143.3181151056261,
+    "min_basket_daily_sharpe": 1.0,
+    "complete_days": 282,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
