@@ -1,0 +1,231 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798034400000
+  },
+  "bars": {
+    "BTC": 6808,
+    "ETH": 6808,
+    "HYPE": 6806
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9557570013261476,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.801392324092695,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.4990575752317428,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834063,
+        "pooled": {
+          "trades": 361,
+          "net_pnl_usd": 9755.155122834063,
+          "win_trades": 153,
+          "loss_trades": 208,
+          "gross_wins_usd": 28082.734321936437,
+          "gross_losses_usd": 18327.579199102373,
+          "win_gini": 0.4584243635309275,
+          "loss_gini": 0.23712077056797365,
+          "effective_wins": 82.37465287920135,
+          "effective_losses": 175.31949718181403,
+          "top_decile_wins_share": 0.32257031473905873,
+          "top_decile_wins_count": 16,
+          "profit_factor": 1.5322664284714613,
+          "win_rate": 0.42382271468144045
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "net_pnl_usd": 6213.812566629296,
+            "win_trades": 103,
+            "loss_trades": 137,
+            "gross_wins_usd": 18078.66539179732,
+            "gross_losses_usd": 11864.852825168025,
+            "win_gini": 0.43771084803242366,
+            "loss_gini": 0.25088212066380344,
+            "effective_wins": 61.27379605717291,
+            "effective_losses": 113.87204120445524,
+            "top_decile_wins_share": 0.3056042146770505,
+            "top_decile_wins_count": 11,
+            "profit_factor": 1.5237159413767356,
+            "win_rate": 0.42916666666666664
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3541.3425562047696,
+            "win_trades": 50,
+            "loss_trades": 71,
+            "gross_wins_usd": 10004.068930139116,
+            "gross_losses_usd": 6462.726373934346,
+            "win_gini": 0.4908950763157893,
+            "loss_gini": 0.20776316098135394,
+            "effective_wins": 23.60545115648791,
+            "effective_losses": 61.450922935930784,
+            "top_decile_wins_share": 0.3467633933746281,
+            "top_decile_wins_count": 5,
+            "profit_factor": 1.5479641797133503,
+            "win_rate": 0.4132231404958678
+          }
+        },
+        "gate": {
+          "win_gini": 0.4584243635309275,
+          "effective_wins": 82.37465287920135,
+          "gate_max_win_gini": 0.65,
+          "gate_min_effective_wins": 40.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8374735892733969,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.6991146032118325,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.3497942762271773,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "pooled": {
+          "trades": 361,
+          "net_pnl_usd": 9138.017527908214,
+          "win_trades": 153,
+          "loss_trades": 208,
+          "gross_wins_usd": 27707.103724263143,
+          "gross_losses_usd": 18569.086196354925,
+          "win_gini": 0.4623515568847334,
+          "loss_gini": 0.23299215248685767,
+          "effective_wins": 81.72256371291496,
+          "effective_losses": 176.3094178683229,
+          "top_decile_wins_share": 0.3243763178212603,
+          "top_decile_wins_count": 16,
+          "profit_factor": 1.492109166346699,
+          "win_rate": 0.42382271468144045
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "net_pnl_usd": 5804.447341827979,
+            "win_trades": 103,
+            "loss_trades": 137,
+            "gross_wins_usd": 17812.53336898373,
+            "gross_losses_usd": 12008.08602715575,
+            "win_gini": 0.44158837454363664,
+            "loss_gini": 0.24639449152952064,
+            "effective_wins": 60.86958643014353,
+            "effective_losses": 114.57368684780778,
+            "top_decile_wins_share": 0.3072365096392157,
+            "top_decile_wins_count": 11,
+            "profit_factor": 1.4833782276960277,
+            "win_rate": 0.42916666666666664
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3333.570186080237,
+            "win_trades": 50,
+            "loss_trades": 71,
+            "gross_wins_usd": 9894.570355279411,
+            "gross_losses_usd": 6561.000169199175,
+            "win_gini": 0.4945887441194392,
+            "loss_gini": 0.2044574852945582,
+            "effective_wins": 23.414832549031946,
+            "effective_losses": 61.743396192904704,
+            "top_decile_wins_share": 0.3489006553846409,
+            "top_decile_wins_count": 5,
+            "profit_factor": 1.508088721248597,
+            "win_rate": 0.4132231404958678
+          }
+        },
+        "gate": {
+          "win_gini": 0.4623515568847334,
+          "effective_wins": 81.72256371291496,
+          "gate_max_win_gini": 0.65,
+          "gate_min_effective_wins": 40.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "win_gini": 0.4584243635309275,
+    "effective_wins": 82.37465287920135,
+    "gate_max_win_gini": 0.65,
+    "gate_min_effective_wins": 40.0,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
