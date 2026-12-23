@@ -1,0 +1,266 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798034400000
+  },
+  "bars": {
+    "BTC": 6808,
+    "ETH": 6808,
+    "HYPE": 6806
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9557570013261476,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.801392324092695,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.4990575752317428,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834065,
+        "convention": "exit order; net>0 winning, zero/loss breaks a win streak; iid expectation by seeded Monte Carlo simulation",
+        "pooled": {
+          "trades": 361,
+          "winning_trades": 153,
+          "win_rate": 0.42382271468144045,
+          "net_pnl_usd": 9755.155122834065,
+          "longest_win_streak": 7,
+          "longest_win_streak_pnl_usd": 1777.9819846428418,
+          "top_win_streak_pnl_usd": 2126.39370821593,
+          "top_win_streak_length": 4,
+          "top_win_streak_share_of_pooled_net": 0.21797641159376774,
+          "win_streaks_ge3": 30,
+          "win_streaks_ge5": 5,
+          "win_streaks_total": 63,
+          "iid_expected_longest": {
+            "method": "seeded Monte Carlo simulation",
+            "sims": 10000,
+            "seed": 74,
+            "expected_longest": 6.4281,
+            "p95_longest": 9.0
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "winning_trades": 103,
+            "win_rate": 0.42916666666666664,
+            "net_pnl_usd": 6213.812566629294,
+            "longest_win_streak": 8,
+            "longest_win_streak_pnl_usd": 1225.0666287850856,
+            "top_win_streak_pnl_usd": 1573.2761299232468,
+            "top_win_streak_length": 3,
+            "top_win_streak_share_of_pooled_net": 0.1612763826010979,
+            "win_streaks_ge3": 20,
+            "win_streaks_ge5": 5,
+            "win_streaks_total": 38,
+            "iid_expected_longest": {
+              "method": "seeded Monte Carlo simulation",
+              "sims": 10000,
+              "seed": 74,
+              "expected_longest": 6.0261,
+              "p95_longest": 9.0
+            }
+          },
+          "hammer": {
+            "trades": 121,
+            "winning_trades": 50,
+            "win_rate": 0.4132231404958678,
+            "net_pnl_usd": 3541.3425562047687,
+            "longest_win_streak": 4,
+            "longest_win_streak_pnl_usd": 1097.487108805207,
+            "top_win_streak_pnl_usd": 1182.798606548182,
+            "top_win_streak_length": 1,
+            "top_win_streak_share_of_pooled_net": 0.12124856977205666,
+            "win_streaks_ge3": 7,
+            "win_streaks_ge5": 0,
+            "win_streaks_total": 29,
+            "iid_expected_longest": {
+              "method": "seeded Monte Carlo simulation",
+              "sims": 10000,
+              "seed": 74,
+              "expected_longest": 5.0065,
+              "p95_longest": 8.0
+            }
+          }
+        },
+        "gate": {
+          "longest_win_streak": 7,
+          "gate_min_longest_win_streak": 8,
+          "top_win_streak_pnl_usd": 2126.39370821593,
+          "top_win_streak_share_of_pooled_net": 0.21797641159376774,
+          "gate_max_top_streak_share": 0.25,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8374735892733969,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.6991146032118325,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.3497942762271773,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "convention": "exit order; net>0 winning, zero/loss breaks a win streak; iid expectation by seeded Monte Carlo simulation",
+        "pooled": {
+          "trades": 361,
+          "winning_trades": 153,
+          "win_rate": 0.42382271468144045,
+          "net_pnl_usd": 9138.017527908214,
+          "longest_win_streak": 7,
+          "longest_win_streak_pnl_usd": 1766.1610703534066,
+          "top_win_streak_pnl_usd": 2118.5406815738556,
+          "top_win_streak_length": 4,
+          "top_win_streak_share_of_pooled_net": 0.23183810658095896,
+          "win_streaks_ge3": 30,
+          "win_streaks_ge5": 5,
+          "win_streaks_total": 63,
+          "iid_expected_longest": {
+            "method": "seeded Monte Carlo simulation",
+            "sims": 10000,
+            "seed": 74,
+            "expected_longest": 6.4281,
+            "p95_longest": 9.0
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "winning_trades": 103,
+            "win_rate": 0.42916666666666664,
+            "net_pnl_usd": 5804.447341827978,
+            "longest_win_streak": 8,
+            "longest_win_streak_pnl_usd": 1209.3544027304358,
+            "top_win_streak_pnl_usd": 1567.2093854018412,
+            "top_win_streak_length": 3,
+            "top_win_streak_share_of_pooled_net": 0.17150430939921732,
+            "win_streaks_ge3": 20,
+            "win_streaks_ge5": 5,
+            "win_streaks_total": 38,
+            "iid_expected_longest": {
+              "method": "seeded Monte Carlo simulation",
+              "sims": 10000,
+              "seed": 74,
+              "expected_longest": 6.0261,
+              "p95_longest": 9.0
+            }
+          },
+          "hammer": {
+            "trades": 121,
+            "winning_trades": 50,
+            "win_rate": 0.4132231404958678,
+            "net_pnl_usd": 3333.570186080236,
+            "longest_win_streak": 4,
+            "longest_win_streak_pnl_usd": 1089.3941341322093,
+            "top_win_streak_pnl_usd": 1175.7237028498494,
+            "top_win_streak_length": 1,
+            "top_win_streak_share_of_pooled_net": 0.1286628854955791,
+            "win_streaks_ge3": 7,
+            "win_streaks_ge5": 0,
+            "win_streaks_total": 29,
+            "iid_expected_longest": {
+              "method": "seeded Monte Carlo simulation",
+              "sims": 10000,
+              "seed": 74,
+              "expected_longest": 5.0065,
+              "p95_longest": 8.0
+            }
+          }
+        },
+        "gate": {
+          "longest_win_streak": 7,
+          "gate_min_longest_win_streak": 8,
+          "top_win_streak_pnl_usd": 2118.5406815738556,
+          "top_win_streak_share_of_pooled_net": 0.23183810658095896,
+          "gate_max_top_streak_share": 0.25,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "longest_win_streak": 7,
+    "gate_min_longest_win_streak": 8,
+    "top_win_streak_pnl_usd": 2126.39370821593,
+    "top_win_streak_share_of_pooled_net": 0.21797641159376774,
+    "gate_max_top_streak_share": 0.25,
+    "min_trades": 30,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
