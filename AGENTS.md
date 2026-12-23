@@ -822,6 +822,20 @@ winners: winner_heteroskedasticity PASS ratio3.37 BFp0.913, winner_winsorization
 losers: winner_trade_duration FAIL corr0.466, winner_max_consecutive_losses FAIL 17/-1700.28, carry_funding_monthly_seasonality FAIL spread8.30pp, forward_paper_v15 OOS cum -765.78 n=13 PF0.28
 verdict: Risk-shape batch: counted print identical to batch 72 (+9755.16/361/PF1.53, no new closes), not new alpha; variance stable and edge survives 5pct winsorization with stop-capped tail, but expectancy is duration-loaded (corr +0.47) and losing streaks run 17 trades/-1700; carry seasonal (Apr 1.28pct vs Aug 9.57pct APR) yet income-curve DD tiny; forward OOS day15 silent cum -765.78 n=13 PF0.28; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=74 -->
+batch: 74
+date: 2026-12-23
+commits: 47
+strategies: 7
+trades: 361
+net_usd: 9755.16
+gross_usd: 12375.81
+fees_usd: 2620.65
+pf: 1.53
+winners: winner_gini_concentration PASS winGini0.458 eff82.4, winner_coin_side_matrix PASS 5/6 cells, forward_paper_v16 harness PASS silent
+losers: winner_median_expectancy FAIL median-31.94 IQM-22.02, winner_consecutive_wins FAIL longest7 iid6.43, carry_funding_level_correlation FAIL meanRho0.195, carry_funding_acf_decay FAIL half-life5.9h, forward_paper_v16 OOS cum -765.78 n=13 PF0.28
+verdict: Central-tendency batch: counted print identical to batch 72/73 (+9755.16/361/PF1.53, no new closes), not new alpha; typical trade loses (median -31.94, IQM -22.02 FAIL) yet wins broad (Gini 0.458 PASS) and 5/6 coin-side cells positive; win streaks iid-like while losses cluster; carry not single-factor hourly (rho 0.195) and funding half-life only 5.9h; forward OOS day16 silent cum -765.78 n=13 PF0.28; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
