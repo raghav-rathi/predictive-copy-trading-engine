@@ -1,0 +1,83 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798034400000
+  },
+  "hours": 6808,
+  "complete_days": 283,
+  "per_coin": {
+    "BTC": {
+      "label": "BTC",
+      "hours": 6808,
+      "mean_hourly_rate": 7.053670152761458e-06,
+      "apr_pct": 6.179015053819038,
+      "hourly_std": 8.024237347958778e-06,
+      "net_income_usd": 480.21386400000006,
+      "positive_hour_share": 0.8202115158636898
+    },
+    "ETH": {
+      "label": "ETH",
+      "hours": 6808,
+      "mean_hourly_rate": 7.029080669800236e-06,
+      "apr_pct": 6.157474666745006,
+      "hourly_std": 8.768801628514772e-06,
+      "net_income_usd": 478.53981200000004,
+      "positive_hour_share": 0.8268213866039953
+    },
+    "HYPE": {
+      "label": "HYPE",
+      "hours": 6808,
+      "mean_hourly_rate": 1.1064993639835489e-05,
+      "apr_pct": 9.692934428495889,
+      "hourly_std": 1.3389771739039827e-05,
+      "net_income_usd": 753.3047670000001,
+      "positive_hour_share": 0.9024676850763808
+    }
+  },
+  "hourly_pairwise": {
+    "BTC-ETH": {
+      "pearson": 0.4196650481159782,
+      "spearman": 0.4642387398746296,
+      "n": 6808
+    },
+    "BTC-HYPE": {
+      "pearson": 0.1370399300038242,
+      "spearman": 0.16273449812133606,
+      "n": 6808
+    },
+    "ETH-HYPE": {
+      "pearson": 0.028563551114286753,
+      "spearman": 0.10009335913563866,
+      "n": 6808
+    }
+  },
+  "daily_pairwise": {
+    "BTC-ETH": {
+      "pearson": 0.5600726432063236,
+      "spearman": 0.596003640575622,
+      "n": 283
+    },
+    "BTC-HYPE": {
+      "pearson": 0.2680776222657081,
+      "spearman": 0.265575362093118,
+      "n": 283
+    },
+    "ETH-HYPE": {
+      "pearson": 0.1358761552983035,
+      "spearman": 0.1400357064124453,
+      "n": 283
+    }
+  },
+  "basket_apr_pct": 7.343141383019977,
+  "basket_net_income_usd": 1712.058443,
+  "gate": {
+    "mean_pairwise_hourly_pearson": 0.19508950974469638,
+    "mean_pairwise_hourly_spearman": 0.24235553237720142,
+    "mean_pairwise_daily_pearson": 0.3213421402567784,
+    "min_mean_pairwise_pearson": 0.3,
+    "hours": 6808,
+    "complete_days": 283,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
