@@ -1,0 +1,234 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798034400000
+  },
+  "bars": {
+    "BTC": 6808,
+    "ETH": 6808,
+    "HYPE": 6806
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 6213.812566629296,
+          "gross_pnl_usd": 7932.26760868521,
+          "total_fees_usd": 1718.4550420559146,
+          "sharpe": 1.9557570013261476,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 25.890885694288734,
+          "profit_factor": 1.5237159413767356,
+          "end_equity": 36213.8125666293
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.801392324092695,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9755.155122834063,
+        "gross_pnl_usd": 12375.808971070459,
+        "total_fees_usd": 2620.653848236395,
+        "sharpe": 2.4990575752317428,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 27.022590367961392,
+        "profit_factor": 1.5322664284714613,
+        "end_equity": 69755.15512283407
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9755.155122834063,
+        "pooled": {
+          "trades": 361,
+          "net_pnl_usd": 9755.155122834063,
+          "mean_usd": 27.022590367961392,
+          "median_usd": -31.940916525090973,
+          "q25_usd": -109.56350103785996,
+          "q75_usd": 112.7090481428171,
+          "interquartile_mean_usd": -22.02271547216456,
+          "interquartile_trades": 181,
+          "trimmed_mean_10pct_usd": -2.6371702926840688,
+          "trimmed_trades": 289,
+          "share_positive": 0.42382271468144045,
+          "share_above_mean": 0.3767313019390582,
+          "mean_median_gap_usd": 58.96350689305237,
+          "profit_factor": 1.5322664284714613,
+          "win_rate": 0.42382271468144045
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "net_pnl_usd": 6213.812566629296,
+            "mean_usd": 25.890885694288734,
+            "median_usd": -27.817876386747713,
+            "q25_usd": -107.80835104306088,
+            "q75_usd": 115.45908150774021,
+            "interquartile_mean_usd": -18.249333501046074,
+            "interquartile_trades": 120,
+            "trimmed_mean_10pct_usd": 0.2995587922708012,
+            "trimmed_trades": 192,
+            "share_positive": 0.42916666666666664,
+            "share_above_mean": 0.37916666666666665,
+            "mean_median_gap_usd": 53.70876208103645,
+            "profit_factor": 1.5237159413767356,
+            "win_rate": 0.42916666666666664
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3541.3425562047696,
+            "mean_usd": 29.26729385293198,
+            "median_usd": -43.481496838108214,
+            "q25_usd": -111.33659846361458,
+            "q75_usd": 86.99468568626493,
+            "interquartile_mean_usd": -28.81053653201391,
+            "interquartile_trades": 61,
+            "trimmed_mean_10pct_usd": -8.526125267421236,
+            "trimmed_trades": 97,
+            "share_positive": 0.4132231404958678,
+            "share_above_mean": 0.371900826446281,
+            "mean_median_gap_usd": 72.7487906910402,
+            "profit_factor": 1.5479641797133503,
+            "win_rate": 0.4132231404958678
+          }
+        },
+        "gate": {
+          "interquartile_mean_usd": -22.02271547216456,
+          "median_usd": -31.940916525090973,
+          "gate_min_median_usd": -25.0,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 240,
+          "win_rate": 0.42916666666666664,
+          "net_pnl_usd": 5804.447341827979,
+          "gross_pnl_usd": 7891.99888491457,
+          "total_fees_usd": 2087.551543086592,
+          "sharpe": 1.8374735892733969,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 24.185197257616576,
+          "profit_factor": 1.4833782276960277,
+          "end_equity": 35804.447341827974
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.6991146032118325,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 361,
+        "win_rate": 0.42382271468144045,
+        "net_pnl_usd": 9138.017527908214,
+        "gross_pnl_usd": 12324.66907040746,
+        "total_fees_usd": 3186.6515424992467,
+        "sharpe": 2.3497942762271773,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 25.313067944344084,
+        "profit_factor": 1.492109166346699,
+        "end_equity": 69138.0175279082
+      },
+      "analysis": {
+        "trades": 361,
+        "total_net_pnl_usd": 9138.017527908214,
+        "pooled": {
+          "trades": 361,
+          "net_pnl_usd": 9138.017527908214,
+          "mean_usd": 25.313067944344084,
+          "median_usd": -33.011440257320935,
+          "q25_usd": -110.09854894348906,
+          "q75_usd": 109.9071575741671,
+          "interquartile_mean_usd": -23.4818397926372,
+          "interquartile_trades": 181,
+          "trimmed_mean_10pct_usd": -4.170085771310069,
+          "trimmed_trades": 289,
+          "share_positive": 0.42382271468144045,
+          "share_above_mean": 0.3767313019390582,
+          "mean_median_gap_usd": 58.32450820166502,
+          "profit_factor": 1.492109166346699,
+          "win_rate": 0.42382271468144045
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 240,
+            "net_pnl_usd": 5804.447341827979,
+            "mean_usd": 24.185197257616576,
+            "median_usd": -28.902111206083212,
+            "q25_usd": -108.48009226365546,
+            "q75_usd": 113.45201778451926,
+            "interquartile_mean_usd": -19.713957903135803,
+            "interquartile_trades": 120,
+            "trimmed_mean_10pct_usd": -1.199451790770335,
+            "trimmed_trades": 192,
+            "share_positive": 0.42916666666666664,
+            "share_above_mean": 0.37916666666666665,
+            "mean_median_gap_usd": 53.087308463699785,
+            "profit_factor": 1.4833782276960277,
+            "win_rate": 0.42916666666666664
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3333.570186080237,
+            "mean_usd": 27.550166827109397,
+            "median_usd": -45.105717151923244,
+            "q25_usd": -112.02054189549949,
+            "q75_usd": 85.82417376359382,
+            "interquartile_mean_usd": -30.268945558796023,
+            "interquartile_trades": 61,
+            "trimmed_mean_10pct_usd": -10.078144571547913,
+            "trimmed_trades": 97,
+            "share_positive": 0.4132231404958678,
+            "share_above_mean": 0.371900826446281,
+            "mean_median_gap_usd": 72.65588397903264,
+            "profit_factor": 1.508088721248597,
+            "win_rate": 0.4132231404958678
+          }
+        },
+        "gate": {
+          "interquartile_mean_usd": -23.4818397926372,
+          "median_usd": -33.011440257320935,
+          "gate_min_median_usd": -25.0,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "interquartile_mean_usd": -22.02271547216456,
+    "median_usd": -31.940916525090973,
+    "gate_min_median_usd": -25.0,
+    "min_trades": 30,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
