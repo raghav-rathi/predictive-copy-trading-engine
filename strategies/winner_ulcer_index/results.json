@@ -1,0 +1,207 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798120800000
+  },
+  "bars": {
+    "BTC": 6832,
+    "ETH": 6832,
+    "HYPE": 6830
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 242,
+          "win_rate": 0.4256198347107438,
+          "net_pnl_usd": 5954.206346144367,
+          "gross_pnl_usd": 7684.6138506686,
+          "total_fees_usd": 1730.4075045242312,
+          "sharpe": 1.8617577739345121,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 24.604158455142013,
+          "profit_factor": 1.4910904745295963,
+          "end_equity": 35896.201025301154
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.7982247962610696,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 363,
+        "win_rate": 0.4214876033057851,
+        "net_pnl_usd": 9495.548902349135,
+        "gross_pnl_usd": 12128.155213053848,
+        "total_fees_usd": 2632.606310704712,
+        "sharpe": 2.4181775244528283,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 26.158536921072,
+        "profit_factor": 1.5108653455591325,
+        "end_equity": 69437.54358150592
+      },
+      "analysis": {
+        "trades": 363,
+        "total_net_pnl_usd": 9495.548902349135,
+        "pooled": {
+          "trades": 363,
+          "days": 281,
+          "net_pnl_usd": 9495.548902349135,
+          "ulcer_pct": 1.1149429864016596,
+          "pain_index_pct": 0.788911027179507,
+          "max_dd_pct": 3.153029857801231,
+          "annualised_return_pct": 21.026184222945645,
+          "martin_ratio": 18.85852862378645,
+          "underwater_day_share": 0.797153024911032,
+          "final_equity_usd": 69495.54890234914
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 242,
+            "days": 281,
+            "net_pnl_usd": 5954.206346144367,
+            "ulcer_pct": 1.0394187049043295,
+            "pain_index_pct": 0.7764378743364032,
+            "max_dd_pct": 2.497576446912426,
+            "annualised_return_pct": 13.077123734136876,
+            "martin_ratio": 12.581189536453959,
+            "underwater_day_share": 0.8113879003558719,
+            "final_equity_usd": 65954.20634614438
+          },
+          "hammer": {
+            "trades": 121,
+            "days": 274,
+            "net_pnl_usd": 3541.3425562047696,
+            "ulcer_pct": 0.6505963362031159,
+            "pain_index_pct": 0.5107551844918466,
+            "max_dd_pct": 1.3816797711248994,
+            "annualised_return_pct": 7.938542694710771,
+            "martin_ratio": 12.201948048217046,
+            "underwater_day_share": 0.8284671532846716,
+            "final_equity_usd": 63541.34255620477
+          }
+        },
+        "gate": {
+          "ulcer_pct": 1.1149429864016596,
+          "martin_ratio": 18.85852862378645,
+          "gate_max_ulcer_pct": 2.0,
+          "gate_min_martin": 2.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 242,
+          "win_rate": 0.4256198347107438,
+          "net_pnl_usd": 5545.650033884791,
+          "gross_pnl_usd": 7647.615893757087,
+          "total_fees_usd": 2101.965859872297,
+          "sharpe": 1.7433759931368111,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 22.91590923092889,
+          "profit_factor": 1.4520830501434014,
+          "end_equity": 35488.061640976615
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.69612704000538,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 363,
+        "win_rate": 0.4214876033057851,
+        "net_pnl_usd": 8879.220219965027,
+        "gross_pnl_usd": 12080.286079249978,
+        "total_fees_usd": 3201.0658592849513,
+        "sharpe": 2.269084971466514,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 24.460661762989055,
+        "profit_factor": 1.471599487958274,
+        "end_equity": 68821.63182705684
+      },
+      "analysis": {
+        "trades": 363,
+        "total_net_pnl_usd": 8879.220219965027,
+        "pooled": {
+          "trades": 363,
+          "days": 281,
+          "net_pnl_usd": 8879.220219965027,
+          "ulcer_pct": 1.150626297770221,
+          "pain_index_pct": 0.823135829421449,
+          "max_dd_pct": 3.2363902658854693,
+          "annualised_return_pct": 19.63384835242643,
+          "martin_ratio": 17.063618648795465,
+          "underwater_day_share": 0.797153024911032,
+          "final_equity_usd": 68879.22021996502
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 242,
+            "days": 281,
+            "net_pnl_usd": 5545.650033884791,
+            "ulcer_pct": 1.1066627797847919,
+            "pain_index_pct": 0.8447876504082867,
+            "max_dd_pct": 2.5492642944050417,
+            "annualised_return_pct": 12.168115429485171,
+            "martin_ratio": 10.99532364488797,
+            "underwater_day_share": 0.8113879003558719,
+            "final_equity_usd": 65545.65003388478
+          },
+          "hammer": {
+            "trades": 121,
+            "days": 274,
+            "net_pnl_usd": 3333.570186080237,
+            "ulcer_pct": 0.6872822137703645,
+            "pain_index_pct": 0.5388161405867736,
+            "max_dd_pct": 1.436801770123575,
+            "annualised_return_pct": 7.468633216164422,
+            "martin_ratio": 10.866908915323465,
+            "underwater_day_share": 0.8284671532846716,
+            "final_equity_usd": 63333.57018608024
+          }
+        },
+        "gate": {
+          "ulcer_pct": 1.150626297770221,
+          "martin_ratio": 17.063618648795465,
+          "gate_max_ulcer_pct": 2.0,
+          "gate_min_martin": 2.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "ulcer_pct": 1.1149429864016596,
+    "martin_ratio": 18.85852862378645,
+    "gate_max_ulcer_pct": 2.0,
+    "gate_min_martin": 2.0,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}

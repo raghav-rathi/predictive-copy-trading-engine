@@ -1,0 +1,189 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798120800000
+  },
+  "bars": {
+    "BTC": 6832,
+    "ETH": 6832,
+    "HYPE": 6830
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 242,
+          "win_rate": 0.4256198347107438,
+          "net_pnl_usd": 5954.206346144367,
+          "gross_pnl_usd": 7684.6138506686,
+          "total_fees_usd": 1730.4075045242312,
+          "sharpe": 1.8617577739345121,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 24.604158455142013,
+          "profit_factor": 1.4910904745295963,
+          "end_equity": 35896.201025301154
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.7982247962610696,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 363,
+        "win_rate": 0.4214876033057851,
+        "net_pnl_usd": 9495.548902349135,
+        "gross_pnl_usd": 12128.155213053848,
+        "total_fees_usd": 2632.606310704712,
+        "sharpe": 2.4181775244528283,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 26.158536921072,
+        "profit_factor": 1.5108653455591325,
+        "end_equity": 69437.54358150592
+      },
+      "analysis": {
+        "trades": 363,
+        "total_net_pnl_usd": 9495.548902349135,
+        "pooled": {
+          "trades": 363,
+          "net_pnl_usd": 9495.548902349132,
+          "r2": 0.9221530369496286,
+          "k_ratio": 3.432266105336175,
+          "slope_usd_per_trade": 22.58152239054075,
+          "intercept_usd": 1873.3053321240604,
+          "resid_std_usd": 689.4243528938388
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 242,
+            "net_pnl_usd": 5954.206346144368,
+            "r2": 0.7198737798207222,
+            "k_ratio": 1.596427627288372,
+            "slope_usd_per_trade": 16.85708310399057,
+            "intercept_usd": 1677.1247639504481,
+            "resid_std_usd": 737.6565922947617
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3541.3425562047687,
+            "r2": 0.8964224741722493,
+            "k_ratio": 2.9174565532509864,
+            "slope_usd_per_trade": 37.242945088656676,
+            "intercept_usd": 58.281824650225644,
+            "resid_std_usd": 445.8815834757207
+          }
+        },
+        "gate": {
+          "r2": 0.9221530369496286,
+          "k_ratio": 3.432266105336175,
+          "gate_min_r2": 0.85,
+          "gate_min_k_ratio": 1.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 242,
+          "win_rate": 0.4256198347107438,
+          "net_pnl_usd": 5545.650033884791,
+          "gross_pnl_usd": 7647.615893757087,
+          "total_fees_usd": 2101.965859872297,
+          "sharpe": 1.7433759931368111,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 22.91590923092889,
+          "profit_factor": 1.4520830501434014,
+          "end_equity": 35488.061640976615
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.69612704000538,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 363,
+        "win_rate": 0.4214876033057851,
+        "net_pnl_usd": 8879.220219965027,
+        "gross_pnl_usd": 12080.286079249978,
+        "total_fees_usd": 3201.0658592849513,
+        "sharpe": 2.269084971466514,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 24.460661762989055,
+        "profit_factor": 1.471599487958274,
+        "end_equity": 68821.63182705684
+      },
+      "analysis": {
+        "trades": 363,
+        "total_net_pnl_usd": 8879.220219965027,
+        "pooled": {
+          "trades": 363,
+          "net_pnl_usd": 8879.22021996503,
+          "r2": 0.9092989653582366,
+          "k_ratio": 3.1575302239206144,
+          "slope_usd_per_trade": 20.787070267409796,
+          "intercept_usd": 1901.311052485864,
+          "resid_std_usd": 689.8586621855899
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 242,
+            "net_pnl_usd": 5545.65003388479,
+            "r2": 0.6744142077634594,
+            "k_ratio": 1.4332718484604625,
+            "slope_usd_per_trade": 15.075351749353551,
+            "intercept_usd": 1696.3271253481391,
+            "resid_std_usd": 734.7843850220247
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3333.570186080234,
+            "r2": 0.8871118588395008,
+            "k_ratio": 2.7800066003430555,
+            "slope_usd_per_trade": 35.401275271469224,
+            "intercept_usd": 68.10641603615977,
+            "resid_std_usd": 444.7879318999616
+          }
+        },
+        "gate": {
+          "r2": 0.9092989653582366,
+          "k_ratio": 3.1575302239206144,
+          "gate_min_r2": 0.85,
+          "gate_min_k_ratio": 1.0,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "r2": 0.9221530369496286,
+    "k_ratio": 3.432266105336175,
+    "gate_min_r2": 0.85,
+    "gate_min_k_ratio": 1.0,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}

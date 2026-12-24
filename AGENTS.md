@@ -836,6 +836,20 @@ winners: winner_gini_concentration PASS winGini0.458 eff82.4, winner_coin_side_m
 losers: winner_median_expectancy FAIL median-31.94 IQM-22.02, winner_consecutive_wins FAIL longest7 iid6.43, carry_funding_level_correlation FAIL meanRho0.195, carry_funding_acf_decay FAIL half-life5.9h, forward_paper_v16 OOS cum -765.78 n=13 PF0.28
 verdict: Central-tendency batch: counted print identical to batch 72/73 (+9755.16/361/PF1.53, no new closes), not new alpha; typical trade loses (median -31.94, IQM -22.02 FAIL) yet wins broad (Gini 0.458 PASS) and 5/6 coin-side cells positive; win streaks iid-like while losses cluster; carry not single-factor hourly (rho 0.195) and funding half-life only 5.9h; forward OOS day16 silent cum -765.78 n=13 PF0.28; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=75 -->
+batch: 75
+date: 2026-12-24
+commits: 30
+strategies: 5
+trades: 363
+net_usd: 9495.55
+gross_usd: 12128.16
+fees_usd: 2632.61
+pf: 1.51
+winners: winner_omega_ratio PASS Omega5 1.391 Omega20 1.098, winner_ulcer_index PASS ulcer1.115pct martin18.86 flattered, winner_equity_curve_r2 PASS R2 0.922 K3.43, forward_paper_v17 harness PASS
+losers: carry_funding_rank_stability FAIL persistence0.526 tau0.240, forward_paper_v17 OOS cum -1077.55 n=15 PF0.22, dow curve R2 0.720 alone
+verdict: Distribution-shape batch: counted print +9495.55/363/PF1.51 is dow+hammer re-run extended 1 day (2 new closes -259.61), not new alpha; Omega/Ulcer/curve-R2 gates pass in-sample (Martin and pooled-R2 flattered, dow alone bends), carry rank persistence fails so rotation stays off; forward OOS day17 cum -1077.55 n=15 PF0.22 deteriorating; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
