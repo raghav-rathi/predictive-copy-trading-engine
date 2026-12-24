@@ -1,0 +1,31 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798120800000
+  },
+  "hours": 6832,
+  "roll_days": 7,
+  "rank_stats": {
+    "days": 284,
+    "observations": 270,
+    "top_persistence": 0.5259259259259259,
+    "mean_tau": 0.23950617283950615,
+    "tau_positive_share": 0.7185185185185186,
+    "leader_share": {
+      "BTC": 0.11481481481481481,
+      "ETH": 0.24444444444444444,
+      "HYPE": 0.6407407407407407
+    }
+  },
+  "basket_apr_pct": 7.35370626241218,
+  "basket_net_income_usd": 1720.5657940000003,
+  "gate": {
+    "top_persistence": 0.5259259259259259,
+    "mean_tau": 0.23950617283950615,
+    "min_top_persistence": 0.55,
+    "min_mean_tau": 0.2,
+    "hours": 6832,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
