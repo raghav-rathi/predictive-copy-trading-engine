@@ -1,0 +1,77 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798207200000
+  },
+  "hours": 6856,
+  "roll_hours": 168,
+  "forward_hours": 168,
+  "sample_step_hours": 24,
+  "volatility_stats": {
+    "observations": 272,
+    "quintiles": [
+      {
+        "quintile": 1,
+        "n": 55,
+        "trailing_std_min_bp": 0.007428953213524971,
+        "trailing_std_max_bp": 0.03375997783788446,
+        "trailing_std_mean_bp": 0.026762593528962965,
+        "trailing_apr_pct": 9.370190721948054,
+        "forward_apr_pct": 8.429818642510822,
+        "forward_apr_median_pct": 8.361003726190477
+      },
+      {
+        "quintile": 2,
+        "n": 55,
+        "trailing_std_min_bp": 0.03407611316322752,
+        "trailing_std_max_bp": 0.04664158043484513,
+        "trailing_std_mean_bp": 0.040956943306766996,
+        "trailing_apr_pct": 7.5008702193073615,
+        "forward_apr_pct": 8.101912473809525,
+        "forward_apr_median_pct": 8.283091347619049
+      },
+      {
+        "quintile": 3,
+        "n": 54,
+        "trailing_std_min_bp": 0.046705431633873695,
+        "trailing_std_max_bp": 0.055411619048390634,
+        "trailing_std_mean_bp": 0.05032029977432242,
+        "trailing_apr_pct": 5.239131875837743,
+        "forward_apr_pct": 7.552920817945327,
+        "forward_apr_median_pct": 7.280397848809525
+      },
+      {
+        "quintile": 4,
+        "n": 54,
+        "trailing_std_min_bp": 0.05565916428031537,
+        "trailing_std_max_bp": 0.06859240462060771,
+        "trailing_std_mean_bp": 0.06106043134172083,
+        "trailing_apr_pct": 6.629918422530865,
+        "forward_apr_pct": 6.302993774118166,
+        "forward_apr_median_pct": 6.196163350000001
+      },
+      {
+        "quintile": 5,
+        "n": 54,
+        "trailing_std_min_bp": 0.06877509732471025,
+        "trailing_std_max_bp": 0.12460572090042696,
+        "trailing_std_mean_bp": 0.08698308631634731,
+        "trailing_apr_pct": 7.9306583491181675,
+        "forward_apr_pct": 6.777891698148149,
+        "forward_apr_median_pct": 8.119744983333334
+      }
+    ],
+    "q5_q1_spread_pp": -1.651926944362673
+  },
+  "corr_std_forward_apr": -0.19745306178271274,
+  "spearman_std_forward_apr": -0.19919878255020426,
+  "basket_apr_pct": 7.359845651283548,
+  "basket_net_income_usd": 1728.051431,
+  "gate": {
+    "q5_q1_spread_pp": -1.651926944362673,
+    "min_q5_q1_spread_pp": 2.0,
+    "hours": 6856,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
