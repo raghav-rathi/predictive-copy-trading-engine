@@ -1,0 +1,55 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798207200000
+  },
+  "hours": 6856,
+  "extreme_rate": 0.0001,
+  "positive": {
+    "count": 0,
+    "share_of_hours": 0.0,
+    "cluster_share_24h": null,
+    "extreme_hour_apr_pct": null,
+    "extreme_hour_rate_mean": null,
+    "forward_24h_apr_pct": null,
+    "forward_24h_apr_median_pct": null,
+    "forward_24h_n": 0,
+    "forward_24h_excluded": 0,
+    "retention_24h": null,
+    "forward_72h_apr_pct": null,
+    "forward_72h_apr_median_pct": null,
+    "forward_72h_n": 0,
+    "forward_72h_excluded": 0,
+    "retention_72h": null
+  },
+  "negative": {
+    "count": 0,
+    "share_of_hours": 0.0,
+    "cluster_share_24h": null,
+    "extreme_hour_apr_pct": null,
+    "extreme_hour_rate_mean": null,
+    "forward_24h_apr_pct": null,
+    "forward_24h_apr_median_pct": null,
+    "forward_24h_n": 0,
+    "forward_24h_excluded": 0,
+    "retention_24h": null,
+    "forward_72h_apr_pct": null,
+    "forward_72h_apr_median_pct": null,
+    "forward_72h_n": 0,
+    "forward_72h_excluded": 0,
+    "retention_72h": null
+  },
+  "basket_rate_max": 6.867026666666667e-05,
+  "basket_rate_min": -3.252553333333333e-05,
+  "unconditional_apr_pct": 7.359845651283548,
+  "basket_apr_pct": 7.359845651283548,
+  "basket_net_income_usd": 1728.051431,
+  "gate": {
+    "retention_72h": null,
+    "min_retention_72h": 0.5,
+    "positive_extremes": 0,
+    "hours": 6856,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
