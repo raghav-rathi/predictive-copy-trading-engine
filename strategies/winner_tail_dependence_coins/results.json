@@ -1,0 +1,279 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798207200000
+  },
+  "bars": {
+    "BTC": 6856,
+    "ETH": 6856,
+    "HYPE": 6854
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 243,
+          "win_rate": 0.42386831275720166,
+          "net_pnl_usd": 5835.888747850667,
+          "gross_pnl_usd": 7570.129483018917,
+          "total_fees_usd": 1734.2407351682486,
+          "sharpe": 1.841268665207704,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 24.01600307757476,
+          "profit_factor": 1.4766801615004694,
+          "end_equity": 35835.88874785067
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.795073919012232,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 364,
+        "win_rate": 0.42032967032967034,
+        "net_pnl_usd": 9377.231304055436,
+        "gross_pnl_usd": 12013.670845404165,
+        "total_fees_usd": 2636.439541348729,
+        "sharpe": 2.3994220614900517,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 25.761624461690758,
+        "profit_factor": 1.5013086948312238,
+        "end_equity": 69377.23130405544
+      },
+      "analysis": {
+        "trades": 364,
+        "days": 287,
+        "total_net_pnl_usd": 9377.231304055436,
+        "per_coin": {
+          "BTC": {
+            "threshold_usd": -109.53089591409497,
+            "worst_days": 29,
+            "worst_rate": 0.10104529616724739,
+            "total_net_pnl_usd": 1525.9430305679516,
+            "daily_mean_usd": 5.316874670968472,
+            "daily_std_usd": 101.91829197850285,
+            "active_days": 105,
+            "worst_day_usd": -234.80613485080818
+          },
+          "ETH": {
+            "threshold_usd": -107.12411547354658,
+            "worst_days": 29,
+            "worst_rate": 0.10104529616724739,
+            "total_net_pnl_usd": 5929.807907934657,
+            "daily_mean_usd": 20.66135159559114,
+            "daily_std_usd": 145.2071270982756,
+            "active_days": 112,
+            "worst_day_usd": -234.32278872588012
+          },
+          "HYPE": {
+            "threshold_usd": -106.29561570385916,
+            "worst_days": 29,
+            "worst_rate": 0.10104529616724739,
+            "total_net_pnl_usd": 1921.480365552826,
+            "daily_mean_usd": 6.695053538511589,
+            "daily_std_usd": 109.41888421847021,
+            "active_days": 106,
+            "worst_day_usd": -148.6523820051127
+          }
+        },
+        "pairs": {
+          "BTC-ETH": {
+            "joint_days": 16,
+            "joint_rate": 0.05574912891986063,
+            "independence_rate": 0.01,
+            "expected_joint_days": 2.87,
+            "tail_dependence_ratio": 5.574912891986062,
+            "marginal_product_rate": 0.01021015187752674,
+            "ratio_vs_marginal_product": 5.460166468489893,
+            "conditional_rate_b_given_a": 0.5517241379310345,
+            "conditional_rate_a_given_b": 0.5517241379310345
+          },
+          "BTC-HYPE": {
+            "joint_days": 10,
+            "joint_rate": 0.03484320557491289,
+            "independence_rate": 0.01,
+            "expected_joint_days": 2.87,
+            "tail_dependence_ratio": 3.484320557491289,
+            "marginal_product_rate": 0.01021015187752674,
+            "ratio_vs_marginal_product": 3.412604042806183,
+            "conditional_rate_b_given_a": 0.3448275862068966,
+            "conditional_rate_a_given_b": 0.3448275862068966
+          },
+          "ETH-HYPE": {
+            "joint_days": 13,
+            "joint_rate": 0.04529616724738676,
+            "independence_rate": 0.01,
+            "expected_joint_days": 2.87,
+            "tail_dependence_ratio": 4.529616724738676,
+            "marginal_product_rate": 0.01021015187752674,
+            "ratio_vs_marginal_product": 4.436385255648038,
+            "conditional_rate_b_given_a": 0.4482758620689655,
+            "conditional_rate_a_given_b": 0.4482758620689655
+          }
+        },
+        "max_pair": "BTC-ETH",
+        "max_joint_rate": 0.05574912891986063,
+        "max_tail_dependence_ratio": 5.574912891986062,
+        "gate": {
+          "max_pair": "BTC-ETH",
+          "max_joint_rate": 0.05574912891986063,
+          "max_tail_dependence_ratio": 5.574912891986062,
+          "independence_rate": 0.01,
+          "gate_max_joint_rate": 0.02,
+          "gate_max_ratio": 2.0,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 243,
+          "win_rate": 0.42386831275720166,
+          "net_pnl_usd": 5427.3371670010165,
+          "gross_pnl_usd": 7533.954411496288,
+          "total_fees_usd": 2106.617244495273,
+          "sharpe": 1.722848637463384,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 22.334720851856034,
+          "profit_factor": 1.438211642229145,
+          "end_equity": 35427.33716700102
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.6931551807328145,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 364,
+        "win_rate": 0.42032967032967034,
+        "net_pnl_usd": 8760.907353081253,
+        "gross_pnl_usd": 11966.624596989179,
+        "total_fees_usd": 3205.7172439079277,
+        "sharpe": 2.250416171105667,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 24.068426794179267,
+        "profit_factor": 1.4624098252463502,
+        "end_equity": 68760.90735308125
+      },
+      "analysis": {
+        "trades": 364,
+        "days": 287,
+        "total_net_pnl_usd": 8760.907353081253,
+        "per_coin": {
+          "BTC": {
+            "threshold_usd": -109.8511541122398,
+            "worst_days": 29,
+            "worst_rate": 0.10104529616724739,
+            "total_net_pnl_usd": 1277.1784211003078,
+            "daily_mean_usd": 4.450099028224069,
+            "daily_std_usd": 101.1038876077817,
+            "active_days": 105,
+            "worst_day_usd": -238.8011585116124
+          },
+          "ETH": {
+            "threshold_usd": -108.29709072704296,
+            "worst_days": 29,
+            "worst_rate": 0.10104529616724739,
+            "total_net_pnl_usd": 5686.357481862884,
+            "daily_mean_usd": 19.813092271299247,
+            "daily_std_usd": 144.4114789520361,
+            "active_days": 112,
+            "worst_day_usd": -237.6199547537975
+          },
+          "HYPE": {
+            "threshold_usd": -107.17256890738052,
+            "worst_days": 29,
+            "worst_rate": 0.10104529616724739,
+            "total_net_pnl_usd": 1797.3714501180607,
+            "daily_mean_usd": 6.262618293094288,
+            "daily_std_usd": 109.04825972039839,
+            "active_days": 106,
+            "worst_day_usd": -150.18498191610755
+          }
+        },
+        "pairs": {
+          "BTC-ETH": {
+            "joint_days": 16,
+            "joint_rate": 0.05574912891986063,
+            "independence_rate": 0.01,
+            "expected_joint_days": 2.87,
+            "tail_dependence_ratio": 5.574912891986062,
+            "marginal_product_rate": 0.01021015187752674,
+            "ratio_vs_marginal_product": 5.460166468489893,
+            "conditional_rate_b_given_a": 0.5517241379310345,
+            "conditional_rate_a_given_b": 0.5517241379310345
+          },
+          "BTC-HYPE": {
+            "joint_days": 10,
+            "joint_rate": 0.03484320557491289,
+            "independence_rate": 0.01,
+            "expected_joint_days": 2.87,
+            "tail_dependence_ratio": 3.484320557491289,
+            "marginal_product_rate": 0.01021015187752674,
+            "ratio_vs_marginal_product": 3.412604042806183,
+            "conditional_rate_b_given_a": 0.3448275862068966,
+            "conditional_rate_a_given_b": 0.3448275862068966
+          },
+          "ETH-HYPE": {
+            "joint_days": 13,
+            "joint_rate": 0.04529616724738676,
+            "independence_rate": 0.01,
+            "expected_joint_days": 2.87,
+            "tail_dependence_ratio": 4.529616724738676,
+            "marginal_product_rate": 0.01021015187752674,
+            "ratio_vs_marginal_product": 4.436385255648038,
+            "conditional_rate_b_given_a": 0.4482758620689655,
+            "conditional_rate_a_given_b": 0.4482758620689655
+          }
+        },
+        "max_pair": "BTC-ETH",
+        "max_joint_rate": 0.05574912891986063,
+        "max_tail_dependence_ratio": 5.574912891986062,
+        "gate": {
+          "max_pair": "BTC-ETH",
+          "max_joint_rate": 0.05574912891986063,
+          "max_tail_dependence_ratio": 5.574912891986062,
+          "independence_rate": 0.01,
+          "gate_max_joint_rate": 0.02,
+          "gate_max_ratio": 2.0,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "max_pair": "BTC-ETH",
+    "max_joint_rate": 0.05574912891986063,
+    "max_tail_dependence_ratio": 5.574912891986062,
+    "independence_rate": 0.01,
+    "gate_max_joint_rate": 0.02,
+    "gate_max_ratio": 2.0,
+    "min_trades": 30,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
