@@ -850,6 +850,20 @@ winners: winner_omega_ratio PASS Omega5 1.391 Omega20 1.098, winner_ulcer_index 
 losers: carry_funding_rank_stability FAIL persistence0.526 tau0.240, forward_paper_v17 OOS cum -1077.55 n=15 PF0.22, dow curve R2 0.720 alone
 verdict: Distribution-shape batch: counted print +9495.55/363/PF1.51 is dow+hammer re-run extended 1 day (2 new closes -259.61), not new alpha; Omega/Ulcer/curve-R2 gates pass in-sample (Martin and pooled-R2 flattered, dow alone bends), carry rank persistence fails so rotation stays off; forward OOS day17 cum -1077.55 n=15 PF0.22 deteriorating; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=76 -->
+batch: 76
+date: 2026-12-25
+commits: 80
+strategies: 12
+trades: 364
+net_usd: 9377.23
+gross_usd: 12013.67
+fees_usd: 2636.44
+pf: 1.5
+winners: winner_fee_tier_sensitivity PASS breakeven41.02bp, winner_rolling_sharpe_stability PASS 100pct90d, winner_intramonth_profile PASS maxshare39.4pct, carry_funding_beta_market PASS corr+0.022, carry_funding_weekday_profile PASS spread1.47pp, forward_paper_v18 harness PASS
+losers: winner_forward_power FAIL Precover30=0.150, winner_thursday_dependence FAIL Thu92.3pct, winner_tail_dependence_coins FAIL 5.57x, winner_trade_spacing FAIL CV1.379, carry_funding_volatility_regime FAIL -1.65pp, carry_funding_extreme_events FAIL unfireable, forward_paper_v18 OOS cum -1180.22 n=16 PF0.20
+verdict: Concentration batch: counted print +9377.23/364/PF1.50 is dow+hammer re-run extended 1 day (1 new close -118.32), not new alpha; book is one correlated Thursday bet (Thu 92.3pct of dow net, joint tail 5.57x, spacing CV 1.379 FAIL) with cost headroom and rolling-Sharpe stability passing in-sample; forward recovery P(by n=30)=0.150 FAIL so n=20 falsification settles nothing; carry diversifies (corr +0.022) with no weekday/vol timing; forward OOS day18 cum -1180.22 n=16 PF0.20; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
