@@ -1,0 +1,245 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798293600000
+  },
+  "bars": {
+    "BTC": 6880,
+    "ETH": 6880,
+    "HYPE": 6878
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 243,
+          "win_rate": 0.42386831275720166,
+          "net_pnl_usd": 5835.888747850667,
+          "gross_pnl_usd": 7570.129483018917,
+          "total_fees_usd": 1734.2407351682486,
+          "sharpe": 1.838053571211059,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 24.01600307757476,
+          "profit_factor": 1.4766801615004694,
+          "end_equity": 35835.88874785067
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3541.3425562047696,
+          "gross_pnl_usd": 4443.541362385249,
+          "total_fees_usd": 902.1988061804806,
+          "sharpe": 1.791939546978412,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 29.26729385293198,
+          "profit_factor": 1.5479641797133503,
+          "end_equity": 33541.34255620477
+        }
+      },
+      "combined": {
+        "trades": 364,
+        "win_rate": 0.42032967032967034,
+        "net_pnl_usd": 9377.231304055436,
+        "gross_pnl_usd": 12013.670845404165,
+        "total_fees_usd": 2636.439541348729,
+        "sharpe": 2.39523123025521,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 25.761624461690758,
+        "profit_factor": 1.5013086948312238,
+        "end_equity": 69377.23130405544
+      },
+      "analysis": {
+        "trades": 364,
+        "forward": {
+          "n": 16,
+          "cum_net_usd": -1180.2206699729713,
+          "avg_usd_per_trade": -73.76379187331071
+        },
+        "pooled": {
+          "trades": 364,
+          "net_pnl_usd": 9377.231304055436,
+          "expectancy_usd": 25.761624461690758,
+          "sd_usd": 176.40486452831067,
+          "win_rate": 0.42032967032967034,
+          "median_usd": -32.624811325558
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 243,
+            "net_pnl_usd": 5835.888747850667,
+            "expectancy_usd": 24.01600307757476,
+            "sd_usd": 163.61188977940512,
+            "win_rate": 0.42386831275720166,
+            "median_usd": -29.731605343795326
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3541.3425562047696,
+            "expectancy_usd": 29.26729385293198,
+            "sd_usd": 200.32869098328501,
+            "win_rate": 0.4132231404958678,
+            "median_usd": -43.481496838108214
+          }
+        },
+        "sprt": {
+          "alpha": 0.05,
+          "beta": 0.05,
+          "boundary_a": 2.9444389791664403,
+          "boundary_b": -2.9444389791664403,
+          "mu_usd": 25.761624461690758,
+          "sigma_usd": 176.40486452831067,
+          "llr": -1.1476610308840598,
+          "decision": "continue",
+          "distance_to_a": 4.0921000100505,
+          "distance_to_b": 1.7967779482823805,
+          "llr_increment_per_trade_at_mu": 0.01066339213814854,
+          "additional_trades_exact": 383.75218289224443,
+          "additional_trades": 384,
+          "additional_trades_cum_at_mu_usd": 8712.243123316279,
+          "horizons": {
+            "20": {
+              "cum_crossing_b_usd": -3299.1099007286302,
+              "cum_crossing_a_usd": 3814.342389962445
+            },
+            "30": {
+              "cum_crossing_b_usd": -3170.301778420176,
+              "cum_crossing_a_usd": 3943.150512270899
+            },
+            "50": {
+              "cum_crossing_b_usd": -2912.6855338032688,
+              "cum_crossing_a_usd": 4200.766756887807
+            }
+          }
+        },
+        "gate": {
+          "llr": -1.1476610308840598,
+          "boundary_b": -2.9444389791664403,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 243,
+          "win_rate": 0.42386831275720166,
+          "net_pnl_usd": 5427.3371670010165,
+          "gross_pnl_usd": 7533.954411496288,
+          "total_fees_usd": 2106.617244495273,
+          "sharpe": 1.7198404647499124,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 22.334720851856034,
+          "profit_factor": 1.438211642229145,
+          "end_equity": 35427.33716700102
+        },
+        "hammer": {
+          "trades": 121,
+          "win_rate": 0.4132231404958678,
+          "net_pnl_usd": 3333.570186080237,
+          "gross_pnl_usd": 4432.670185492891,
+          "total_fees_usd": 1099.0999994126544,
+          "sharpe": 1.6901988882966248,
+          "max_dd_pct": -3.9741034588519875,
+          "expectancy_usd": 27.550166827109397,
+          "profit_factor": 1.508088721248597,
+          "end_equity": 33333.57018608024
+        }
+      },
+      "combined": {
+        "trades": 364,
+        "win_rate": 0.42032967032967034,
+        "net_pnl_usd": 8760.907353081253,
+        "gross_pnl_usd": 11966.624596989179,
+        "total_fees_usd": 3205.7172439079277,
+        "sharpe": 2.246485903553253,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 24.068426794179267,
+        "profit_factor": 1.4624098252463502,
+        "end_equity": 68760.90735308125
+      },
+      "analysis": {
+        "trades": 364,
+        "forward": {
+          "n": 16,
+          "cum_net_usd": -1180.2206699729713,
+          "avg_usd_per_trade": -73.76379187331071
+        },
+        "pooled": {
+          "trades": 364,
+          "net_pnl_usd": 8760.907353081253,
+          "expectancy_usd": 24.068426794179267,
+          "sd_usd": 175.5458256612301,
+          "win_rate": 0.42032967032967034,
+          "median_usd": -34.34136088940573
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 243,
+            "net_pnl_usd": 5427.3371670010165,
+            "expectancy_usd": 22.334720851856034,
+            "sd_usd": 162.59222266337468,
+            "win_rate": 0.42386831275720166,
+            "median_usd": -30.72302998372673
+          },
+          "hammer": {
+            "trades": 121,
+            "net_pnl_usd": 3333.570186080237,
+            "expectancy_usd": 27.550166827109397,
+            "sd_usd": 199.71991238794723,
+            "win_rate": 0.4132231404958678,
+            "median_usd": -45.105717151923244
+          }
+        },
+        "sprt": {
+          "alpha": 0.05,
+          "beta": 0.05,
+          "boundary_a": 2.9444389791664403,
+          "boundary_b": -2.9444389791664403,
+          "mu_usd": 24.068426794179267,
+          "sigma_usd": 175.5458256612301,
+          "llr": -1.0721705257383014,
+          "decision": "continue",
+          "distance_to_a": 4.016609504904742,
+          "distance_to_b": 1.8722684534281389,
+          "llr_increment_per_trade_at_mu": 0.009399059500378506,
+          "additional_trades_exact": 427.34164037827304,
+          "additional_trades": 428,
+          "additional_trades_cum_at_mu_usd": 9121.065997935755,
+          "horizons": {
+            "20": {
+              "cum_crossing_b_usd": -3529.268141506275,
+              "cum_crossing_a_usd": 4010.6366773898603
+            },
+            "30": {
+              "cum_crossing_b_usd": -3408.9260075353786,
+              "cum_crossing_a_usd": 4130.9788113607565
+            },
+            "50": {
+              "cum_crossing_b_usd": -3168.241739593586,
+              "cum_crossing_a_usd": 4371.663079302549
+            }
+          }
+        },
+        "gate": {
+          "llr": -1.0721705257383014,
+          "boundary_b": -2.9444389791664403,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "llr": -1.1476610308840598,
+    "boundary_b": -2.9444389791664403,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
