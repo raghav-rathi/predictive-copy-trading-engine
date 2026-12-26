@@ -864,6 +864,20 @@ winners: winner_fee_tier_sensitivity PASS breakeven41.02bp, winner_rolling_sharp
 losers: winner_forward_power FAIL Precover30=0.150, winner_thursday_dependence FAIL Thu92.3pct, winner_tail_dependence_coins FAIL 5.57x, winner_trade_spacing FAIL CV1.379, carry_funding_volatility_regime FAIL -1.65pp, carry_funding_extreme_events FAIL unfireable, forward_paper_v18 OOS cum -1180.22 n=16 PF0.20
 verdict: Concentration batch: counted print +9377.23/364/PF1.50 is dow+hammer re-run extended 1 day (1 new close -118.32), not new alpha; book is one correlated Thursday bet (Thu 92.3pct of dow net, joint tail 5.57x, spacing CV 1.379 FAIL) with cost headroom and rolling-Sharpe stability passing in-sample; forward recovery P(by n=30)=0.150 FAIL so n=20 falsification settles nothing; carry diversifies (corr +0.022) with no weekday/vol timing; forward OOS day18 cum -1180.22 n=16 PF0.20; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=77 -->
+batch: 77
+date: 2026-12-26
+commits: 46
+strategies: 7
+trades: 364
+net_usd: 9377.23
+gross_usd: 12013.67
+fees_usd: 2636.44
+pf: 1.5
+winners: winner_sprt_forward PASS-inconclusive LLR-1.148, winner_bayesian_posterior PASS P0.9875, winner_ruin_probability PASS ruin5k0.0000, forward_paper_v19 harness PASS silent
+losers: winner_jarque_bera_normality FAIL JB820 p6.8e-179, carry_funding_gap_audit FAIL stale ETH336h, carry_funding_regime_duration FAIL medianrun1.0h, forward_paper_v19 OOS cum -1180.22 n=16 PF0.20
+verdict: Inference batch: counted print identical to batch 76 (+9377.23/364/PF1.50, no new closes), not new alpha; SPRT inconclusive (LLR -1.148, 384 trades to decide) and Bayes P=0.9875 is in-sample arithmetic, ruin ~0 only under iid distribution JB rejects (p=6.8e-179, +2sigma trades 100.8pct of net); funding cache clean but default-rate pinning (ETH 336h stale) and carry-v2 gate selects 1h spikes (median run 1.0h) so gated-entry premise false; forward OOS day19 silent cum -1180.22 n=16 PF0.20; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
