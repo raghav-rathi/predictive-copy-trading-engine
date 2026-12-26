@@ -1,0 +1,128 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798293600000
+  },
+  "hours": 6880,
+  "per_coin": {
+    "BTC": {
+      "hours": 6880,
+      "gate_rate": 2.5e-05,
+      "above_gate": {
+        "runs": 8,
+        "hours_in_regime": 18,
+        "share_of_hours": 0.002616279069767442,
+        "run_median_hours": 1.0,
+        "run_mean_hours": 2.25,
+        "run_p90_hours": 4.8999999999999995,
+        "run_max_hours": 7,
+        "p_run_ge_24h": 0.0,
+        "p_run_ge_168h": 0.0,
+        "entries_per_year_at_run_starts": 10.186046511627907
+      },
+      "negative": {
+        "runs": 325,
+        "hours_in_regime": 1225,
+        "share_of_hours": 0.17805232558139536,
+        "run_median_hours": 2.0,
+        "run_mean_hours": 3.769230769230769,
+        "run_p90_hours": 8.600000000000023,
+        "run_max_hours": 45,
+        "p_run_ge_24h": 0.015384615384615385,
+        "p_run_ge_168h": 0.0,
+        "entries_per_year_at_run_starts": 413.80813953488376
+      }
+    },
+    "ETH": {
+      "hours": 6880,
+      "gate_rate": 2.5e-05,
+      "above_gate": {
+        "runs": 7,
+        "hours_in_regime": 13,
+        "share_of_hours": 0.0018895348837209302,
+        "run_median_hours": 1.0,
+        "run_mean_hours": 1.8571428571428572,
+        "run_p90_hours": 3.4000000000000004,
+        "run_max_hours": 4,
+        "p_run_ge_24h": 0.0,
+        "p_run_ge_168h": 0.0,
+        "entries_per_year_at_run_starts": 8.912790697674419
+      },
+      "negative": {
+        "runs": 325,
+        "hours_in_regime": 1189,
+        "share_of_hours": 0.17281976744186048,
+        "run_median_hours": 2.0,
+        "run_mean_hours": 3.6584615384615384,
+        "run_p90_hours": 8.0,
+        "run_max_hours": 64,
+        "p_run_ge_24h": 0.012307692307692308,
+        "p_run_ge_168h": 0.0,
+        "entries_per_year_at_run_starts": 413.80813953488376
+      }
+    },
+    "HYPE": {
+      "hours": 6880,
+      "gate_rate": 2.5e-05,
+      "above_gate": {
+        "runs": 86,
+        "hours_in_regime": 232,
+        "share_of_hours": 0.03372093023255814,
+        "run_median_hours": 2.0,
+        "run_mean_hours": 2.697674418604651,
+        "run_p90_hours": 6.0,
+        "run_max_hours": 13,
+        "p_run_ge_24h": 0.0,
+        "p_run_ge_168h": 0.0,
+        "entries_per_year_at_run_starts": 109.5
+      },
+      "negative": {
+        "runs": 359,
+        "hours_in_regime": 665,
+        "share_of_hours": 0.09665697674418605,
+        "run_median_hours": 1.0,
+        "run_mean_hours": 1.8523676880222841,
+        "run_p90_hours": 4.0,
+        "run_max_hours": 13,
+        "p_run_ge_24h": 0.0,
+        "p_run_ge_168h": 0.0,
+        "entries_per_year_at_run_starts": 457.09883720930236
+      }
+    }
+  },
+  "basket": {
+    "hours": 6880,
+    "gate_rate": 2.5e-05,
+    "above_gate": {
+      "runs": 57,
+      "hours_in_regime": 104,
+      "share_of_hours": 0.015116279069767442,
+      "run_median_hours": 1.0,
+      "run_mean_hours": 1.8245614035087718,
+      "run_p90_hours": 4.0,
+      "run_max_hours": 5,
+      "p_run_ge_24h": 0.0,
+      "p_run_ge_168h": 0.0,
+      "entries_per_year_at_run_starts": 72.57558139534883
+    },
+    "negative": {
+      "runs": 260,
+      "hours_in_regime": 623,
+      "share_of_hours": 0.09055232558139535,
+      "run_median_hours": 1.0,
+      "run_mean_hours": 2.396153846153846,
+      "run_p90_hours": 4.0,
+      "run_max_hours": 29,
+      "p_run_ge_24h": 0.007692307692307693,
+      "p_run_ge_168h": 0.0,
+      "entries_per_year_at_run_starts": 331.046511627907
+    }
+  },
+  "gate": {
+    "basket_median_run_hours": 1.0,
+    "min_median_run_hours": 24.0,
+    "gate_rate": 2.5e-05,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
