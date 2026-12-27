@@ -1,0 +1,82 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798380000000
+  },
+  "hours": 6904,
+  "basket": {
+    "hours": 6904,
+    "defined_hours": 6832,
+    "on_hours": 764,
+    "share_on_of_defined": 0.11182669789227166,
+    "on_runs": 11,
+    "on_run_median_hours": 34.0,
+    "on_run_mean_hours": 69.45454545454545,
+    "on_run_p90_hours": 146.0,
+    "on_run_max_hours": 148,
+    "eligible_hours": 6665,
+    "on_eligible_hours": 764,
+    "forward_apr_on": 0.09436002696929849,
+    "forward_apr_unconditional": 0.07413915495320729,
+    "whole_window_apr": 0.07360694944901507
+  },
+  "per_coin": {
+    "BTC": {
+      "hours": 6904,
+      "defined_hours": 6832,
+      "on_hours": 633,
+      "share_on_of_defined": 0.09265222482435598,
+      "on_runs": 8,
+      "on_run_median_hours": 50.5,
+      "on_run_mean_hours": 79.125,
+      "on_run_p90_hours": 155.7,
+      "on_run_max_hours": 239,
+      "eligible_hours": 6665,
+      "on_eligible_hours": 633,
+      "forward_apr_on": 0.09811972565210644,
+      "forward_apr_unconditional": 0.06305504467780162,
+      "whole_window_apr": 0.06231384699594439
+    },
+    "ETH": {
+      "hours": 6904,
+      "defined_hours": 6832,
+      "on_hours": 1034,
+      "share_on_of_defined": 0.15134660421545668,
+      "on_runs": 5,
+      "on_run_median_hours": 197.0,
+      "on_run_mean_hours": 206.8,
+      "on_run_p90_hours": 317.20000000000005,
+      "on_run_max_hours": 396,
+      "eligible_hours": 6665,
+      "on_eligible_hours": 1034,
+      "forward_apr_on": 0.09970358021559093,
+      "forward_apr_unconditional": 0.06261816982208421,
+      "whole_window_apr": 0.061426432096755516
+    },
+    "HYPE": {
+      "hours": 6904,
+      "defined_hours": 6832,
+      "on_hours": 1449,
+      "share_on_of_defined": 0.21209016393442623,
+      "on_runs": 17,
+      "on_run_median_hours": 54.0,
+      "on_run_mean_hours": 85.23529411764706,
+      "on_run_p90_hours": 209.0,
+      "on_run_max_hours": 262,
+      "eligible_hours": 6665,
+      "on_eligible_hours": 1449,
+      "forward_apr_on": 0.10989816394029556,
+      "forward_apr_unconditional": 0.0967442503597302,
+      "whole_window_apr": 0.09708056925434534
+    }
+  },
+  "gate": {
+    "basket_median_on_run_hours": 34.0,
+    "min_median_on_run_hours": 72.0,
+    "forward_apr_on": 0.09436002696929849,
+    "forward_apr_unconditional": 0.07413915495320729,
+    "gate_rate": 1.25e-05,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
