@@ -878,6 +878,20 @@ winners: winner_sprt_forward PASS-inconclusive LLR-1.148, winner_bayesian_poster
 losers: winner_jarque_bera_normality FAIL JB820 p6.8e-179, carry_funding_gap_audit FAIL stale ETH336h, carry_funding_regime_duration FAIL medianrun1.0h, forward_paper_v19 OOS cum -1180.22 n=16 PF0.20
 verdict: Inference batch: counted print identical to batch 76 (+9377.23/364/PF1.50, no new closes), not new alpha; SPRT inconclusive (LLR -1.148, 384 trades to decide) and Bayes P=0.9875 is in-sample arithmetic, ruin ~0 only under iid distribution JB rejects (p=6.8e-179, +2sigma trades 100.8pct of net); funding cache clean but default-rate pinning (ETH 336h stale) and carry-v2 gate selects 1h spikes (median run 1.0h) so gated-entry premise false; forward OOS day19 silent cum -1180.22 n=16 PF0.20; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=78 -->
+batch: 78
+date: 2026-12-27
+commits: 58
+strategies: 9
+trades: 365
+net_usd: 9241.23
+gross_usd: 11886.72
+fees_usd: 2645.49
+pf: 1.49
+winners: carry_always_on_vs_gated PASS APR5.25pct, carry_funding_ewma_forecast PASS MAE-2.8pct, winner_kelly_fraction_audit PASS f0.138, winner_calmar_ratio PASS 6.70, winner_information_ratio PASS IR2.04 flattered, forward_paper_v20 harness PASS
+losers: carry_smoothed_gate FAIL median34h, winner_effective_bets FAIL 46.3pct clusters EB80, winner_exit_hour_profile FAIL 00Z114.4pct, forward_paper_v20 OOS cum -1273.43 n=17 PF0.19
+verdict: Carry-design batch: counted print +9241.23/365/PF1.49 is dow+hammer re-run extended 1 day (1 new close -136.00), not new alpha; smoothed 72h gate still too short-lived at basket level (median 34h FAIL, ON APR 9.44 vs 7.41) and always-on beats gated on total capital (5.25 vs 4.30pct APR, clears 4.5 gate) so always-on stands; EWMA funding forecast PASS small; Kelly/Calmar/IR pass as in-sample arithmetic while effective bets (80) and exit-hour concentration (00Z 114.4pct) fail; forward OOS day20 cum -1273.43 n=17 PF0.19; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
