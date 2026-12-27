@@ -1,0 +1,79 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798380000000
+  },
+  "hours": 6904,
+  "notional_per_coin_usd": 10000.0,
+  "total_notional_usd": 30000.0,
+  "gated_trades": [
+    {
+      "entry_idx": 1885,
+      "exit_idx_exclusive": 2511,
+      "entry_t_ms": 1780311600000,
+      "hold_hours": 626
+    },
+    {
+      "entry_idx": 2775,
+      "exit_idx_exclusive": 6904,
+      "entry_t_ms": 1783515600000,
+      "hold_hours": 4129
+    }
+  ],
+  "books": {
+    "maker_haircut_9bp": {
+      "always_on": {
+        "deployed_hours": 6904,
+        "deployed_share": 1.0,
+        "round_trips": 1,
+        "funding_income_usd": 1740.350613,
+        "spot_drag_usd": 472.8767123287671,
+        "fees_usd": 27.000000000000004,
+        "net_usd": 1240.473900671233,
+        "net_apr_total_capital": 0.05246500275144844,
+        "net_apr_deployed_capital_time": 0.05246500275144844
+      },
+      "gated": {
+        "deployed_hours": 4755,
+        "deployed_share": 0.688731170336037,
+        "round_trips": 2,
+        "funding_income_usd": 1396.688026,
+        "spot_drag_usd": 325.6849315068493,
+        "fees_usd": 54.00000000000001,
+        "net_usd": 1017.0030944931507,
+        "net_apr_total_capital": 0.04301345648783314,
+        "net_apr_deployed_capital_time": 0.06245318687528917
+      }
+    },
+    "taker_11bp": {
+      "always_on": {
+        "deployed_hours": 6904,
+        "deployed_share": 1.0,
+        "round_trips": 1,
+        "funding_income_usd": 1740.350613,
+        "spot_drag_usd": 472.8767123287671,
+        "fees_usd": 33.0,
+        "net_usd": 1234.473900671233,
+        "net_apr_total_capital": 0.05221123681865586,
+        "net_apr_deployed_capital_time": 0.05221123681865586
+      },
+      "gated": {
+        "deployed_hours": 4755,
+        "deployed_share": 0.688731170336037,
+        "round_trips": 2,
+        "funding_income_usd": 1396.688026,
+        "spot_drag_usd": 325.6849315068493,
+        "fees_usd": 66.0,
+        "net_usd": 1005.0030944931507,
+        "net_apr_total_capital": 0.042505924622247976,
+        "net_apr_deployed_capital_time": 0.06171627835793901
+      }
+    }
+  },
+  "gate": {
+    "always_on_net_apr_total_capital": 0.05246500275144844,
+    "min_apr": 0.045,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
