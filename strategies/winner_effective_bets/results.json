@@ -1,0 +1,327 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798380000000
+  },
+  "bars": {
+    "BTC": 6904,
+    "ETH": 6904,
+    "HYPE": 6902
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 243,
+          "win_rate": 0.42386831275720166,
+          "net_pnl_usd": 5835.888747850667,
+          "gross_pnl_usd": 7570.129483018917,
+          "total_fees_usd": 1734.2407351682486,
+          "sharpe": 1.8348552605258581,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 24.01600307757476,
+          "profit_factor": 1.4766801615004694,
+          "end_equity": 35835.88874785067
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3405.3375486057257,
+          "gross_pnl_usd": 4316.588175948312,
+          "total_fees_usd": 911.2506273425868,
+          "sharpe": 1.7237835110824415,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 27.91260285742398,
+          "profit_factor": 1.5160594289586624,
+          "end_equity": 33405.33754860573
+        }
+      },
+      "combined": {
+        "trades": 365,
+        "win_rate": 0.4191780821917808,
+        "net_pnl_usd": 9241.226296456392,
+        "gross_pnl_usd": 11886.717658967227,
+        "total_fees_usd": 2645.4913625108356,
+        "sharpe": 2.358793039292757,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 25.31842820946957,
+        "profit_factor": 1.4904716906926536,
+        "end_equity": 69241.2262964564
+      },
+      "analysis": {
+        "trades": 365,
+        "headline_6h": {
+          "linkage_hours": 6.0,
+          "trades": 365,
+          "clusters": 169,
+          "cluster_share_of_trades": 0.46301369863013697,
+          "pooled_net_usd": 9241.226296456392,
+          "trades_per_cluster": {
+            "mean": 2.1597633136094676,
+            "median": 2.0,
+            "max": 5,
+            "singletons": 73,
+            "singleton_share": 0.4319526627218935,
+            "histogram_size_to_clusters": {
+              "1": 73,
+              "2": 13,
+              "3": 68,
+              "4": 13,
+              "5": 2
+            }
+          },
+          "largest_cluster_by_abs_net": {
+            "trades": 3,
+            "net_usd": 1573.2761299232468,
+            "abs_net_share": 0.03756985386529161,
+            "signed_share_of_pooled_net": 0.17024538513103285
+          },
+          "max_trades_cluster": 5,
+          "effective_bets": 80.08088951295343,
+          "cluster_win_rate": 0.42011834319526625,
+          "cluster_expectancy_usd": 54.68181240506742,
+          "cluster_net_sd_usd": 356.84255014487127
+        },
+        "sensitivity": {
+          "1h": {
+            "linkage_hours": 1.0,
+            "trades": 365,
+            "clusters": 183,
+            "cluster_share_of_trades": 0.5013698630136987,
+            "pooled_net_usd": 9241.226296456392,
+            "trades_per_cluster": {
+              "mean": 1.994535519125683,
+              "median": 2.0,
+              "max": 4,
+              "singletons": 88,
+              "singleton_share": 0.4808743169398907,
+              "histogram_size_to_clusters": {
+                "1": 88,
+                "2": 13,
+                "3": 77,
+                "4": 5
+              }
+            },
+            "largest_cluster_by_abs_net": {
+              "trades": 3,
+              "net_usd": 1573.2761299232468,
+              "abs_net_share": 0.036825366550595935,
+              "signed_share_of_pooled_net": 0.17024538513103285
+            },
+            "max_trades_cluster": 4,
+            "effective_bets": 84.69325269243258,
+            "cluster_win_rate": 0.41530054644808745,
+            "cluster_expectancy_usd": 50.49850435222072,
+            "cluster_net_sd_usd": 340.3642814036972
+          },
+          "24h": {
+            "linkage_hours": 24.0,
+            "trades": 365,
+            "clusters": 114,
+            "cluster_share_of_trades": 0.31232876712328766,
+            "pooled_net_usd": 9241.226296456392,
+            "trades_per_cluster": {
+              "mean": 3.2017543859649122,
+              "median": 3.0,
+              "max": 7,
+              "singletons": 26,
+              "singleton_share": 0.22807017543859648,
+              "histogram_size_to_clusters": {
+                "1": 26,
+                "2": 7,
+                "3": 33,
+                "4": 27,
+                "5": 12,
+                "6": 5,
+                "7": 4
+              }
+            },
+            "largest_cluster_by_abs_net": {
+              "trades": 4,
+              "net_usd": 2126.39370821593,
+              "abs_net_share": 0.058646084578242885,
+              "signed_share_of_pooled_net": 0.23009865141288763
+            },
+            "max_trades_cluster": 7,
+            "effective_bets": 55.11636345538583,
+            "cluster_win_rate": 0.43859649122807015,
+            "cluster_expectancy_usd": 81.06338856540694,
+            "cluster_net_sd_usd": 452.16384542475043
+          }
+        },
+        "gate": {
+          "clusters": 169,
+          "trades": 365,
+          "cluster_share_of_trades": 0.46301369863013697,
+          "min_cluster_share": 0.5,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 243,
+          "win_rate": 0.42386831275720166,
+          "net_pnl_usd": 5427.3371670010165,
+          "gross_pnl_usd": 7533.954411496288,
+          "total_fees_usd": 2106.617244495273,
+          "sharpe": 1.7168479944332125,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 22.334720851856034,
+          "profit_factor": 1.438211642229145,
+          "end_equity": 35427.33716700102
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3196.558511581202,
+          "gross_pnl_usd": 4306.641299772573,
+          "total_fees_usd": 1110.082788191372,
+          "sharpe": 1.6215681903178307,
+          "max_dd_pct": -3.9885383604298794,
+          "expectancy_usd": 26.201299275255753,
+          "profit_factor": 1.4772399013579927,
+          "end_equity": 33196.55851158121
+        }
+      },
+      "combined": {
+        "trades": 365,
+        "win_rate": 0.4191780821917808,
+        "net_pnl_usd": 8623.895678582217,
+        "gross_pnl_usd": 11840.595711268861,
+        "total_fees_usd": 3216.700032686645,
+        "sharpe": 2.20986119550455,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 23.62711144817046,
+        "profit_factor": 1.4519101640530536,
+        "end_equity": 68623.89567858222
+      },
+      "analysis": {
+        "trades": 365,
+        "headline_6h": {
+          "linkage_hours": 6.0,
+          "trades": 365,
+          "clusters": 169,
+          "cluster_share_of_trades": 0.46301369863013697,
+          "pooled_net_usd": 8623.895678582217,
+          "trades_per_cluster": {
+            "mean": 2.1597633136094676,
+            "median": 2.0,
+            "max": 5,
+            "singletons": 73,
+            "singleton_share": 0.4319526627218935,
+            "histogram_size_to_clusters": {
+              "1": 73,
+              "2": 13,
+              "3": 68,
+              "4": 13,
+              "5": 2
+            }
+          },
+          "largest_cluster_by_abs_net": {
+            "trades": 3,
+            "net_usd": 1567.2093854018412,
+            "abs_net_share": 0.037521452071871346,
+            "signed_share_of_pooled_net": 0.1817287040350067
+          },
+          "max_trades_cluster": 5,
+          "effective_bets": 80.8028584548051,
+          "cluster_win_rate": 0.42011834319526625,
+          "cluster_expectancy_usd": 51.02896851232082,
+          "cluster_net_sd_usd": 354.8196843727756
+        },
+        "sensitivity": {
+          "1h": {
+            "linkage_hours": 1.0,
+            "trades": 365,
+            "clusters": 183,
+            "cluster_share_of_trades": 0.5013698630136987,
+            "pooled_net_usd": 8623.895678582217,
+            "trades_per_cluster": {
+              "mean": 1.994535519125683,
+              "median": 2.0,
+              "max": 4,
+              "singletons": 88,
+              "singleton_share": 0.4808743169398907,
+              "histogram_size_to_clusters": {
+                "1": 88,
+                "2": 13,
+                "3": 77,
+                "4": 5
+              }
+            },
+            "largest_cluster_by_abs_net": {
+              "trades": 3,
+              "net_usd": 1567.2093854018412,
+              "abs_net_share": 0.03677276933083922,
+              "signed_share_of_pooled_net": 0.1817287040350067
+            },
+            "max_trades_cluster": 4,
+            "effective_bets": 85.4774451648148,
+            "cluster_win_rate": 0.41530054644808745,
+            "cluster_expectancy_usd": 47.125112997717046,
+            "cluster_net_sd_usd": 338.4122018111028
+          },
+          "24h": {
+            "linkage_hours": 24.0,
+            "trades": 365,
+            "clusters": 114,
+            "cluster_share_of_trades": 0.31232876712328766,
+            "pooled_net_usd": 8623.895678582217,
+            "trades_per_cluster": {
+              "mean": 3.2017543859649122,
+              "median": 3.0,
+              "max": 7,
+              "singletons": 26,
+              "singleton_share": 0.22807017543859648,
+              "histogram_size_to_clusters": {
+                "1": 26,
+                "2": 7,
+                "3": 33,
+                "4": 27,
+                "5": 12,
+                "6": 5,
+                "7": 4
+              }
+            },
+            "largest_cluster_by_abs_net": {
+              "trades": 4,
+              "net_usd": 2118.5406815738556,
+              "abs_net_share": 0.05868441914803489,
+              "signed_share_of_pooled_net": 0.24565935866262092
+            },
+            "max_trades_cluster": 7,
+            "effective_bets": 55.550738427335865,
+            "cluster_win_rate": 0.43859649122807015,
+            "cluster_expectancy_usd": 75.64820770686156,
+            "cluster_net_sd_usd": 449.26849208383595
+          }
+        },
+        "gate": {
+          "clusters": 169,
+          "trades": 365,
+          "cluster_share_of_trades": 0.46301369863013697,
+          "min_cluster_share": 0.5,
+          "min_trades": 30,
+          "passes": false
+        }
+      }
+    }
+  },
+  "gate": {
+    "clusters": 169,
+    "trades": 365,
+    "cluster_share_of_trades": 0.46301369863013697,
+    "min_cluster_share": 0.5,
+    "min_trades": 30,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
