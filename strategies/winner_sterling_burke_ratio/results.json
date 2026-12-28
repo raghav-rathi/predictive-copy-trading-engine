@@ -1,0 +1,614 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798466400000
+  },
+  "bars": {
+    "BTC": 6928,
+    "ETH": 6928,
+    "HYPE": 6926
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5458.066520938573,
+          "gross_pnl_usd": 7211.77059554041,
+          "total_fees_usd": 1753.704074601836,
+          "sharpe": 1.7242621262737423,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 22.1872622802381,
+          "profit_factor": 1.4324728625629148,
+          "end_equity": 35458.06652093858
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3405.3375486057257,
+          "gross_pnl_usd": 4316.588175948312,
+          "total_fees_usd": 911.2506273425868,
+          "sharpe": 1.7207945731672085,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 27.91260285742398,
+          "profit_factor": 1.5160594289586624,
+          "end_equity": 33405.33754860573
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8863.4040695443,
+        "gross_pnl_usd": 11528.35877148872,
+        "total_fees_usd": 2664.9547019444226,
+        "sharpe": 2.264336400733449,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 24.085337145500816,
+        "profit_factor": 1.4611713287168846,
+        "end_equity": 68863.4040695443
+      },
+      "analysis": {
+        "trades": 368,
+        "net_pnl_usd": 8863.4040695443,
+        "expectancy_usd": 24.085337145500816,
+        "win_rate": 0.4157608695652174,
+        "base_equity_usd": 10000.0,
+        "end_equity_usd": 18863.404069544296,
+        "first_exit_day": "2026-03-19",
+        "last_exit_day": "2026-12-28",
+        "span_days": 285,
+        "years": 0.7802874743326489,
+        "annualized_return": 1.1359152057547564,
+        "n_episodes": 19,
+        "max_dd_fraction": 0.13492476120938865,
+        "max_dd_pct": 13.492476120938864,
+        "max_dd_usd": 2057.2755533660693,
+        "sterling_top_k": 3,
+        "sterling_denominator": 0.10094632379936071,
+        "burke_denominator": 0.23104934622375775,
+        "sterling_ratio": 11.252665406741142,
+        "burke_ratio": 4.916331616254343,
+        "calmar_ratio": 8.418878755634324,
+        "unbounded": false,
+        "episodes": [
+          {
+            "peak_date": "2026-03-30",
+            "trough_date": "2026-04-01",
+            "recovery_date": "2026-04-03",
+            "peak_equity_usd": 11360.907802028269,
+            "trough_equity_usd": 11225.37099518056,
+            "depth_usd": 135.53680684770916,
+            "dd_fraction": 0.011930103580588138
+          },
+          {
+            "peak_date": "2026-04-04",
+            "trough_date": "2026-04-05",
+            "recovery_date": "2026-04-06",
+            "peak_equity_usd": 11637.684235415341,
+            "trough_equity_usd": 11607.96085061473,
+            "depth_usd": 29.723384800610802,
+            "dd_fraction": 0.0025540635232358146
+          },
+          {
+            "peak_date": "2026-04-08",
+            "trough_date": "2026-04-11",
+            "recovery_date": "2026-04-14",
+            "peak_equity_usd": 11990.980218351735,
+            "trough_equity_usd": 11594.188206660569,
+            "depth_usd": 396.7920116911664,
+            "dd_fraction": 0.03309087367885834
+          },
+          {
+            "peak_date": "2026-04-15",
+            "trough_date": "2026-04-18",
+            "recovery_date": "2026-04-21",
+            "peak_equity_usd": 13720.581914876499,
+            "trough_equity_usd": 13548.065253654926,
+            "depth_usd": 172.51666122157258,
+            "dd_fraction": 0.012573567381608058
+          },
+          {
+            "peak_date": "2026-04-27",
+            "trough_date": "2026-05-01",
+            "recovery_date": "2026-05-02",
+            "peak_equity_usd": 14254.916468570553,
+            "trough_equity_usd": 14038.384989489667,
+            "depth_usd": 216.53147908088613,
+            "dd_fraction": 0.015189950748452148
+          },
+          {
+            "peak_date": "2026-05-02",
+            "trough_date": "2026-05-03",
+            "recovery_date": "2026-05-04",
+            "peak_equity_usd": 14295.495024618187,
+            "trough_equity_usd": 14236.509339675005,
+            "depth_usd": 58.985684943181695,
+            "dd_fraction": 0.00412617295459883
+          },
+          {
+            "peak_date": "2026-05-06",
+            "trough_date": "2026-05-07",
+            "recovery_date": "2026-05-08",
+            "peak_equity_usd": 14822.14136756411,
+            "trough_equity_usd": 14772.148565862146,
+            "depth_usd": 49.99280170196471,
+            "dd_fraction": 0.003372846099779211
+          },
+          {
+            "peak_date": "2026-05-10",
+            "trough_date": "2026-06-02",
+            "recovery_date": "2026-06-30",
+            "peak_equity_usd": 15247.576018855427,
+            "trough_equity_usd": 13190.300465489358,
+            "depth_usd": 2057.2755533660693,
+            "dd_fraction": 0.13492476120938865
+          },
+          {
+            "peak_date": "2026-06-30",
+            "trough_date": "2026-07-13",
+            "recovery_date": "2026-07-17",
+            "peak_equity_usd": 15864.767051611057,
+            "trough_equity_usd": 14779.798927701933,
+            "depth_usd": 1084.9681239091242,
+            "dd_fraction": 0.06838853166765826
+          },
+          {
+            "peak_date": "2026-07-19",
+            "trough_date": "2026-07-23",
+            "recovery_date": "2026-07-24",
+            "peak_equity_usd": 16441.683219134313,
+            "trough_equity_usd": 15932.028127137359,
+            "depth_usd": 509.65509199695407,
+            "dd_fraction": 0.030997744282278444
+          },
+          {
+            "peak_date": "2026-07-26",
+            "trough_date": "2026-08-16",
+            "recovery_date": "2026-08-19",
+            "peak_equity_usd": 16476.777218116058,
+            "trough_equity_usd": 15293.181161875626,
+            "depth_usd": 1183.5960562404325,
+            "dd_fraction": 0.07183419673472796
+          },
+          {
+            "peak_date": "2026-08-19",
+            "trough_date": "2026-08-27",
+            "recovery_date": "2026-09-06",
+            "peak_equity_usd": 17237.364877378095,
+            "trough_equity_usd": 16177.399940081845,
+            "depth_usd": 1059.9649372962504,
+            "dd_fraction": 0.06149228404901511
+          },
+          {
+            "peak_date": "2026-09-06",
+            "trough_date": "2026-09-08",
+            "recovery_date": "2026-09-11",
+            "peak_equity_usd": 17317.149700292757,
+            "trough_equity_usd": 16874.88717176105,
+            "depth_usd": 442.2625285317081,
+            "dd_fraction": 0.025538990895495425
+          },
+          {
+            "peak_date": "2026-09-12",
+            "trough_date": "2026-09-13",
+            "recovery_date": "2026-09-14",
+            "peak_equity_usd": 17823.877696052783,
+            "trough_equity_usd": 17571.386070207987,
+            "depth_usd": 252.49162584479564,
+            "dd_fraction": 0.01416592001754543
+          },
+          {
+            "peak_date": "2026-09-15",
+            "trough_date": "2026-10-01",
+            "recovery_date": "2026-10-23",
+            "peak_equity_usd": 18064.95404860793,
+            "trough_equity_usd": 16755.648773732228,
+            "depth_usd": 1309.3052748757036,
+            "dd_fraction": 0.07247764214360664
+          },
+          {
+            "peak_date": "2026-10-23",
+            "trough_date": "2026-10-26",
+            "recovery_date": "2026-11-05",
+            "peak_equity_usd": 18505.400584994662,
+            "trough_equity_usd": 18000.64205014743,
+            "depth_usd": 504.7585348472312,
+            "dd_fraction": 0.027276282538650963
+          },
+          {
+            "peak_date": "2026-11-07",
+            "trough_date": "2026-12-02",
+            "recovery_date": "2026-12-03",
+            "peak_equity_usd": 19889.764762327446,
+            "trough_equity_usd": 18823.85908204389,
+            "depth_usd": 1065.9056802835548,
+            "dd_fraction": 0.05359066298775197
+          },
+          {
+            "peak_date": "2026-12-06",
+            "trough_date": "2026-12-08",
+            "recovery_date": "2026-12-11",
+            "peak_equity_usd": 20379.563786104627,
+            "trough_equity_usd": 20167.085337947123,
+            "depth_usd": 212.47844815750432,
+            "dd_fraction": 0.010426054766804098
+          },
+          {
+            "peak_date": "2026-12-13",
+            "trough_date": "2026-12-28",
+            "recovery_date": null,
+            "peak_equity_usd": 20853.600093889843,
+            "trough_equity_usd": 18863.404069544296,
+            "depth_usd": 1990.196024345547,
+            "dd_fraction": 0.09543656804508682
+          }
+        ],
+        "largest_episodes": [
+          {
+            "peak_date": "2026-05-10",
+            "trough_date": "2026-06-02",
+            "recovery_date": "2026-06-30",
+            "peak_equity_usd": 15247.576018855427,
+            "trough_equity_usd": 13190.300465489358,
+            "depth_usd": 2057.2755533660693,
+            "dd_fraction": 0.13492476120938865
+          },
+          {
+            "peak_date": "2026-12-13",
+            "trough_date": "2026-12-28",
+            "recovery_date": null,
+            "peak_equity_usd": 20853.600093889843,
+            "trough_equity_usd": 18863.404069544296,
+            "depth_usd": 1990.196024345547,
+            "dd_fraction": 0.09543656804508682
+          },
+          {
+            "peak_date": "2026-09-15",
+            "trough_date": "2026-10-01",
+            "recovery_date": "2026-10-23",
+            "peak_equity_usd": 18064.95404860793,
+            "trough_equity_usd": 16755.648773732228,
+            "depth_usd": 1309.3052748757036,
+            "dd_fraction": 0.07247764214360664
+          },
+          {
+            "peak_date": "2026-07-26",
+            "trough_date": "2026-08-16",
+            "recovery_date": "2026-08-19",
+            "peak_equity_usd": 16476.777218116058,
+            "trough_equity_usd": 15293.181161875626,
+            "depth_usd": 1183.5960562404325,
+            "dd_fraction": 0.07183419673472796
+          },
+          {
+            "peak_date": "2026-06-30",
+            "trough_date": "2026-07-13",
+            "recovery_date": "2026-07-17",
+            "peak_equity_usd": 15864.767051611057,
+            "trough_equity_usd": 14779.798927701933,
+            "depth_usd": 1084.9681239091242,
+            "dd_fraction": 0.06838853166765826
+          }
+        ],
+        "gate": {
+          "sterling_ratio": 11.252665406741142,
+          "burke_ratio": 4.916331616254343,
+          "min_sterling": 1.0,
+          "min_burke": 1.0,
+          "unbounded": false,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5049.549209077425,
+          "gross_pnl_usd": 7179.6810398262805,
+          "total_fees_usd": 2130.131830748854,
+          "sharpe": 1.605629749119409,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 20.526622801127743,
+          "profit_factor": 1.3956401689300928,
+          "end_equity": 35049.54920907742
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3196.558511581202,
+          "gross_pnl_usd": 4306.641299772573,
+          "total_fees_usd": 1110.082788191372,
+          "sharpe": 1.618756597143332,
+          "max_dd_pct": -3.9885383604298794,
+          "expectancy_usd": 26.201299275255753,
+          "profit_factor": 1.4772399013579927,
+          "end_equity": 33196.55851158121
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8246.107720658627,
+        "gross_pnl_usd": 11486.322339598853,
+        "total_fees_usd": 3240.2146189402265,
+        "sharpe": 2.115162320357287,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 22.407901414833226,
+        "profit_factor": 1.4237248555588473,
+        "end_equity": 68246.10772065862
+      },
+      "analysis": {
+        "trades": 368,
+        "net_pnl_usd": 8246.107720658627,
+        "expectancy_usd": 22.407901414833226,
+        "win_rate": 0.4157608695652174,
+        "base_equity_usd": 10000.0,
+        "end_equity_usd": 18246.107720658627,
+        "first_exit_day": "2026-03-19",
+        "last_exit_day": "2026-12-28",
+        "span_days": 285,
+        "years": 0.7802874743326489,
+        "annualized_return": 1.0568038052528292,
+        "n_episodes": 19,
+        "max_dd_fraction": 0.13924173444700635,
+        "max_dd_pct": 13.924173444700635,
+        "max_dd_usd": 2108.2042292106908,
+        "sterling_top_k": 3,
+        "sterling_denominator": 0.10485024187613264,
+        "burke_denominator": 0.2396831578330431,
+        "sterling_ratio": 10.079173746697789,
+        "burke_ratio": 4.409170067714856,
+        "calmar_ratio": 7.589705841067611,
+        "unbounded": false,
+        "episodes": [
+          {
+            "peak_date": "2026-03-30",
+            "trough_date": "2026-04-01",
+            "recovery_date": "2026-04-03",
+            "peak_equity_usd": 11343.471250973604,
+            "trough_equity_usd": 11205.319465984001,
+            "depth_usd": 138.15178498960267,
+            "dd_fraction": 0.012178969023943635
+          },
+          {
+            "peak_date": "2026-04-04",
+            "trough_date": "2026-04-05",
+            "recovery_date": "2026-04-06",
+            "peak_equity_usd": 11614.001403761744,
+            "trough_equity_usd": 11581.86801436945,
+            "depth_usd": 32.1333893922947,
+            "dd_fraction": 0.0027667802228684753
+          },
+          {
+            "peak_date": "2026-04-08",
+            "trough_date": "2026-04-11",
+            "recovery_date": "2026-04-14",
+            "peak_equity_usd": 11956.955412882491,
+            "trough_equity_usd": 11555.843569438517,
+            "depth_usd": 401.11184344397407,
+            "dd_fraction": 0.03354631924208849
+          },
+          {
+            "peak_date": "2026-04-15",
+            "trough_date": "2026-04-18",
+            "recovery_date": "2026-04-21",
+            "peak_equity_usd": 13674.384251012374,
+            "trough_equity_usd": 13495.005813654483,
+            "depth_usd": 179.37843735789102,
+            "dd_fraction": 0.013117843850600502
+          },
+          {
+            "peak_date": "2026-04-27",
+            "trough_date": "2026-05-01",
+            "recovery_date": "2026-05-02",
+            "peak_equity_usd": 14178.095153438437,
+            "trough_equity_usd": 13952.990705713128,
+            "depth_usd": 225.104447725309,
+            "dd_fraction": 0.015876917547045608
+          },
+          {
+            "peak_date": "2026-05-02",
+            "trough_date": "2026-05-03",
+            "recovery_date": "2026-05-04",
+            "peak_equity_usd": 14208.824945582888,
+            "trough_equity_usd": 14147.171343581922,
+            "depth_usd": 61.6536020009662,
+            "dd_fraction": 0.0043391063115414425
+          },
+          {
+            "peak_date": "2026-05-06",
+            "trough_date": "2026-05-07",
+            "recovery_date": "2026-05-08",
+            "peak_equity_usd": 14722.012735682212,
+            "trough_equity_usd": 14670.953804186522,
+            "depth_usd": 51.05893149569056,
+            "dd_fraction": 0.003468203187458016
+          },
+          {
+            "peak_date": "2026-05-10",
+            "trough_date": "2026-06-02",
+            "recovery_date": "2026-06-30",
+            "peak_equity_usd": 15140.60592237916,
+            "trough_equity_usd": 13032.40169316847,
+            "depth_usd": 2108.2042292106908,
+            "dd_fraction": 0.13924173444700635
+          },
+          {
+            "peak_date": "2026-06-30",
+            "trough_date": "2026-07-13",
+            "recovery_date": "2026-07-17",
+            "peak_equity_usd": 15664.86967118787,
+            "trough_equity_usd": 14560.071212036415,
+            "depth_usd": 1104.7984591514542,
+            "dd_fraction": 0.07052714017681816
+          },
+          {
+            "peak_date": "2026-07-19",
+            "trough_date": "2026-07-23",
+            "recovery_date": "2026-07-24",
+            "peak_equity_usd": 16208.149431280659,
+            "trough_equity_usd": 15687.729998986953,
+            "depth_usd": 520.4194322937055,
+            "dd_fraction": 0.03210850408926576
+          },
+          {
+            "peak_date": "2026-07-26",
+            "trough_date": "2026-08-16",
+            "recovery_date": "2026-08-19",
+            "peak_equity_usd": 16225.006289419269,
+            "trough_equity_usd": 14976.667251688272,
+            "depth_usd": 1248.339037730997,
+            "dd_fraction": 0.07693920208493664
+          },
+          {
+            "peak_date": "2026-08-19",
+            "trough_date": "2026-08-27",
+            "recovery_date": "2026-09-06",
+            "peak_equity_usd": 16896.99953240677,
+            "trough_equity_usd": 15830.249391491408,
+            "depth_usd": 1066.7501409153629,
+            "dd_fraction": 0.06313251881610352
+          },
+          {
+            "peak_date": "2026-09-06",
+            "trough_date": "2026-09-08",
+            "recovery_date": "2026-09-11",
+            "peak_equity_usd": 16945.583468525838,
+            "trough_equity_usd": 16498.209947901123,
+            "depth_usd": 447.37352062471473,
+            "dd_fraction": 0.02640059703200255
+          },
+          {
+            "peak_date": "2026-09-12",
+            "trough_date": "2026-09-13",
+            "recovery_date": "2026-09-14",
+            "peak_equity_usd": 17431.119141056035,
+            "trough_equity_usd": 17175.872203241302,
+            "depth_usd": 255.24693781473252,
+            "dd_fraction": 0.014643175561432645
+          },
+          {
+            "peak_date": "2026-09-15",
+            "trough_date": "2026-10-01",
+            "recovery_date": "2026-10-23",
+            "peak_equity_usd": 17659.123930479305,
+            "trough_equity_usd": 16325.410570514807,
+            "depth_usd": 1333.7133599644985,
+            "dd_fraction": 0.07552545444581965
+          },
+          {
+            "peak_date": "2026-10-23",
+            "trough_date": "2026-10-26",
+            "recovery_date": "2026-11-05",
+            "peak_equity_usd": 18000.53303194668,
+            "trough_equity_usd": 17491.958373721558,
+            "depth_usd": 508.57465822512313,
+            "dd_fraction": 0.028253311017097306
+          },
+          {
+            "peak_date": "2026-11-07",
+            "trough_date": "2026-12-02",
+            "recovery_date": "2026-12-03",
+            "peak_equity_usd": 19335.991510514134,
+            "trough_equity_usd": 18241.250383638137,
+            "depth_usd": 1094.741126875997,
+            "dd_fraction": 0.05661675669854948
+          },
+          {
+            "peak_date": "2026-12-06",
+            "trough_date": "2026-12-08",
+            "recovery_date": "2026-12-11",
+            "peak_equity_usd": 19774.43653862094,
+            "trough_equity_usd": 19560.372230995414,
+            "depth_usd": 214.06430762552554,
+            "dd_fraction": 0.010825305045099116
+          },
+          {
+            "peak_date": "2026-12-13",
+            "trough_date": "2026-12-28",
+            "recovery_date": null,
+            "peak_equity_usd": 20236.797192469592,
+            "trough_equity_usd": 18246.107720658627,
+            "depth_usd": 1990.6894718109652,
+            "dd_fraction": 0.09836978909645494
+          }
+        ],
+        "largest_episodes": [
+          {
+            "peak_date": "2026-05-10",
+            "trough_date": "2026-06-02",
+            "recovery_date": "2026-06-30",
+            "peak_equity_usd": 15140.60592237916,
+            "trough_equity_usd": 13032.40169316847,
+            "depth_usd": 2108.2042292106908,
+            "dd_fraction": 0.13924173444700635
+          },
+          {
+            "peak_date": "2026-12-13",
+            "trough_date": "2026-12-28",
+            "recovery_date": null,
+            "peak_equity_usd": 20236.797192469592,
+            "trough_equity_usd": 18246.107720658627,
+            "depth_usd": 1990.6894718109652,
+            "dd_fraction": 0.09836978909645494
+          },
+          {
+            "peak_date": "2026-07-26",
+            "trough_date": "2026-08-16",
+            "recovery_date": "2026-08-19",
+            "peak_equity_usd": 16225.006289419269,
+            "trough_equity_usd": 14976.667251688272,
+            "depth_usd": 1248.339037730997,
+            "dd_fraction": 0.07693920208493664
+          },
+          {
+            "peak_date": "2026-09-15",
+            "trough_date": "2026-10-01",
+            "recovery_date": "2026-10-23",
+            "peak_equity_usd": 17659.123930479305,
+            "trough_equity_usd": 16325.410570514807,
+            "depth_usd": 1333.7133599644985,
+            "dd_fraction": 0.07552545444581965
+          },
+          {
+            "peak_date": "2026-06-30",
+            "trough_date": "2026-07-13",
+            "recovery_date": "2026-07-17",
+            "peak_equity_usd": 15664.86967118787,
+            "trough_equity_usd": 14560.071212036415,
+            "depth_usd": 1104.7984591514542,
+            "dd_fraction": 0.07052714017681816
+          }
+        ],
+        "gate": {
+          "sterling_ratio": 10.079173746697789,
+          "burke_ratio": 4.409170067714856,
+          "min_sterling": 1.0,
+          "min_burke": 1.0,
+          "unbounded": false,
+          "min_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "sterling_ratio": 11.252665406741142,
+    "burke_ratio": 4.916331616254343,
+    "min_sterling": 1.0,
+    "min_burke": 1.0,
+    "unbounded": false,
+    "min_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
