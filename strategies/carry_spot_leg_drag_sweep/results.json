@@ -1,0 +1,125 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798466400000
+  },
+  "hours": 6928,
+  "years": 0.7908675799086758,
+  "notional_per_coin_usd": 10000.0,
+  "total_notional_usd": 30000.0,
+  "basket_funding_income_usd": 1746.849286,
+  "sweep": [
+    {
+      "drag_apr": 0.0,
+      "net_apr": 0.07248787406351039,
+      "taker_11bp_net_apr": 0.07223498722748267
+    },
+    {
+      "drag_apr": 0.005,
+      "net_apr": 0.0674878740635104,
+      "taker_11bp_net_apr": 0.06723498722748268
+    },
+    {
+      "drag_apr": 0.01,
+      "net_apr": 0.06248787406351038,
+      "taker_11bp_net_apr": 0.06223498722748267
+    },
+    {
+      "drag_apr": 0.015,
+      "net_apr": 0.057487874063510386,
+      "taker_11bp_net_apr": 0.05723498722748267
+    },
+    {
+      "drag_apr": 0.02,
+      "net_apr": 0.052487874063510395,
+      "taker_11bp_net_apr": 0.052234987227482675
+    },
+    {
+      "drag_apr": 0.025,
+      "net_apr": 0.047487874063510384,
+      "taker_11bp_net_apr": 0.04723498722748267
+    },
+    {
+      "drag_apr": 0.03,
+      "net_apr": 0.042487874063510386,
+      "taker_11bp_net_apr": 0.04223498722748267
+    },
+    {
+      "drag_apr": 0.04,
+      "net_apr": 0.032487874063510384,
+      "taker_11bp_net_apr": 0.03223498722748267
+    },
+    {
+      "drag_apr": 0.05,
+      "net_apr": 0.022487874063510382,
+      "taker_11bp_net_apr": 0.02223498722748267
+    }
+  ],
+  "affine_check": {
+    "slopes": [
+      -0.9999999999999981,
+      -1.0000000000000022,
+      -0.9999999999999997,
+      -0.9999999999999979,
+      -1.000000000000002,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "max_abs_slope_plus_one": 2.220446049250313e-15,
+    "is_affine_slope_minus_one": true
+  },
+  "breakeven_drag_vs_gate": {
+    "drag_apr": 0.027487874063510387,
+    "extrapolated": false
+  },
+  "breakeven_drag_vs_zero": {
+    "drag_apr": 0.07248787406351039,
+    "extrapolated": true
+  },
+  "per_coin": {
+    "BTC": {
+      "funding_income_usd": 493.78996000000006,
+      "net_apr_at_assumed_drag": 0.041298499561200935,
+      "breakeven_drag_vs_gate": {
+        "drag_apr": 0.01629849956120093,
+        "extrapolated": false
+      },
+      "breakeven_drag_vs_zero": {
+        "drag_apr": 0.06129849956120094,
+        "extrapolated": true
+      }
+    },
+    "ETH": {
+      "funding_income_usd": 484.9403190000001,
+      "net_apr_at_assumed_drag": 0.04017952070496537,
+      "breakeven_drag_vs_gate": {
+        "drag_apr": 0.015179520704965373,
+        "extrapolated": false
+      },
+      "breakeven_drag_vs_zero": {
+        "drag_apr": 0.06017952070496538,
+        "extrapolated": true
+      }
+    },
+    "HYPE": {
+      "funding_income_usd": 768.1190070000002,
+      "net_apr_at_assumed_drag": 0.07598560192436493,
+      "breakeven_drag_vs_gate": {
+        "drag_apr": 0.05098560192436493,
+        "extrapolated": true
+      },
+      "breakeven_drag_vs_zero": {
+        "drag_apr": 0.09598560192436495,
+        "extrapolated": true
+      }
+    }
+  },
+  "gate": {
+    "net_apr_at_gate_drag": 0.042487874063510386,
+    "gate_drag_apr": 0.03,
+    "min_apr": 0.045,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}

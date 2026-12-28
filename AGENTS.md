@@ -892,6 +892,20 @@ winners: carry_always_on_vs_gated PASS APR5.25pct, carry_funding_ewma_forecast P
 losers: carry_smoothed_gate FAIL median34h, winner_effective_bets FAIL 46.3pct clusters EB80, winner_exit_hour_profile FAIL 00Z114.4pct, forward_paper_v20 OOS cum -1273.43 n=17 PF0.19
 verdict: Carry-design batch: counted print +9241.23/365/PF1.49 is dow+hammer re-run extended 1 day (1 new close -136.00), not new alpha; smoothed 72h gate still too short-lived at basket level (median 34h FAIL, ON APR 9.44 vs 7.41) and always-on beats gated on total capital (5.25 vs 4.30pct APR, clears 4.5 gate) so always-on stands; EWMA funding forecast PASS small; Kelly/Calmar/IR pass as in-sample arithmetic while effective bets (80) and exit-hour concentration (00Z 114.4pct) fail; forward OOS day20 cum -1273.43 n=17 PF0.19; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=79 -->
+batch: 79
+date: 2026-12-28
+commits: 39
+strategies: 6
+trades: 368
+net_usd: 8863.4
+gross_usd: 11528.36
+fees_usd: 2664.95
+pf: 1.46
+winners: carry_always_on_entry_timing PASS median60d5.60pct p10 2.26pct, winner_gain_to_pain_ratio PASS monthly12.17 daily0.545, winner_sterling_burke_ratio PASS Sterling11.25 Burke4.92, forward_paper_v21 harness PASS
+losers: carry_spot_leg_drag_sweep FAIL APR@3pctdrag4.25pct breakeven2.75pct, winner_conditional_expectancy_after_loss FAIL after-loss exp-24.29 diff-115.80 p4e-9, forward_paper_v21 OOS cum -1551.43 n=20 PF0.16
+verdict: Carry-robustness batch: counted print +8863.40/368/PF1.46 is dow+hammer re-run extended 1 day (3 new dow closes -377.83), not new alpha; always-on entry timing PASS (60d median APR 5.60pct, p10 2.26pct, no losing starts) but spot-drag headroom thin (gate-breakeven drag 2.75pct/yr, FAIL at 3pct, BTC/ETH legs sub-gate, HYPE carries); gain-to-pain/Sterling/Burke pass as in-sample arithmetic (daily GPR 0.545 honest granularity) while after-loss expectancy -24.29 vs after-win +91.50 FAILS (clustering, partly mechanical); forward OOS day21 cum -1551.43 n=20 PF0.16; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)

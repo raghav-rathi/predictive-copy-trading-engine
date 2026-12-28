@@ -1,0 +1,80 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798466400000
+  },
+  "hours": 6928,
+  "notional_per_coin_usd": 10000.0,
+  "total_notional_usd": 30000.0,
+  "step_hours": 24,
+  "horizons": {
+    "60d": {
+      "horizon_days": 60,
+      "horizon_hours": 1440,
+      "n_starts": 229,
+      "median_apr": 0.05600916747221895,
+      "mean_apr": 0.053181558456729484,
+      "p10_apr": 0.022632089060000325,
+      "p25_apr": 0.0487879010138881,
+      "p75_apr": 0.06705825321110705,
+      "p90_apr": 0.06982029220166194,
+      "min_apr": 0.008430466647222435,
+      "max_apr": 0.07376915841943937,
+      "frac_ge_gate": 0.777292576419214,
+      "frac_le_zero": 0.0,
+      "taker_11bp_median_apr": 0.05479250080555228,
+      "best_start": {
+        "start_idx": 3552,
+        "start_t_ms": 1786312800000,
+        "start_utc": "2026-08-09T22:00:00Z",
+        "net_apr": 0.07376915841943937
+      },
+      "worst_start": {
+        "start_idx": 360,
+        "start_t_ms": 1774821600000,
+        "start_utc": "2026-03-29T22:00:00Z",
+        "net_apr": 0.008430466647222435
+      },
+      "first_start_utc": "2026-03-14T22:00:00Z",
+      "last_start_utc": "2026-10-28T22:00:00Z"
+    },
+    "90d": {
+      "horizon_days": 90,
+      "horizon_hours": 2160,
+      "n_starts": 199,
+      "median_apr": 0.06090992202962577,
+      "mean_apr": 0.05718150830655772,
+      "p10_apr": 0.02928299596037069,
+      "p25_apr": 0.0538582096972204,
+      "p75_apr": 0.06643273459629229,
+      "p90_apr": 0.07099746477332844,
+      "min_apr": 0.0237713011314817,
+      "max_apr": 0.07411030506110634,
+      "frac_ge_gate": 0.8241206030150754,
+      "frac_le_zero": 0.0,
+      "taker_11bp_median_apr": 0.06009881091851466,
+      "best_start": {
+        "start_idx": 3576,
+        "start_t_ms": 1786399200000,
+        "start_utc": "2026-08-10T22:00:00Z",
+        "net_apr": 0.07411030506110634
+      },
+      "worst_start": {
+        "start_idx": 0,
+        "start_t_ms": 1773525600000,
+        "start_utc": "2026-03-14T22:00:00Z",
+        "net_apr": 0.0237713011314817
+      },
+      "first_start_utc": "2026-03-14T22:00:00Z",
+      "last_start_utc": "2026-09-28T22:00:00Z"
+    }
+  },
+  "gate": {
+    "median_60d_apr": 0.05600916747221895,
+    "p10_60d_apr": 0.022632089060000325,
+    "min_median_60d_apr": 0.045,
+    "min_p10_60d_apr_exclusive": 0.0,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
