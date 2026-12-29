@@ -1,0 +1,225 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798552800000
+  },
+  "bars": {
+    "BTC": 6952,
+    "ETH": 6952,
+    "HYPE": 6950
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5458.066520938573,
+          "gross_pnl_usd": 7211.77059554041,
+          "total_fees_usd": 1753.704074601836,
+          "sharpe": 1.7212826867515294,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 22.1872622802381,
+          "profit_factor": 1.4324728625629148,
+          "end_equity": 35458.06652093858
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3405.3375486057257,
+          "gross_pnl_usd": 4316.588175948312,
+          "total_fees_usd": 911.2506273425868,
+          "sharpe": 1.7178211294491046,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 27.91260285742398,
+          "profit_factor": 1.5160594289586624,
+          "end_equity": 33405.33754860573
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8863.4040695443,
+        "gross_pnl_usd": 11528.35877148872,
+        "total_fees_usd": 2664.9547019444226,
+        "sharpe": 2.260422780018015,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 24.085337145500816,
+        "profit_factor": 1.4611713287168846,
+        "end_equity": 68863.4040695443
+      },
+      "analysis": {
+        "trades": 368,
+        "net_pnl_usd": 8863.4040695443,
+        "expectancy_usd": 24.085337145500816,
+        "win_rate": 0.4157608695652174,
+        "quarters": {
+          "2026Q1": {
+            "trades": 17,
+            "win_rate": 0.6470588235294118,
+            "net_pnl_usd": 1331.8728791732647,
+            "profit_factor": 4.475395612798363,
+            "expectancy_usd": 78.34546348078027,
+            "gross_pnl_usd": 1415.7820531031748,
+            "fees_usd": 83.90917392991034,
+            "partial": true
+          },
+          "2026Q2": {
+            "trades": 118,
+            "win_rate": 0.4576271186440678,
+            "net_pnl_usd": 4532.894172437795,
+            "profit_factor": 1.8787210007683364,
+            "expectancy_usd": 38.414357393540634,
+            "gross_pnl_usd": 5321.734862244028,
+            "fees_usd": 788.8406898062318,
+            "partial": false
+          },
+          "2026Q3": {
+            "trades": 125,
+            "win_rate": 0.36,
+            "net_pnl_usd": 1126.8336184235927,
+            "profit_factor": 1.1544526589662834,
+            "expectancy_usd": 9.014668947388742,
+            "gross_pnl_usd": 2166.9083384260284,
+            "fees_usd": 1040.0747200024357,
+            "partial": false
+          },
+          "2026Q4": {
+            "trades": 108,
+            "win_rate": 0.39814814814814814,
+            "net_pnl_usd": 1871.8033995096469,
+            "profit_factor": 1.29329736016529,
+            "expectancy_usd": 17.331512958422657,
+            "gross_pnl_usd": 2623.933517715492,
+            "fees_usd": 752.1301182058448,
+            "partial": true
+          }
+        },
+        "gate": {
+          "min_trades_per_quarter": 20,
+          "qualifying_quarters": [
+            "2026Q2",
+            "2026Q3",
+            "2026Q4"
+          ],
+          "failing_quarters": [],
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5049.549209077425,
+          "gross_pnl_usd": 7179.6810398262805,
+          "total_fees_usd": 2130.131830748854,
+          "sharpe": 1.602855425250579,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 20.526622801127743,
+          "profit_factor": 1.3956401689300928,
+          "end_equity": 35049.54920907742
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3196.558511581202,
+          "gross_pnl_usd": 4306.641299772573,
+          "total_fees_usd": 1110.082788191372,
+          "sharpe": 1.6159595782723724,
+          "max_dd_pct": -3.9885383604298794,
+          "expectancy_usd": 26.201299275255753,
+          "profit_factor": 1.4772399013579927,
+          "end_equity": 33196.55851158121
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8246.107720658627,
+        "gross_pnl_usd": 11486.322339598853,
+        "total_fees_usd": 3240.2146189402265,
+        "sharpe": 2.111506800136637,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 22.407901414833226,
+        "profit_factor": 1.4237248555588473,
+        "end_equity": 68246.10772065862
+      },
+      "analysis": {
+        "trades": 368,
+        "net_pnl_usd": 8246.107720658627,
+        "expectancy_usd": 22.407901414833226,
+        "win_rate": 0.4157608695652174,
+        "quarters": {
+          "2026Q1": {
+            "trades": 17,
+            "win_rate": 0.6470588235294118,
+            "net_pnl_usd": 1312.9833015589534,
+            "profit_factor": 4.371202232490208,
+            "expectancy_usd": 77.23431185640902,
+            "gross_pnl_usd": 1415.5238682663337,
+            "fees_usd": 102.54056670738032,
+            "partial": true
+          },
+          "2026Q2": {
+            "trades": 118,
+            "win_rate": 0.4576271186440678,
+            "net_pnl_usd": 4351.886369628916,
+            "profit_factor": 1.8296721352349665,
+            "expectancy_usd": 36.88039296295692,
+            "gross_pnl_usd": 5314.212075173471,
+            "fees_usd": 962.3257055445557,
+            "partial": false
+          },
+          "2026Q3": {
+            "trades": 125,
+            "win_rate": 0.36,
+            "net_pnl_usd": 897.7491996425072,
+            "profit_factor": 1.1212543267682835,
+            "expectancy_usd": 7.181993597140058,
+            "gross_pnl_usd": 2162.129302076824,
+            "fees_usd": 1264.3801024343168,
+            "partial": false
+          },
+          "2026Q4": {
+            "trades": 108,
+            "win_rate": 0.39814814814814814,
+            "net_pnl_usd": 1683.4888498282503,
+            "profit_factor": 1.2621291482507389,
+            "expectancy_usd": 15.587859720631947,
+            "gross_pnl_usd": 2594.457094082223,
+            "fees_usd": 910.9682442539737,
+            "partial": true
+          }
+        },
+        "gate": {
+          "min_trades_per_quarter": 20,
+          "qualifying_quarters": [
+            "2026Q2",
+            "2026Q3",
+            "2026Q4"
+          ],
+          "failing_quarters": [],
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "min_trades_per_quarter": 20,
+    "qualifying_quarters": [
+      "2026Q2",
+      "2026Q3",
+      "2026Q4"
+    ],
+    "failing_quarters": [],
+    "passes": true
+  },
+  "verdict": "PASS"
+}

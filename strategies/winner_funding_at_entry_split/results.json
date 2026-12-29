@@ -1,0 +1,353 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798552800000
+  },
+  "bars": {
+    "BTC": 6952,
+    "ETH": 6952,
+    "HYPE": 6950
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5458.066520938573,
+          "gross_pnl_usd": 7211.77059554041,
+          "total_fees_usd": 1753.704074601836,
+          "sharpe": 1.7212826867515294,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 22.1872622802381,
+          "profit_factor": 1.4324728625629148,
+          "end_equity": 35458.06652093858
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3405.3375486057257,
+          "gross_pnl_usd": 4316.588175948312,
+          "total_fees_usd": 911.2506273425868,
+          "sharpe": 1.7178211294491046,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 27.91260285742398,
+          "profit_factor": 1.5160594289586624,
+          "end_equity": 33405.33754860573
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8863.4040695443,
+        "gross_pnl_usd": 11528.35877148872,
+        "total_fees_usd": 2664.9547019444226,
+        "sharpe": 2.260422780018015,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 24.085337145500816,
+        "profit_factor": 1.4611713287168846,
+        "end_equity": 68863.4040695443
+      },
+      "analysis": {
+        "trades": 368,
+        "known_entry_funding_trades": 368,
+        "unknown_entry_funding_trades": 0,
+        "net_pnl_usd": 8863.4040695443,
+        "by_sign": [
+          {
+            "trades": 309,
+            "win_rate": 0.3851132686084142,
+            "net_pnl_usd": 5665.030116590861,
+            "expectancy_usd": 18.333430798028676,
+            "profit_factor": 1.3339811848818706,
+            "bucket": "positive_funding",
+            "entry_funding_rate_min": 2.258e-07,
+            "entry_funding_rate_max": 4.03927e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": -93.72178247575982
+          },
+          {
+            "trades": 59,
+            "win_rate": 0.576271186440678,
+            "net_pnl_usd": 3198.3739529534378,
+            "expectancy_usd": 54.209728016159964,
+            "profit_factor": 2.416961029491836,
+            "bucket": "negative_funding",
+            "entry_funding_rate_min": -3.1157e-05,
+            "entry_funding_rate_max": -1.606e-07,
+            "entry_funding_rate_median": -6.8305e-06,
+            "hypothetical_funding_accrual_usd": -4.556926197357228
+          }
+        ],
+        "by_tercile": [
+          {
+            "trades": 123,
+            "win_rate": 0.4796747967479675,
+            "net_pnl_usd": 5606.8964298200335,
+            "expectancy_usd": 45.58452381967507,
+            "profit_factor": 2.0039595167872655,
+            "bucket": "tercile_1",
+            "entry_funding_rate_min": -3.1157e-05,
+            "entry_funding_rate_max": 9.0871e-06,
+            "entry_funding_rate_median": 6.955e-07,
+            "hypothetical_funding_accrual_usd": -1.2857704858041448
+          },
+          {
+            "trades": 123,
+            "win_rate": 0.3902439024390244,
+            "net_pnl_usd": 1440.4366928889374,
+            "expectancy_usd": 11.710867421861279,
+            "profit_factor": 1.2135970322581673,
+            "bucket": "tercile_2",
+            "entry_funding_rate_min": 9.1709e-06,
+            "entry_funding_rate_max": 1.25e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": 12.646090996169978
+          },
+          {
+            "trades": 122,
+            "win_rate": 0.3770491803278688,
+            "net_pnl_usd": 1816.0709468353282,
+            "expectancy_usd": 14.88582743307646,
+            "profit_factor": 1.2635487229155573,
+            "bucket": "tercile_3",
+            "entry_funding_rate_min": 1.25e-05,
+            "entry_funding_rate_max": 4.03927e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": -109.63902918348289
+          }
+        ],
+        "by_receive_pay": [
+          {
+            "trades": 152,
+            "win_rate": 0.4473684210526316,
+            "net_pnl_usd": 4262.100442813963,
+            "expectancy_usd": 28.040134492197126,
+            "profit_factor": 1.5410696903562204,
+            "bucket": "receives_funding",
+            "entry_funding_rate_min": -3.1157e-05,
+            "entry_funding_rate_max": 4.03927e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": 109.03308654266633
+          },
+          {
+            "trades": 216,
+            "win_rate": 0.39351851851851855,
+            "net_pnl_usd": 4601.303626730336,
+            "expectancy_usd": 21.302331605233036,
+            "profit_factor": 1.4056815814891188,
+            "bucket": "pays_funding",
+            "entry_funding_rate_min": -2.60337e-05,
+            "entry_funding_rate_max": 3.3681e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": -207.3117952157834
+          },
+          {
+            "trades": 0,
+            "win_rate": 0.0,
+            "net_pnl_usd": 0.0,
+            "expectancy_usd": 0.0,
+            "profit_factor": null,
+            "bucket": "neutral_zero_funding"
+          }
+        ],
+        "funding_accrual": {
+          "hypothetical_funding_pnl_usd": -98.27870867311704,
+          "per_trade_usd": -0.2670617083508615,
+          "bp_of_entry_notional_per_trade": -0.3319423953327414,
+          "total_entry_notional_usd": 2960715.776440722,
+          "actual_net_pnl_usd": 8863.4040695443,
+          "net_if_funding_charged_usd": 8765.125360871183,
+          "accrual_hours_total": 5811,
+          "convention": "rates with entry_t < t <= exit_t, entry notional, long pays positive funding",
+          "batch66_crosscheck": "funding_cost_audit found -0.34bp/trade drag"
+        },
+        "gate": {
+          "positive_funding_trades": 309,
+          "negative_funding_trades": 59,
+          "positive_funding_expectancy_usd": 18.333430798028676,
+          "negative_funding_expectancy_usd": 54.209728016159964,
+          "min_bucket_trades": 30,
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5049.549209077425,
+          "gross_pnl_usd": 7179.6810398262805,
+          "total_fees_usd": 2130.131830748854,
+          "sharpe": 1.602855425250579,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 20.526622801127743,
+          "profit_factor": 1.3956401689300928,
+          "end_equity": 35049.54920907742
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3196.558511581202,
+          "gross_pnl_usd": 4306.641299772573,
+          "total_fees_usd": 1110.082788191372,
+          "sharpe": 1.6159595782723724,
+          "max_dd_pct": -3.9885383604298794,
+          "expectancy_usd": 26.201299275255753,
+          "profit_factor": 1.4772399013579927,
+          "end_equity": 33196.55851158121
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8246.107720658627,
+        "gross_pnl_usd": 11486.322339598853,
+        "total_fees_usd": 3240.2146189402265,
+        "sharpe": 2.111506800136637,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 22.407901414833226,
+        "profit_factor": 1.4237248555588473,
+        "end_equity": 68246.10772065862
+      },
+      "analysis": {
+        "trades": 368,
+        "known_entry_funding_trades": 368,
+        "unknown_entry_funding_trades": 0,
+        "net_pnl_usd": 8246.107720658627,
+        "by_sign": [
+          {
+            "trades": 309,
+            "win_rate": 0.3851132686084142,
+            "net_pnl_usd": 5154.488424165181,
+            "expectancy_usd": 16.681192311214176,
+            "profit_factor": 1.300100720170609,
+            "bucket": "positive_funding",
+            "entry_funding_rate_min": 2.258e-07,
+            "entry_funding_rate_max": 4.03927e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": -93.41972527198132
+          },
+          {
+            "trades": 59,
+            "win_rate": 0.576271186440678,
+            "net_pnl_usd": 3091.619296493446,
+            "expectancy_usd": 52.40032705921095,
+            "profit_factor": 2.3529266548027707,
+            "bucket": "negative_funding",
+            "entry_funding_rate_min": -3.1157e-05,
+            "entry_funding_rate_max": -1.606e-07,
+            "entry_funding_rate_median": -6.8305e-06,
+            "hypothetical_funding_accrual_usd": -4.623411695029338
+          }
+        ],
+        "by_tercile": [
+          {
+            "trades": 123,
+            "win_rate": 0.4796747967479675,
+            "net_pnl_usd": 5386.846604715159,
+            "expectancy_usd": 43.79550085134275,
+            "profit_factor": 1.9525554772126432,
+            "bucket": "tercile_1",
+            "entry_funding_rate_min": -3.1157e-05,
+            "entry_funding_rate_max": 9.0871e-06,
+            "entry_funding_rate_median": 6.955e-07,
+            "hypothetical_funding_accrual_usd": -1.3795483017355703
+          },
+          {
+            "trades": 123,
+            "win_rate": 0.3902439024390244,
+            "net_pnl_usd": 1219.4874810140334,
+            "expectancy_usd": 9.914532365967752,
+            "profit_factor": 1.17838658915417,
+            "bucket": "tercile_2",
+            "entry_funding_rate_min": 9.1709e-06,
+            "entry_funding_rate_max": 1.25e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": 12.546041373685357
+          },
+          {
+            "trades": 122,
+            "win_rate": 0.3770491803278688,
+            "net_pnl_usd": 1639.773634929434,
+            "expectancy_usd": 13.44076749942159,
+            "profit_factor": 1.2352738827385326,
+            "bucket": "tercile_3",
+            "entry_funding_rate_min": 1.25e-05,
+            "entry_funding_rate_max": 4.03927e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": -109.20963003896044
+          }
+        ],
+        "by_receive_pay": [
+          {
+            "trades": 152,
+            "win_rate": 0.4473684210526316,
+            "net_pnl_usd": 4013.2584394881105,
+            "expectancy_usd": 26.403016049263886,
+            "profit_factor": 1.5043457052171647,
+            "bucket": "receives_funding",
+            "entry_funding_rate_min": -3.1157e-05,
+            "entry_funding_rate_max": 4.03927e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": 108.40394178868752
+          },
+          {
+            "trades": 216,
+            "win_rate": 0.39351851851851855,
+            "net_pnl_usd": 4232.8492811705155,
+            "expectancy_usd": 19.596524449863498,
+            "profit_factor": 1.3679573912672631,
+            "bucket": "pays_funding",
+            "entry_funding_rate_min": -2.60337e-05,
+            "entry_funding_rate_max": 3.3681e-05,
+            "entry_funding_rate_median": 1.25e-05,
+            "hypothetical_funding_accrual_usd": -206.44707875569816
+          },
+          {
+            "trades": 0,
+            "win_rate": 0.0,
+            "net_pnl_usd": 0.0,
+            "expectancy_usd": 0.0,
+            "profit_factor": null,
+            "bucket": "neutral_zero_funding"
+          }
+        ],
+        "funding_accrual": {
+          "hypothetical_funding_pnl_usd": -98.04313696701067,
+          "per_trade_usd": -0.2664215678451377,
+          "bp_of_entry_notional_per_trade": -0.3328822786642721,
+          "total_entry_notional_usd": 2945279.55529564,
+          "actual_net_pnl_usd": 8246.107720658627,
+          "net_if_funding_charged_usd": 8148.0645836916165,
+          "accrual_hours_total": 5811,
+          "convention": "rates with entry_t < t <= exit_t, entry notional, long pays positive funding",
+          "batch66_crosscheck": "funding_cost_audit found -0.34bp/trade drag"
+        },
+        "gate": {
+          "positive_funding_trades": 309,
+          "negative_funding_trades": 59,
+          "positive_funding_expectancy_usd": 16.681192311214176,
+          "negative_funding_expectancy_usd": 52.40032705921095,
+          "min_bucket_trades": 30,
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "positive_funding_trades": 309,
+    "negative_funding_trades": 59,
+    "positive_funding_expectancy_usd": 18.333430798028676,
+    "negative_funding_expectancy_usd": 54.209728016159964,
+    "min_bucket_trades": 30,
+    "passes": true
+  },
+  "verdict": "PASS"
+}

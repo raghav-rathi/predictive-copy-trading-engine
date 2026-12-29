@@ -906,6 +906,20 @@ winners: carry_always_on_entry_timing PASS median60d5.60pct p10 2.26pct, winner_
 losers: carry_spot_leg_drag_sweep FAIL APR@3pctdrag4.25pct breakeven2.75pct, winner_conditional_expectancy_after_loss FAIL after-loss exp-24.29 diff-115.80 p4e-9, forward_paper_v21 OOS cum -1551.43 n=20 PF0.16
 verdict: Carry-robustness batch: counted print +8863.40/368/PF1.46 is dow+hammer re-run extended 1 day (3 new dow closes -377.83), not new alpha; always-on entry timing PASS (60d median APR 5.60pct, p10 2.26pct, no losing starts) but spot-drag headroom thin (gate-breakeven drag 2.75pct/yr, FAIL at 3pct, BTC/ETH legs sub-gate, HYPE carries); gain-to-pain/Sterling/Burke pass as in-sample arithmetic (daily GPR 0.545 honest granularity) while after-loss expectancy -24.29 vs after-win +91.50 FAILS (clustering, partly mechanical); forward OOS day21 cum -1551.43 n=20 PF0.16; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=80 -->
+batch: 80
+date: 2026-12-29
+commits: 65
+strategies: 10
+trades: 368
+net_usd: 8863.4
+gross_usd: 11528.36
+fees_usd: 2664.95
+pf: 1.46
+winners: carry_entry_cost_amortization PASS median5.3d p90 17.8d, carry_funding_moments PASS topdecile20.9pct, winner_quarterly_stability PASS Q2-Q4 positive, winner_btc_trend_regime_split PASS up5.52 down23.63, winner_volatility_at_entry_quintiles PASS 5/5 positive, winner_funding_at_entry_split PASS negfunding exp54.21, forward_paper_v22 harness PASS silent
+losers: carry_basket_weighting_sweep FAIL tilt+0.46pp gate0.5, carry_exit_rule_sweep FAIL +0.00pp, winner_consecutive_loss_recovery FAIL terminal17-loss streak -1990.20 unrecovered, forward_paper_v22 OOS cum -1551.43 n=20 PF0.16
+verdict: Carry design narrows to plain always-on equal-weight: counted print identical to batch 79 (+8863.40/368/PF1.46, extra day closed nothing), not new alpha; funding tilt +0.46pp FAILs 0.5pp gate (HYPE concentration), exit rules +0.00pp FAIL, while entry-cost amortization (median breakeven 5.3d) and funding moments (top-decile 20.9pct of income) PASS — income is a drip, nothing for gated entry to harvest; winner splits PASS on sign (quarters, BTC regimes, vol quintiles, funding sign) but magnitudes decay and recovery audit FAILS on terminal 17-loss streak -1990.20 unrecovered; forward OOS day22 silent cum -1551.43 n=20 PF0.16; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)

@@ -1,0 +1,149 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798552800000
+  },
+  "hours": 6952,
+  "coins": [
+    "BTC",
+    "ETH",
+    "HYPE"
+  ],
+  "total_notional_usd": 30000.0,
+  "spot_drag_apr": 0.02,
+  "round_trip_bp": 9.0,
+  "exit_ks": [
+    1,
+    3,
+    7
+  ],
+  "rules": {
+    "always_on": {
+      "k": null,
+      "funding_usd": 1755.125595,
+      "gross_apr": 0.07371931440448791,
+      "drag_usd": 476.16438356164383,
+      "cost_usd": 27.000000000000004,
+      "net_apr": 0.05258525226409667,
+      "hours_in_market": 6952,
+      "time_in_market_frac": 1.0,
+      "n_exits": 0,
+      "n_reentries": 0,
+      "round_trips": 0,
+      "ended_in_market": true,
+      "transitions": [],
+      "taker_11bp_net_apr": 0.052333238455120834,
+      "bp9_per_transition_net_apr": 0.05258525226409667
+    },
+    "exit_k1": {
+      "k": 1,
+      "funding_usd": 1773.3314420000002,
+      "gross_apr": 0.07448400187917147,
+      "drag_usd": 459.7260273972603,
+      "cost_usd": 162.00000000000003,
+      "net_apr": 0.04837007782853856,
+      "hours_in_market": 6712,
+      "time_in_market_frac": 0.9654775604142692,
+      "n_exits": 5,
+      "n_reentries": 5,
+      "round_trips": 5,
+      "ended_in_market": true,
+      "transitions": [
+        {
+          "hour_idx": 192,
+          "type": "exit"
+        },
+        {
+          "hour_idx": 216,
+          "type": "reentry"
+        },
+        {
+          "hour_idx": 456,
+          "type": "exit"
+        },
+        {
+          "hour_idx": 480,
+          "type": "reentry"
+        },
+        {
+          "hour_idx": 528,
+          "type": "exit"
+        },
+        {
+          "hour_idx": 552,
+          "type": "reentry"
+        },
+        {
+          "hour_idx": 744,
+          "type": "exit"
+        },
+        {
+          "hour_idx": 888,
+          "type": "reentry"
+        },
+        {
+          "hour_idx": 2496,
+          "type": "exit"
+        },
+        {
+          "hour_idx": 2520,
+          "type": "reentry"
+        }
+      ],
+      "taker_11bp_net_apr": 0.046857994974683556,
+      "bp9_per_transition_net_apr": 0.042699767126582286
+    },
+    "exit_k3": {
+      "k": 3,
+      "funding_usd": 1768.781797,
+      "gross_apr": 0.07429290631818182,
+      "drag_usd": 469.58904109589037,
+      "cost_usd": 54.00000000000001,
+      "net_apr": 0.05230096155408515,
+      "hours_in_market": 6856,
+      "time_in_market_frac": 0.9861910241657077,
+      "n_exits": 1,
+      "n_reentries": 1,
+      "round_trips": 1,
+      "ended_in_market": true,
+      "transitions": [
+        {
+          "hour_idx": 792,
+          "type": "exit"
+        },
+        {
+          "hour_idx": 888,
+          "type": "reentry"
+        }
+      ],
+      "taker_11bp_net_apr": 0.05179693393613349,
+      "bp9_per_transition_net_apr": 0.0511668994136939
+    },
+    "exit_k7": {
+      "k": 7,
+      "funding_usd": 1755.125595,
+      "gross_apr": 0.07371931440448791,
+      "drag_usd": 476.16438356164383,
+      "cost_usd": 27.000000000000004,
+      "net_apr": 0.05258525226409667,
+      "hours_in_market": 6952,
+      "time_in_market_frac": 1.0,
+      "n_exits": 0,
+      "n_reentries": 0,
+      "round_trips": 0,
+      "ended_in_market": true,
+      "transitions": [],
+      "taker_11bp_net_apr": 0.052333238455120834,
+      "bp9_per_transition_net_apr": 0.05258525226409667
+    }
+  },
+  "gate": {
+    "always_on_net_apr": 0.05258525226409667,
+    "best_exit_rule": "exit_k7",
+    "best_exit_net_apr": 0.05258525226409667,
+    "edge_apr": 0.0,
+    "min_edge_apr_exclusive": 0.0025,
+    "passes": false
+  },
+  "verdict": "FAIL"
+}
