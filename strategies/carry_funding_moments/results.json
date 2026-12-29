@@ -1,0 +1,106 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798552800000
+  },
+  "hours": 6952,
+  "years": 0.7936073059360731,
+  "notional_per_coin_usd": 10000.0,
+  "total_notional_usd": 30000.0,
+  "basket": {
+    "n_hours": 6952,
+    "total_rate_sum": 0.0585041865,
+    "mean": 8.415446849827388e-06,
+    "std": 6.739727334662373e-06,
+    "skew": 0.3026319121980963,
+    "excess_kurtosis": 8.37411854181486,
+    "quantiles": {
+      "p1": -1.1068187e-05,
+      "p5": -2.85823e-06,
+      "p25": 5.1868e-06,
+      "p50": 9.631266666666667e-06,
+      "p75": 1.25e-05,
+      "p95": 1.25e-05,
+      "p99": 2.9518153999999928e-05
+    },
+    "top_decile_income_share": 0.20911672249871102,
+    "top_1pct_income_share": 0.04684072082032398,
+    "share_hours_negative": 0.089614499424626,
+    "longest_negative_run_hours": 29,
+    "gross_funding_apr_at_mean": 0.07371931440448792
+  },
+  "per_coin": {
+    "BTC": {
+      "n_hours": 6952,
+      "total_rate_sum": 0.04967101500000001,
+      "mean": 7.144852560414271e-06,
+      "std": 7.974242922251998e-06,
+      "skew": -1.237080161059799,
+      "excess_kurtosis": 3.793664530439372,
+      "quantiles": {
+        "p1": -1.757481e-05,
+        "p5": -9.551155e-06,
+        "p25": 2.9359750000000003e-06,
+        "p50": 1.25e-05,
+        "p75": 1.25e-05,
+        "p95": 1.25e-05,
+        "p99": 1.25e-05
+      },
+      "top_decile_income_share": 0.18755110198573557,
+      "top_1pct_income_share": 0.03001455879248692,
+      "share_hours_negative": 0.17620828538550057,
+      "longest_negative_run_hours": 45,
+      "gross_funding_apr_at_mean": 0.06258890842922901
+    },
+    "ETH": {
+      "n_hours": 6952,
+      "total_rate_sum": 0.04876889170000001,
+      "mean": 7.015087989067896e-06,
+      "std": 8.722357215553946e-06,
+      "skew": -1.8651087755835598,
+      "excess_kurtosis": 6.740284866133111,
+      "quantiles": {
+        "p1": -2.4160241999999998e-05,
+        "p5": -1.040829e-05,
+        "p25": 3.454275e-06,
+        "p50": 1.25e-05,
+        "p75": 1.25e-05,
+        "p95": 1.25e-05,
+        "p99": 1.25e-05
+      },
+      "top_decile_income_share": 0.18792459046183327,
+      "top_1pct_income_share": 0.02747394811106605,
+      "share_hours_negative": 0.173331415420023,
+      "longest_negative_run_hours": 64,
+      "gross_funding_apr_at_mean": 0.06145217078423477
+    },
+    "HYPE": {
+      "n_hours": 6952,
+      "total_rate_sum": 0.0770726528,
+      "mean": 1.1086400000000001e-05,
+      "std": 1.325779811802179e-05,
+      "skew": 3.251209457279727,
+      "excess_kurtosis": 41.3205144799897,
+      "quantiles": {
+        "p1": -2.5596964e-05,
+        "p5": -7.665365e-06,
+        "p25": 1.25e-05,
+        "p50": 1.25e-05,
+        "p75": 1.25e-05,
+        "p95": 1.25e-05,
+        "p99": 6.245567799999999e-05
+      },
+      "top_decile_income_share": 0.2559997856983067,
+      "top_1pct_income_share": 0.08718127190245098,
+      "share_hours_negative": 0.09579976985040276,
+      "longest_negative_run_hours": 13,
+      "gross_funding_apr_at_mean": 0.09711686400000001
+    }
+  },
+  "gate": {
+    "basket_top_decile_income_share": 0.20911672249871102,
+    "max_top_decile_share": 0.5,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
