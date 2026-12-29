@@ -1,0 +1,324 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798552800000
+  },
+  "hours": 6952,
+  "years": 0.7936073059360731,
+  "notional_per_coin_usd": 10000.0,
+  "total_notional_usd": 30000.0,
+  "spot_drag_apr": 0.02,
+  "cost_models_bp": {
+    "taker_11bp": 11.0,
+    "maker_naive_3bp": 3.0,
+    "maker_haircut_9bp": 9.0
+  },
+  "basket": {
+    "funding_income_usd": 1755.125595,
+    "spot_drag_usd": 476.16438356164383,
+    "net_after_drag_and_9bp_rt_usd": 1251.9612114383563,
+    "mean_daily_net_accrual_bp": 1.4700424658008244,
+    "median_daily_net_accrual_bp": 1.5797444611872145,
+    "by_cost_model": {
+      "taker_11bp": {
+        "round_trip_bp": 11.0,
+        "n_entry_days": 289,
+        "n_positive_accrual": 259,
+        "share_nonpositive_accrual": 0.10380622837370242,
+        "median_days": 6.42880555786973,
+        "p10_days": 4.286476426834952,
+        "p90_days": 21.719417511491383,
+        "share_gt_30d": 0.15570934256055363,
+        "share_gt_90d": 0.11764705882352941
+      },
+      "maker_naive_3bp": {
+        "round_trip_bp": 3.0,
+        "n_entry_days": 289,
+        "n_positive_accrual": 259,
+        "share_nonpositive_accrual": 0.10380622837370242,
+        "median_days": 1.7533106066917443,
+        "p10_days": 1.1690390255004413,
+        "p90_days": 5.923477503134014,
+        "share_gt_30d": 0.11418685121107267,
+        "share_gt_90d": 0.10726643598615918
+      },
+      "maker_haircut_9bp": {
+        "round_trip_bp": 9.0,
+        "n_entry_days": 289,
+        "n_positive_accrual": 259,
+        "share_nonpositive_accrual": 0.10380622837370242,
+        "median_days": 5.259931820075233,
+        "p10_days": 3.5071170765013244,
+        "p90_days": 17.770432509402042,
+        "share_gt_30d": 0.14878892733564014,
+        "share_gt_90d": 0.11418685121107267
+      }
+    },
+    "realized_by_cost_model": {
+      "taker_11bp": {
+        "round_trip_bp": 11.0,
+        "n_entry_days": 289,
+        "share_censored": 0.01730103806228374,
+        "median_days": 7.125,
+        "p10_days": 4.416666666666667,
+        "p90_days": 18.06666666666668,
+        "share_gt_30d_or_censored": 0.08650519031141868,
+        "share_gt_90d_or_censored": 0.01730103806228374
+      },
+      "maker_naive_3bp": {
+        "round_trip_bp": 3.0,
+        "n_entry_days": 289,
+        "share_censored": 0.0,
+        "median_days": 1.9166666666666667,
+        "p10_days": 1.2083333333333333,
+        "p90_days": 6.158333333333331,
+        "share_gt_30d_or_censored": 0.0,
+        "share_gt_90d_or_censored": 0.0
+      },
+      "maker_haircut_9bp": {
+        "round_trip_bp": 9.0,
+        "n_entry_days": 289,
+        "share_censored": 0.01384083044982699,
+        "median_days": 5.791666666666667,
+        "p10_days": 3.7083333333333335,
+        "p90_days": 14.041666666666664,
+        "share_gt_30d_or_censored": 0.0726643598615917,
+        "share_gt_90d_or_censored": 0.01384083044982699
+      }
+    }
+  },
+  "per_coin": {
+    "BTC": {
+      "funding_income_usd": 496.7101500000001,
+      "spot_drag_usd": 158.72146118721463,
+      "net_after_drag_and_9bp_rt_usd": 328.9886888127855,
+      "mean_daily_net_accrual_bp": 1.164057583447884,
+      "median_daily_net_accrual_bp": 1.562289794520548,
+      "by_cost_model": {
+        "taker_11bp": {
+          "round_trip_bp": 11.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 233,
+          "share_nonpositive_accrual": 0.19377162629757785,
+          "median_days": 5.574243927567567,
+          "p10_days": 4.486033519553072,
+          "p90_days": 18.254741986330924,
+          "share_gt_30d": 0.2422145328719723,
+          "share_gt_90d": 0.21107266435986158
+        },
+        "maker_naive_3bp": {
+          "round_trip_bp": 3.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 233,
+          "share_nonpositive_accrual": 0.19377162629757785,
+          "median_days": 1.5202483438820635,
+          "p10_days": 1.2234636871508378,
+          "p90_days": 4.97856599627207,
+          "share_gt_30d": 0.20069204152249134,
+          "share_gt_90d": 0.19377162629757785
+        },
+        "maker_haircut_9bp": {
+          "round_trip_bp": 9.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 233,
+          "share_nonpositive_accrual": 0.19377162629757785,
+          "median_days": 4.560745031646191,
+          "p10_days": 3.6703910614525137,
+          "p90_days": 14.93569798881621,
+          "share_gt_30d": 0.23183391003460208,
+          "share_gt_90d": 0.20069204152249134
+        }
+      },
+      "realized_by_cost_model": {
+        "taker_11bp": {
+          "round_trip_bp": 11.0,
+          "n_entry_days": 289,
+          "share_censored": 0.01384083044982699,
+          "median_days": 7.75,
+          "p10_days": 4.6,
+          "p90_days": 59.84166666666667,
+          "share_gt_30d_or_censored": 0.1695501730103806,
+          "share_gt_90d_or_censored": 0.02422145328719723
+        },
+        "maker_naive_3bp": {
+          "round_trip_bp": 3.0,
+          "n_entry_days": 289,
+          "share_censored": 0.0,
+          "median_days": 1.9583333333333333,
+          "p10_days": 1.25,
+          "p90_days": 11.391666666666666,
+          "share_gt_30d_or_censored": 0.058823529411764705,
+          "share_gt_90d_or_censored": 0.0
+        },
+        "maker_haircut_9bp": {
+          "round_trip_bp": 9.0,
+          "n_entry_days": 289,
+          "share_censored": 0.010380622837370242,
+          "median_days": 6.208333333333333,
+          "p10_days": 3.729166666666667,
+          "p90_days": 53.604166666666664,
+          "share_gt_30d_or_censored": 0.14878892733564014,
+          "share_gt_90d_or_censored": 0.01384083044982699
+        }
+      }
+    },
+    "ETH": {
+      "funding_income_usd": 487.6889170000001,
+      "spot_drag_usd": 158.72146118721463,
+      "net_after_drag_and_9bp_rt_usd": 319.9674558127855,
+      "mean_daily_net_accrual_bp": 1.1327035765274687,
+      "median_daily_net_accrual_bp": 1.625591794520548,
+      "by_cost_model": {
+        "taker_11bp": {
+          "round_trip_bp": 11.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 234,
+          "share_nonpositive_accrual": 0.1903114186851211,
+          "median_days": 5.282998924981897,
+          "p10_days": 4.486033519553072,
+          "p90_days": 19.377289099280805,
+          "share_gt_30d": 0.23529411764705882,
+          "share_gt_90d": 0.2041522491349481
+        },
+        "maker_naive_3bp": {
+          "round_trip_bp": 3.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 234,
+          "share_nonpositive_accrual": 0.1903114186851211,
+          "median_days": 1.4408178886314267,
+          "p10_days": 1.2234636871508378,
+          "p90_days": 5.284715208894766,
+          "share_gt_30d": 0.2041522491349481,
+          "share_gt_90d": 0.1972318339100346
+        },
+        "maker_haircut_9bp": {
+          "round_trip_bp": 9.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 234,
+          "share_nonpositive_accrual": 0.1903114186851211,
+          "median_days": 4.32245366589428,
+          "p10_days": 3.6703910614525137,
+          "p90_days": 15.854145626684296,
+          "share_gt_30d": 0.22837370242214533,
+          "share_gt_90d": 0.2041522491349481
+        }
+      },
+      "realized_by_cost_model": {
+        "taker_11bp": {
+          "round_trip_bp": 11.0,
+          "n_entry_days": 289,
+          "share_censored": 0.02768166089965398,
+          "median_days": 7.791666666666667,
+          "p10_days": 4.5,
+          "p90_days": 26.208333333333332,
+          "share_gt_30d_or_censored": 0.11072664359861592,
+          "share_gt_90d_or_censored": 0.02768166089965398
+        },
+        "maker_naive_3bp": {
+          "round_trip_bp": 3.0,
+          "n_entry_days": 289,
+          "share_censored": 0.01384083044982699,
+          "median_days": 2.0416666666666665,
+          "p10_days": 1.25,
+          "p90_days": 12.366666666666662,
+          "share_gt_30d_or_censored": 0.02768166089965398,
+          "share_gt_90d_or_censored": 0.01384083044982699
+        },
+        "maker_haircut_9bp": {
+          "round_trip_bp": 9.0,
+          "n_entry_days": 289,
+          "share_censored": 0.02422145328719723,
+          "median_days": 6.25,
+          "p10_days": 3.7083333333333335,
+          "p90_days": 21.566666666666677,
+          "share_gt_30d_or_censored": 0.058823529411764705,
+          "share_gt_90d_or_censored": 0.02422145328719723
+        }
+      }
+    },
+    "HYPE": {
+      "funding_income_usd": 770.726528,
+      "spot_drag_usd": 158.72146118721463,
+      "net_after_drag_and_9bp_rt_usd": 603.0050668127853,
+      "mean_daily_net_accrual_bp": 2.113366237427123,
+      "median_daily_net_accrual_bp": 2.1704357945205484,
+      "by_cost_model": {
+        "taker_11bp": {
+          "round_trip_bp": 11.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 266,
+          "share_nonpositive_accrual": 0.07958477508650519,
+          "median_days": 4.881896250316673,
+          "p10_days": 3.5588022846356706,
+          "p90_days": 12.030410919383058,
+          "share_gt_30d": 0.11072664359861592,
+          "share_gt_90d": 0.07958477508650519
+        },
+        "maker_naive_3bp": {
+          "round_trip_bp": 3.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 266,
+          "share_nonpositive_accrual": 0.07958477508650519,
+          "median_days": 1.3314262500863654,
+          "p10_days": 0.9705824412642738,
+          "p90_days": 3.2810211598317434,
+          "share_gt_30d": 0.07958477508650519,
+          "share_gt_90d": 0.07958477508650519
+        },
+        "maker_haircut_9bp": {
+          "round_trip_bp": 9.0,
+          "n_entry_days": 289,
+          "n_positive_accrual": 266,
+          "share_nonpositive_accrual": 0.07958477508650519,
+          "median_days": 3.994278750259096,
+          "p10_days": 2.911747323792822,
+          "p90_days": 9.843063479495232,
+          "share_gt_30d": 0.10380622837370242,
+          "share_gt_90d": 0.07958477508650519
+        }
+      },
+      "realized_by_cost_model": {
+        "taker_11bp": {
+          "round_trip_bp": 11.0,
+          "n_entry_days": 289,
+          "share_censored": 0.010380622837370242,
+          "median_days": 5.833333333333333,
+          "p10_days": 3.333333333333333,
+          "p90_days": 9.520833333333332,
+          "share_gt_30d_or_censored": 0.010380622837370242,
+          "share_gt_90d_or_censored": 0.010380622837370242
+        },
+        "maker_naive_3bp": {
+          "round_trip_bp": 3.0,
+          "n_entry_days": 289,
+          "share_censored": 0.0,
+          "median_days": 1.4166666666666667,
+          "p10_days": 1.0416666666666667,
+          "p90_days": 3.0833333333333335,
+          "share_gt_30d_or_censored": 0.0,
+          "share_gt_90d_or_censored": 0.0
+        },
+        "maker_haircut_9bp": {
+          "round_trip_bp": 9.0,
+          "n_entry_days": 289,
+          "share_censored": 0.010380622837370242,
+          "median_days": 4.625,
+          "p10_days": 2.75,
+          "p90_days": 8.229166666666666,
+          "share_gt_30d_or_censored": 0.010380622837370242,
+          "share_gt_90d_or_censored": 0.010380622837370242
+        }
+      }
+    }
+  },
+  "gate": {
+    "cost_model": "maker_haircut_9bp",
+    "median_days": 5.259931820075233,
+    "max_median_days": 14.0,
+    "p90_days": 17.770432509402042,
+    "max_p90_days": 60.0,
+    "share_nonpositive_accrual": 0.10380622837370242,
+    "passes": true
+  },
+  "verdict": "PASS"
+}
