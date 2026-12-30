@@ -1,0 +1,324 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798639200000
+  },
+  "cost_models": {
+    "maker_haircut": 9.0,
+    "taker": 11.0,
+    "maker_naive": 3.0
+  },
+  "analysis": {
+    "hours": 6976,
+    "baskets": {
+      "maker_haircut": {
+        "drop_BTC": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 1261.919671,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 18.0,
+          "net_usd": 925.380858214612,
+          "net_apr": 0.058101607783543584,
+          "keep": [
+            "ETH",
+            "HYPE"
+          ]
+        },
+        "drop_ETH": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 1271.702077,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 18.0,
+          "net_usd": 935.1632642146118,
+          "net_apr": 0.05871581274741972,
+          "keep": [
+            "BTC",
+            "HYPE"
+          ]
+        },
+        "drop_HYPE": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 989.637894,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 18.0,
+          "net_usd": 653.0990812146118,
+          "net_apr": 0.041005934284977064,
+          "keep": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "full": {
+          "legs": 3,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 30000.0,
+          "gross_funding_usd": 1761.629821,
+          "spot_drag_usd": 477.8082191780822,
+          "round_trip_cost_usd": 27.0,
+          "net_usd": 1256.8216018219177,
+          "net_apr": 0.05260778493864679,
+          "keep": [
+            "BTC",
+            "ETH",
+            "HYPE"
+          ]
+        }
+      },
+      "taker": {
+        "drop_BTC": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 1261.919671,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 22.0,
+          "net_usd": 921.380858214612,
+          "net_apr": 0.05785046099455276,
+          "keep": [
+            "ETH",
+            "HYPE"
+          ]
+        },
+        "drop_ETH": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 1271.702077,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 22.0,
+          "net_usd": 931.1632642146118,
+          "net_apr": 0.0584646659584289,
+          "keep": [
+            "BTC",
+            "HYPE"
+          ]
+        },
+        "drop_HYPE": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 989.637894,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 22.0,
+          "net_usd": 649.0990812146118,
+          "net_apr": 0.04075478749598623,
+          "keep": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "full": {
+          "legs": 3,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 30000.0,
+          "gross_funding_usd": 1761.629821,
+          "spot_drag_usd": 477.8082191780822,
+          "round_trip_cost_usd": 33.0,
+          "net_usd": 1250.8216018219177,
+          "net_apr": 0.05235663814965596,
+          "keep": [
+            "BTC",
+            "ETH",
+            "HYPE"
+          ]
+        }
+      },
+      "maker_naive": {
+        "drop_BTC": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 1261.919671,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 5.999999999999999,
+          "net_usd": 937.380858214612,
+          "net_apr": 0.058855048150516065,
+          "keep": [
+            "ETH",
+            "HYPE"
+          ]
+        },
+        "drop_ETH": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 1271.702077,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 5.999999999999999,
+          "net_usd": 947.1632642146118,
+          "net_apr": 0.05946925311439219,
+          "keep": [
+            "BTC",
+            "HYPE"
+          ]
+        },
+        "drop_HYPE": {
+          "legs": 2,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 20000.0,
+          "gross_funding_usd": 989.637894,
+          "spot_drag_usd": 318.53881278538813,
+          "round_trip_cost_usd": 5.999999999999999,
+          "net_usd": 665.0990812146118,
+          "net_apr": 0.04175937465194954,
+          "keep": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "full": {
+          "legs": 3,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 30000.0,
+          "gross_funding_usd": 1761.629821,
+          "spot_drag_usd": 477.8082191780822,
+          "round_trip_cost_usd": 9.0,
+          "net_usd": 1274.8216018219177,
+          "net_apr": 0.053361225305619264,
+          "keep": [
+            "BTC",
+            "ETH",
+            "HYPE"
+          ]
+        }
+      }
+    },
+    "singles": {
+      "maker_haircut": {
+        "BTC": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 499.71015,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 9.0,
+          "net_usd": 331.44074360730593,
+          "net_apr": 0.04162013924885321
+        },
+        "ETH": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 489.927744,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 9.0,
+          "net_usd": 321.65833760730595,
+          "net_apr": 0.04039172932110092
+        },
+        "HYPE": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 771.991927,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 9.0,
+          "net_usd": 603.722520607306,
+          "net_apr": 0.07581148624598624
+        }
+      },
+      "taker": {
+        "BTC": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 499.71015,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 11.0,
+          "net_usd": 329.44074360730593,
+          "net_apr": 0.041368992459862385
+        },
+        "ETH": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 489.927744,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 11.0,
+          "net_usd": 319.65833760730595,
+          "net_apr": 0.04014058253211009
+        },
+        "HYPE": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 771.991927,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 11.0,
+          "net_usd": 601.722520607306,
+          "net_apr": 0.07556033945699542
+        }
+      },
+      "maker_naive": {
+        "BTC": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 499.71015,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 2.9999999999999996,
+          "net_usd": 337.44074360730593,
+          "net_apr": 0.042373579615825684
+        },
+        "ETH": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 489.927744,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 2.9999999999999996,
+          "net_usd": 327.65833760730595,
+          "net_apr": 0.0411451696880734
+        },
+        "HYPE": {
+          "legs": 1,
+          "hours": 6976,
+          "years": 0.7963470319634703,
+          "capital_usd": 10000.0,
+          "gross_funding_usd": 771.991927,
+          "spot_drag_usd": 159.26940639269407,
+          "round_trip_cost_usd": 2.9999999999999996,
+          "net_usd": 609.722520607306,
+          "net_apr": 0.07656492661295873
+        }
+      }
+    },
+    "gate": {
+      "min_apr": 0.045,
+      "failing_baskets": [
+        "drop_HYPE"
+      ],
+      "passes": false
+    },
+    "trades": 1,
+    "net_pnl_usd": 1256.8216018219177,
+    "expectancy_usd": 1256.8216018219177,
+    "win_rate": 1.0
+  },
+  "verdict": "FAIL"
+}
