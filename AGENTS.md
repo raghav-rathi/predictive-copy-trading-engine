@@ -920,6 +920,20 @@ winners: carry_entry_cost_amortization PASS median5.3d p90 17.8d, carry_funding_
 losers: carry_basket_weighting_sweep FAIL tilt+0.46pp gate0.5, carry_exit_rule_sweep FAIL +0.00pp, winner_consecutive_loss_recovery FAIL terminal17-loss streak -1990.20 unrecovered, forward_paper_v22 OOS cum -1551.43 n=20 PF0.16
 verdict: Carry design narrows to plain always-on equal-weight: counted print identical to batch 79 (+8863.40/368/PF1.46, extra day closed nothing), not new alpha; funding tilt +0.46pp FAILs 0.5pp gate (HYPE concentration), exit rules +0.00pp FAIL, while entry-cost amortization (median breakeven 5.3d) and funding moments (top-decile 20.9pct of income) PASS — income is a drip, nothing for gated entry to harvest; winner splits PASS on sign (quarters, BTC regimes, vol quintiles, funding sign) but magnitudes decay and recovery audit FAILS on terminal 17-loss streak -1990.20 unrecovered; forward OOS day22 silent cum -1551.43 n=20 PF0.16; selection correction stands, no sizing up
 <!-- experiment:end -->
+<!-- experiment:start id=81 -->
+batch: 81
+date: 2026-12-30
+commits: 32
+strategies: 5
+trades: 368
+net_usd: 8863.4
+gross_usd: 11528.36
+fees_usd: 2664.95
+pf: 1.46
+winners: winner_expectancy_bp_normalized PASS 36.57bp, winner_fee_drag_by_coin PASS 9.1pct, forward_paper_v23 harness PASS open MTM +189.87
+losers: carry_leave_one_coin_out FAIL drop-HYPE APR4.10pct, winner_exit_weekday_profile FAIL Fri89.4pct, forward_paper_v23 OOS cum -1551.43 n=20 PF0.16
+verdict: Counted print identical to batch 79/80 (+8863.40/368/PF1.46, extra day closed nothing), not new alpha; carry leave-one-coin-out FAILS (drop-HYPE 4.10pct APR below 4.5 gate, HYPE leg load-bearing); winner bp expectancy PASS 36.57bp (BTC 16.27 marginal, ETH 55.19 carries) and fee drag PASS 9.1pct, exit-weekday FAIL Fri 89.4pct mechanical calendar concentration; forward OOS day23 no closes, open hammer ETH long MTM +189.87, cum -1551.43 n=20 PF0.16; selection correction stands, no sizing up
+<!-- experiment:end -->
 <!-- experiment:append -->
 
 ## Copy paper book (forward test, separate from the batches)
