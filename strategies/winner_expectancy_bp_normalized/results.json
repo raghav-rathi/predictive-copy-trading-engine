@@ -1,0 +1,266 @@
+{
+  "window": {
+    "start_ms": 1773525600000,
+    "end_ms": 1798639200000
+  },
+  "bars": {
+    "BTC": 6976,
+    "ETH": 6976,
+    "HYPE": 6974
+  },
+  "cost_models": {
+    "haircut": "maker 0.015%/side + 0.03% haircut/side = 9bp RT",
+    "taker": "taker 0.045%/side + 0.01% slippage/side = 11bp RT"
+  },
+  "diagnostic_note": "Diagnostic on the same pooled closed trades; slices partition/overlap that book and must never be added as independent capital.",
+  "books": {
+    "haircut": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5458.066520938573,
+          "gross_pnl_usd": 7211.77059554041,
+          "total_fees_usd": 1753.704074601836,
+          "sharpe": 1.7183186390166465,
+          "max_dd_pct": -5.1494522296588086,
+          "expectancy_usd": 22.1872622802381,
+          "profit_factor": 1.4324728625629148,
+          "end_equity": 35458.06652093858
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3405.3375486057257,
+          "gross_pnl_usd": 4316.588175948312,
+          "total_fees_usd": 911.2506273425868,
+          "sharpe": 1.8206836543620109,
+          "max_dd_pct": -3.8544643858392935,
+          "expectancy_usd": 27.91260285742398,
+          "profit_factor": 1.5160594289586624,
+          "end_equity": 33643.937207842515
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8863.4040695443,
+        "gross_pnl_usd": 11528.35877148872,
+        "total_fees_usd": 2664.9547019444226,
+        "sharpe": 2.310592083391486,
+        "max_dd_pct": -3.373733543131642,
+        "expectancy_usd": 24.085337145500816,
+        "profit_factor": 1.4611713287168846,
+        "end_equity": 69102.00372878108
+      },
+      "analysis": {
+        "trades": 368,
+        "net_pnl_usd": 8863.4040695443,
+        "expectancy_usd": 24.085337145500816,
+        "win_rate": 0.4157608695652174,
+        "pooled": {
+          "trades": 368,
+          "net_bp_mean": 36.568917637920926,
+          "net_bp_median": -46.91492405156641,
+          "gross_bp_mean": 45.566577031033496,
+          "fees_bp_mean": 8.997659393112574,
+          "net_pnl_usd": 8863.4040695443,
+          "expectancy_usd": 24.085337145500816,
+          "win_rate": 0.4157608695652174,
+          "mean_notional_usd": 8045.42330554544
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 119,
+            "net_bp_mean": 16.268148138124637,
+            "net_bp_median": -45.45260812523476,
+            "gross_bp_mean": 25.259696283782063,
+            "fees_bp_mean": 8.991548145657422,
+            "net_pnl_usd": 1406.868416640768,
+            "expectancy_usd": 11.822423669250151,
+            "win_rate": 0.37815126050420167,
+            "mean_notional_usd": 10218.668558652344
+          },
+          "ETH": {
+            "trades": 124,
+            "net_bp_mean": 55.186216703805755,
+            "net_bp_median": -15.899500278528212,
+            "gross_bp_mean": 64.19522109732547,
+            "fees_bp_mean": 9.009004393519719,
+            "net_pnl_usd": 5654.2100691180485,
+            "expectancy_usd": 45.5984682993391,
+            "win_rate": 0.47580645161290325,
+            "mean_notional_usd": 9088.934527351694
+          },
+          "HYPE": {
+            "trades": 125,
+            "net_bp_mean": 37.426889528369244,
+            "net_bp_median": -79.32802577266288,
+            "gross_bp_mean": 46.419112588655224,
+            "fees_bp_mean": 8.992223060285992,
+            "net_pnl_usd": 1802.3255837854838,
+            "expectancy_usd": 14.41860467028387,
+            "win_rate": 0.392,
+            "mean_notional_usd": 4941.330692555866
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 246,
+            "net_bp_mean": 34.74391569176452,
+            "net_bp_median": -46.91492405156641,
+            "gross_bp_mean": 43.726660431965854,
+            "fees_bp_mean": 8.98274474020134,
+            "net_pnl_usd": 5458.066520938573,
+            "expectancy_usd": 22.1872622802381,
+            "win_rate": 0.4186991869918699,
+            "mean_notional_usd": 7931.177699696041
+          },
+          "hammer": {
+            "trades": 122,
+            "net_bp_mean": 40.24883959492484,
+            "net_bp_median": -47.437508063115715,
+            "gross_bp_mean": 49.276572796366615,
+            "fees_bp_mean": 9.02773320144179,
+            "net_pnl_usd": 3405.3375486057257,
+            "expectancy_usd": 27.91260285742398,
+            "win_rate": 0.4098360655737705,
+            "mean_notional_usd": 8275.787396028658
+          }
+        },
+        "gate": {
+          "min_net_bp": 15.0,
+          "failing_coins": [],
+          "passes": true
+        }
+      }
+    },
+    "taker": {
+      "per_slug": {
+        "day_of_week_effect": {
+          "trades": 246,
+          "win_rate": 0.4186991869918699,
+          "net_pnl_usd": 5049.549209077425,
+          "gross_pnl_usd": 7179.6810398262805,
+          "total_fees_usd": 2130.131830748854,
+          "sharpe": 1.6000954328989176,
+          "max_dd_pct": -5.28178953657727,
+          "expectancy_usd": 20.526622801127743,
+          "profit_factor": 1.3956401689300928,
+          "end_equity": 35049.54920907742
+        },
+        "hammer": {
+          "trades": 122,
+          "win_rate": 0.4098360655737705,
+          "net_pnl_usd": 3196.558511581202,
+          "gross_pnl_usd": 4306.641299772573,
+          "total_fees_usd": 1110.082788191372,
+          "sharpe": 1.7189039822326828,
+          "max_dd_pct": -3.9885383604298794,
+          "expectancy_usd": 26.201299275255753,
+          "profit_factor": 1.4772399013579927,
+          "end_equity": 33433.38307588629
+        }
+      },
+      "combined": {
+        "trades": 368,
+        "win_rate": 0.4157608695652174,
+        "net_pnl_usd": 8246.107720658627,
+        "gross_pnl_usd": 11486.322339598853,
+        "total_fees_usd": 3240.2146189402265,
+        "sharpe": 2.1620221349616093,
+        "max_dd_pct": -3.4692638404970952,
+        "expectancy_usd": 22.407901414833226,
+        "profit_factor": 1.4237248555588473,
+        "end_equity": 68482.93228496371
+      },
+      "analysis": {
+        "trades": 368,
+        "net_pnl_usd": 8246.107720658627,
+        "expectancy_usd": 22.407901414833226,
+        "win_rate": 0.4157608695652174,
+        "pooled": {
+          "trades": 368,
+          "net_bp_mean": 34.56943777278479,
+          "net_bp_median": -48.91113085222155,
+          "gross_bp_mean": 45.566577031033496,
+          "fees_bp_mean": 10.997139258248705,
+          "net_pnl_usd": 8246.107720658627,
+          "expectancy_usd": 22.407901414833226,
+          "win_rate": 0.4157608695652174,
+          "mean_notional_usd": 8003.477052433805
+        },
+        "by_coin": {
+          "BTC": {
+            "trades": 119,
+            "net_bp_mean": 14.270026327978531,
+            "net_bp_median": -47.448961223316374,
+            "gross_bp_mean": 25.25969628378206,
+            "fees_bp_mean": 10.989669955803516,
+            "net_pnl_usd": 1158.5634409065385,
+            "expectancy_usd": 9.735827234508728,
+            "win_rate": 0.37815126050420167,
+            "mean_notional_usd": 10153.20502588565
+          },
+          "ETH": {
+            "trades": 124,
+            "net_bp_mean": 53.184215727468015,
+            "net_bp_median": -17.898810017883072,
+            "gross_bp_mean": 64.19522109732549,
+            "fees_bp_mean": 11.011005369857436,
+            "net_pnl_usd": 5409.753613131574,
+            "expectancy_usd": 43.62704526719011,
+            "win_rate": 0.47580645161290325,
+            "mean_notional_usd": 9042.930908287104
+          },
+          "HYPE": {
+            "trades": 125,
+            "net_bp_mean": 35.42861773719455,
+            "net_bp_median": -81.32098980389965,
+            "gross_bp_mean": 46.41911258865521,
+            "fees_bp_mean": 10.990494851460658,
+            "net_pnl_usd": 1677.7906666205145,
+            "expectancy_usd": 13.422325332964116,
+            "win_rate": 0.392,
+            "mean_notional_usd": 4925.797796701175
+          }
+        },
+        "by_underlying": {
+          "day_of_week_effect": {
+            "trades": 246,
+            "net_bp_mean": 32.74775019394199,
+            "net_bp_median": -48.91113085222155,
+            "gross_bp_mean": 43.726660431965854,
+            "fees_bp_mean": 10.978910238023857,
+            "net_pnl_usd": 5049.549209077425,
+            "expectancy_usd": 20.526622801127743,
+            "win_rate": 0.4186991869918699,
+            "mean_notional_usd": 7881.95679536738
+          },
+          "hammer": {
+            "trades": 122,
+            "net_bp_mean": 38.2426766612711,
+            "net_bp_median": -49.441350085012175,
+            "gross_bp_mean": 49.276572796366615,
+            "fees_bp_mean": 11.033896135095524,
+            "net_pnl_usd": 3196.558511581202,
+            "expectancy_usd": 26.201299275255753,
+            "win_rate": 0.4098360655737705,
+            "mean_notional_usd": 8248.5097019284
+          }
+        },
+        "gate": {
+          "min_net_bp": 15.0,
+          "failing_coins": [],
+          "passes": true
+        }
+      }
+    }
+  },
+  "gate": {
+    "min_net_bp": 15.0,
+    "failing_coins": [],
+    "passes": true
+  },
+  "verdict": "PASS"
+}
